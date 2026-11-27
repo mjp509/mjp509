@@ -1,0 +1,2399 @@
+{
+  "insights": {
+    "monitor": {
+      "live_streams": 1,
+      "linked": 1,
+      "since": "2026-11-26T01:32:40Z",
+      "folded_until": "2026-11-26T23:01:44Z"
+    },
+    "metrics": [
+      {
+        "key": "avg_viewers",
+        "label": "Avg viewers",
+        "higher": true
+      },
+      {
+        "key": "peak_viewers",
+        "label": "Peak viewers",
+        "higher": true
+      },
+      {
+        "key": "followers_gained",
+        "label": "Followers gained",
+        "higher": true
+      },
+      {
+        "key": "subs_change",
+        "label": "Sub change",
+        "higher": true
+      },
+      {
+        "key": "cat_top_pct",
+        "label": "Category rank (top %)",
+        "higher": false
+      },
+      {
+        "key": "mpm",
+        "label": "Messages / min",
+        "higher": true
+      },
+      {
+        "key": "chatters",
+        "label": "Unique chatters",
+        "higher": true
+      },
+      {
+        "key": "new",
+        "label": "New chatters",
+        "higher": true
+      },
+      {
+        "key": "return_rate",
+        "label": "Returning chatters %",
+        "higher": true
+      },
+      {
+        "key": "engagement",
+        "label": "Chatters per viewer",
+        "higher": true
+      },
+      {
+        "key": "follow_rate",
+        "label": "Followers per 10h watched",
+        "higher": true
+      },
+      {
+        "key": "hours",
+        "label": "Stream length (h)",
+        "higher": null
+      }
+    ],
+    "report": {
+      "id": "2941856838",
+      "title": "🍔 shouldnt let a white boy get a lil motion 🍔 found my voice and i got a LOT to say, quite literally ama 🍔",
+      "date": "2026-11-27T01:26:29Z",
+      "metrics": [
+        {
+          "key": "mpm",
+          "label": "Messages / min",
+          "higher": true,
+          "value": 1.4,
+          "baseline": 2.19,
+          "baseline_n": 4,
+          "delta_pct": -36.1,
+          "place": 5,
+          "of": 5,
+          "best": false
+        },
+        {
+          "key": "chatters",
+          "label": "Unique chatters",
+          "higher": true,
+          "value": 13,
+          "baseline": 14.25,
+          "baseline_n": 4,
+          "delta_pct": -8.8,
+          "place": 4,
+          "of": 5,
+          "best": false
+        },
+        {
+          "key": "new",
+          "label": "New chatters",
+          "higher": true,
+          "value": 6,
+          "baseline": 10,
+          "baseline_n": 4,
+          "delta_pct": -40.0,
+          "place": 4,
+          "of": 5,
+          "best": false
+        },
+        {
+          "key": "return_rate",
+          "label": "Returning chatters %",
+          "higher": true,
+          "value": 53.8,
+          "baseline": 40.8,
+          "baseline_n": 3,
+          "delta_pct": 31.9,
+          "place": 2,
+          "of": 4,
+          "best": false
+        },
+        {
+          "key": "hours",
+          "label": "Stream length (h)",
+          "higher": null,
+          "value": 3.05,
+          "baseline": 2.5,
+          "baseline_n": 4,
+          "delta_pct": 22.0,
+          "place": 2,
+          "of": 5,
+          "best": false
+        }
+      ]
+    },
+    "trends": [
+      {
+        "id": "2927241555",
+        "date": "2026-11-13T01:31:00Z",
+        "title": "🍔 gëek wën i want gëek all da timë 🍔 luh shmünk 🍔",
+        "avg_viewers": 9.8,
+        "peak_viewers": 17,
+        "followers_gained": 0,
+        "subs_change": null,
+        "cat_top_pct": null,
+        "mpm": 2.5,
+        "chatters": 18,
+        "new": 18,
+        "return_rate": null,
+        "engagement": 1.84,
+        "follow_rate": 0.0,
+        "hours": 3.2
+      },
+      {
+        "id": "2934630921",
+        "date": "2026-11-20T04:50:33Z",
+        "title": "🍔 super short lowkey late night shunting stream (i cannot sleep) 🍔",
+        "avg_viewers": null,
+        "peak_viewers": null,
+        "followers_gained": null,
+        "subs_change": null,
+        "cat_top_pct": null,
+        "mpm": 1.76,
+        "chatters": 10,
+        "new": 8,
+        "return_rate": 20.0,
+        "engagement": null,
+        "follow_rate": null,
+        "hours": 2.05
+      },
+      {
+        "id": "2938044275",
+        "date": "2026-11-23T03:09:54Z",
+        "title": "🍔 super short lowkey late night shunting stream (i cannot sleep) x2 🍔",
+        "avg_viewers": null,
+        "peak_viewers": null,
+        "followers_gained": null,
+        "subs_change": null,
+        "cat_top_pct": null,
+        "mpm": 2.73,
+        "chatters": 14,
+        "new": 9,
+        "return_rate": 35.7,
+        "engagement": null,
+        "follow_rate": null,
+        "hours": 1.81
+      },
+      {
+        "id": "2940922425",
+        "date": "2026-11-26T01:32:46Z",
+        "title": "🍔 supposed to be relaxing this passion makes that impossible 🍔 let that simmer 🍔",
+        "avg_viewers": 10.0,
+        "peak_viewers": 10,
+        "followers_gained": null,
+        "subs_change": null,
+        "cat_top_pct": 19.0,
+        "mpm": 1.77,
+        "chatters": 15,
+        "new": 5,
+        "return_rate": 66.7,
+        "engagement": 1.5,
+        "follow_rate": null,
+        "hours": 2.94
+      },
+      {
+        "id": "2941856838",
+        "date": "2026-11-27T01:26:29Z",
+        "title": "🍔 shouldnt let a white boy get a lil motion 🍔 found my voice and i got a LOT to say, quite literally ama 🍔",
+        "avg_viewers": null,
+        "peak_viewers": null,
+        "followers_gained": null,
+        "subs_change": null,
+        "cat_top_pct": null,
+        "mpm": 1.4,
+        "chatters": 13,
+        "new": 6,
+        "return_rate": 53.8,
+        "engagement": null,
+        "follow_rate": null,
+        "hours": 3.05
+      }
+    ],
+    "curves": {
+      "2940922425": {
+        "followers": [
+          [
+            175.4,
+            284
+          ]
+        ],
+        "viewers": [
+          [
+            175.4,
+            10
+          ]
+        ],
+        "rank": [
+          [
+            175.4,
+            4,
+            21,
+            "PokeMMO"
+          ]
+        ]
+      }
+    },
+    "retention": [
+      {
+        "id": "2927241555",
+        "date": "2026-11-13T01:31:00Z",
+        "new": 18,
+        "came_back": 8,
+        "rate": 44.4
+      },
+      {
+        "id": "2934630921",
+        "date": "2026-11-20T04:50:33Z",
+        "new": 8,
+        "came_back": 5,
+        "rate": 62.5
+      },
+      {
+        "id": "2938044275",
+        "date": "2026-11-23T03:09:54Z",
+        "new": 9,
+        "came_back": 2,
+        "rate": 22.2
+      },
+      {
+        "id": "2940922425",
+        "date": "2026-11-26T01:32:46Z",
+        "new": 5,
+        "came_back": 0,
+        "rate": 0.0
+      }
+    ],
+    "advice": {
+      "tips": [],
+      "locked": [
+        {
+          "tag": "Growth",
+          "title": "Is your audience growing?",
+          "have": 2,
+          "need": 3,
+          "unit": "streams with viewer data"
+        },
+        {
+          "tag": "Length",
+          "title": "When viewers arrive and leave",
+          "have": 0,
+          "need": 3,
+          "unit": "streams recorded live"
+        },
+        {
+          "tag": "Timing",
+          "title": "Your best start time",
+          "have": 2,
+          "need": 4,
+          "unit": "streams with viewer data"
+        },
+        {
+          "tag": "Games",
+          "title": "Which game draws the biggest audience",
+          "have": 0,
+          "need": 2,
+          "unit": "streams in a 2nd game"
+        },
+        {
+          "tag": "Growth",
+          "title": "Which stream converted viewers to followers best",
+          "have": 1,
+          "need": 3,
+          "unit": "streams with follower data"
+        }
+      ]
+    },
+    "regulars_30d": 5,
+    "category": [
+      {
+        "game": "PokeMMO",
+        "samples": 1,
+        "avg_viewers": 10,
+        "top_pct": 19.0,
+        "rank": 4,
+        "channels": 21,
+        "category_viewers": 99,
+        "typical_channel": 3,
+        "viewers_per_channel": 4.7
+      }
+    ],
+    "peers": [
+      {
+        "login": "sooychetoo",
+        "streams": 1,
+        "samples": 1,
+        "avg_viewers": 9.0
+      },
+      {
+        "login": "aliisons",
+        "streams": 1,
+        "samples": 1,
+        "avg_viewers": 12.0
+      },
+      {
+        "login": "justrayaa",
+        "streams": 1,
+        "samples": 1,
+        "avg_viewers": 8.0
+      },
+      {
+        "login": "nickoflondor",
+        "streams": 1,
+        "samples": 1,
+        "avg_viewers": 13.0
+      },
+      {
+        "login": "rvvelle",
+        "streams": 1,
+        "samples": 1,
+        "avg_viewers": 13.0
+      }
+    ],
+    "landscape": [
+      {
+        "gid": "457975278",
+        "game": "PokeMMO",
+        "slots_sampled": 44,
+        "samples": 48,
+        "cells": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            15.0,
+            82,
+            5.47,
+            3.0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            12.0,
+            62,
+            5.17,
+            3.5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            4.0,
+            16,
+            4.0,
+            1.5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            4.0,
+            20,
+            5.0,
+            5.5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            7.0,
+            160,
+            22.86,
+            4.0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            16.0,
+            115,
+            7.19,
+            2.5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            15.0,
+            103,
+            6.87,
+            6.0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            4.0,
+            15,
+            3.75,
+            3.0
+          ],
+          [
+            1,
+            7.0,
+            42,
+            6.0,
+            3.0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            15.0,
+            206,
+            13.73,
+            3.0
+          ],
+          [
+            1,
+            10.0,
+            101,
+            10.1,
+            3.5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            17.0,
+            83,
+            4.88,
+            3.0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            11.0,
+            53,
+            4.82,
+            3.0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            7.0,
+            30,
+            4.29,
+            1.0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            6.0,
+            51,
+            8.5,
+            4.5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            4.0,
+            11,
+            2.75,
+            2.0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            10.0,
+            146,
+            14.6,
+            3.0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            10.0,
+            70,
+            7.0,
+            2.5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            13.0,
+            51,
+            3.92,
+            3.0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            20.0,
+            92,
+            4.6,
+            2.5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            5.0,
+            28,
+            5.6,
+            4.0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            2.0,
+            6,
+            3.0,
+            3.0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            3.0,
+            23,
+            7.67,
+            8.0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            11.0,
+            51,
+            4.64,
+            2.0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            15.0,
+            63,
+            4.2,
+            3.0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            14.0,
+            57,
+            4.07,
+            2.0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            3.0,
+            35,
+            11.67,
+            3.0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            16.0,
+            124,
+            7.75,
+            1.5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            4.0,
+            17,
+            4.25,
+            3.0
+          ],
+          [
+            1,
+            29.0,
+            430,
+            14.83,
+            3.0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            14.5,
+            79,
+            5.45,
+            2.8
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            8.0,
+            25,
+            3.12,
+            1.8
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            8.0,
+            65,
+            8.12,
+            3.5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            10.0,
+            40,
+            4.0,
+            2.5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            7.0,
+            17,
+            2.43,
+            2.0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            14.0,
+            88,
+            6.29,
+            3.0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            18.0,
+            107,
+            5.94,
+            3.5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            20.0,
+            53,
+            2.65,
+            2.0
+          ],
+          [
+            1,
+            17.0,
+            55,
+            3.24,
+            3.0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            9.0,
+            36,
+            4.0,
+            2.0
+          ],
+          [
+            1,
+            7.0,
+            47,
+            6.71,
+            3.0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            9.0,
+            64,
+            7.06,
+            3.0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            17.0,
+            93,
+            5.47,
+            2.0
+          ],
+          [
+            1,
+            18.0,
+            83,
+            4.61,
+            2.0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    ],
+    "followers": {
+      "current": 285,
+      "as_of": "2026-11-26",
+      "history": [
+        [
+          "2026-11-13",
+          284
+        ],
+        [
+          "2026-11-14",
+          284
+        ],
+        [
+          "2026-11-15",
+          284
+        ],
+        [
+          "2026-11-16",
+          284
+        ],
+        [
+          "2026-11-17",
+          284
+        ],
+        [
+          "2026-11-18",
+          284
+        ],
+        [
+          "2026-11-19",
+          284
+        ],
+        [
+          "2026-11-20",
+          283
+        ],
+        [
+          "2026-11-21",
+          283
+        ],
+        [
+          "2026-11-22",
+          283
+        ],
+        [
+          "2026-11-23",
+          283
+        ],
+        [
+          "2026-11-24",
+          283
+        ],
+        [
+          "2026-11-25",
+          283
+        ],
+        [
+          "2026-11-26",
+          285
+        ]
+      ],
+      "d7": {
+        "gained": 1,
+        "since": "2026-11-19",
+        "full": true
+      },
+      "d30": {
+        "gained": 1,
+        "since": "2026-11-13",
+        "full": false
+      }
+    },
+    "subs": {
+      "current": 5,
+      "as_of": "2026-11-26",
+      "history": [
+        [
+          "2026-11-13",
+          2
+        ],
+        [
+          "2026-11-14",
+          2
+        ],
+        [
+          "2026-11-15",
+          2
+        ],
+        [
+          "2026-11-16",
+          2
+        ],
+        [
+          "2026-11-17",
+          2
+        ],
+        [
+          "2026-11-18",
+          2
+        ],
+        [
+          "2026-11-19",
+          2
+        ],
+        [
+          "2026-11-20",
+          4
+        ],
+        [
+          "2026-11-21",
+          4
+        ],
+        [
+          "2026-11-22",
+          4
+        ],
+        [
+          "2026-11-23",
+          4
+        ],
+        [
+          "2026-11-24",
+          4
+        ],
+        [
+          "2026-11-25",
+          4
+        ],
+        [
+          "2026-11-26",
+          5
+        ]
+      ],
+      "d7": {
+        "gained": 3,
+        "since": "2026-11-19",
+        "full": true
+      },
+      "d30": {
+        "gained": 3,
+        "since": "2026-11-13",
+        "full": false
+      }
+    },
+    "weekly": {
+      "this": {
+        "streams": 3,
+        "hours": 7.8,
+        "avg_viewers": 10.0,
+        "peak_viewers": 10,
+        "chatters": 33,
+        "new_chatters": 20,
+        "messages": 866
+      },
+      "last": {
+        "streams": 1,
+        "hours": 2.1,
+        "avg_viewers": null,
+        "peak_viewers": null,
+        "chatters": 10,
+        "new_chatters": 8,
+        "messages": 217
+      },
+      "followers": 2,
+      "subs": 1,
+      "best": null,
+      "from": "2026-11-20",
+      "to": "2026-11-27"
+    }
+  },
+  "overview": {
+    "streams": 5,
+    "hours": 13.1,
+    "messages": 1563,
+    "chatters": 46,
+    "mpm": 2.0
+  },
+  "streams": [
+    {
+      "id": "2927241555",
+      "title": "🍔 gëek wën i want gëek all da timë 🍔 luh shmünk 🍔",
+      "date": "2026-11-13T01:31:00Z",
+      "duration": 11510,
+      "messages": 480,
+      "mpm": 2.5,
+      "chatters": 18,
+      "new": 18,
+      "returning": 0,
+      "hours": 3.2,
+      "return_rate": null,
+      "avg_viewers": 9.8,
+      "peak_viewers": 17,
+      "followers_gained": 0,
+      "viewer_hours": 31.3,
+      "manual": true,
+      "engagement": 1.84,
+      "follow_rate": 0.0
+    },
+    {
+      "id": "2934630921",
+      "title": "🍔 super short lowkey late night shunting stream (i cannot sleep) 🍔",
+      "date": "2026-11-20T04:50:33Z",
+      "duration": 7393,
+      "messages": 217,
+      "mpm": 1.76,
+      "chatters": 10,
+      "new": 8,
+      "returning": 2,
+      "hours": 2.05,
+      "return_rate": 20.0
+    },
+    {
+      "id": "2938044275",
+      "title": "🍔 super short lowkey late night shunting stream (i cannot sleep) x2 🍔",
+      "date": "2026-11-23T03:09:54Z",
+      "duration": 6530,
+      "messages": 297,
+      "mpm": 2.73,
+      "chatters": 14,
+      "new": 9,
+      "returning": 5,
+      "hours": 1.81,
+      "return_rate": 35.7
+    },
+    {
+      "id": "2940922425",
+      "title": "🍔 supposed to be relaxing this passion makes that impossible 🍔 let that simmer 🍔",
+      "date": "2026-11-26T01:32:46Z",
+      "duration": 10593,
+      "messages": 312,
+      "mpm": 1.77,
+      "chatters": 15,
+      "new": 5,
+      "returning": 10,
+      "hours": 2.94,
+      "return_rate": 66.7,
+      "avg_viewers": 10.0,
+      "peak_viewers": 10,
+      "viewer_hours": 29.4,
+      "cat_top_pct": 19.0,
+      "cat_rank": 4,
+      "cat_channels": 21,
+      "followers_end": 284,
+      "followers_gained": null,
+      "engagement": 1.5
+    },
+    {
+      "id": "2941856838",
+      "title": "🍔 shouldnt let a white boy get a lil motion 🍔 found my voice and i got a LOT to say, quite literally ama 🍔",
+      "date": "2026-11-27T01:26:29Z",
+      "duration": 10980,
+      "messages": 257,
+      "mpm": 1.4,
+      "chatters": 13,
+      "new": 6,
+      "returning": 7,
+      "hours": 3.05,
+      "return_rate": 53.8
+    }
+  ],
+  "games": [
+    {
+      "game": "PokeMMO",
+      "hours": 13.1,
+      "messages": 1563,
+      "streams": 5,
+      "mpm": 2.0
+    }
+  ],
+  "by_hour": [
+    {
+      "hour": 0,
+      "mpm": 2.1,
+      "streams": 5
+    },
+    {
+      "hour": 1,
+      "mpm": 1.89,
+      "streams": 5
+    },
+    {
+      "hour": 2,
+      "mpm": 1.8,
+      "streams": 3
+    }
+  ],
+  "top_chatters": [
+    {
+      "name": "nightwind02",
+      "messages": 301,
+      "streams": 4
+    },
+    {
+      "name": "piinguh",
+      "messages": 218,
+      "streams": 4
+    },
+    {
+      "name": "ewyoustink",
+      "messages": 172,
+      "streams": 5
+    },
+    {
+      "name": "rdaniii",
+      "messages": 73,
+      "streams": 3
+    },
+    {
+      "name": "febasnotmilotic",
+      "messages": 67,
+      "streams": 1
+    },
+    {
+      "name": "solheadz",
+      "messages": 57,
+      "streams": 1
+    },
+    {
+      "name": "drexsteina",
+      "messages": 41,
+      "streams": 2
+    },
+    {
+      "name": "r00mdk",
+      "messages": 36,
+      "streams": 1
+    },
+    {
+      "name": "levyticus215",
+      "messages": 35,
+      "streams": 3
+    },
+    {
+      "name": "mystoline",
+      "messages": 34,
+      "streams": 1
+    },
+    {
+      "name": "rafetaga",
+      "messages": 33,
+      "streams": 1
+    },
+    {
+      "name": "realcanuck",
+      "messages": 32,
+      "streams": 1
+    },
+    {
+      "name": "highflyer03",
+      "messages": 28,
+      "streams": 1
+    },
+    {
+      "name": "yime____",
+      "messages": 27,
+      "streams": 1
+    },
+    {
+      "name": "smokemmo",
+      "messages": 26,
+      "streams": 2
+    },
+    {
+      "name": "cokeknife",
+      "messages": 23,
+      "streams": 2
+    },
+    {
+      "name": "lunalost1",
+      "messages": 23,
+      "streams": 1
+    },
+    {
+      "name": "deeb_777",
+      "messages": 21,
+      "streams": 2
+    },
+    {
+      "name": "jeshi626",
+      "messages": 19,
+      "streams": 1
+    },
+    {
+      "name": "zdammers03",
+      "messages": 18,
+      "streams": 2
+    }
+  ],
+  "lapsed": [],
+  "emotes": [
+    {
+      "src": "7",
+      "id": "01HMBMJPV0000D32KQCYBK4S1D",
+      "name": "aga",
+      "count": 22
+    },
+    {
+      "src": "7",
+      "id": "01FWR6BNTR0007SGPMW6AKG0Q9",
+      "name": "Listening",
+      "count": 20
+    },
+    {
+      "src": "7",
+      "id": "01FP8VKKG8000EJT2EVEY3JR0Q",
+      "name": "burger",
+      "count": 16
+    },
+    {
+      "src": "7",
+      "id": "01F5PCRCE0000BAN36SW3MYWMV",
+      "name": "lol",
+      "count": 14
+    },
+    {
+      "src": "7",
+      "id": "01FZ975PV8000B4AWRZNMVNEXN",
+      "name": "LOL",
+      "count": 12
+    },
+    {
+      "src": "7",
+      "id": "01KZZ0P5200816262RQ6FTKMAA",
+      "name": "hihihi",
+      "count": 10
+    },
+    {
+      "src": "7",
+      "id": "01JV61YVT3SWGS7JVR08YVN4TJ",
+      "name": "work",
+      "count": 9
+    },
+    {
+      "src": "7",
+      "id": "01GQFT1WF80002Q9KS8SKQMHHY",
+      "name": "buh",
+      "count": 8
+    },
+    {
+      "src": "7",
+      "id": "01G1N8W84800087QC0373CF714",
+      "name": "wtf",
+      "count": 8
+    },
+    {
+      "src": "7",
+      "id": "01H4R91D18000DJFJ3EESSP8NT",
+      "name": "motch",
+      "count": 8
+    },
+    {
+      "src": "7",
+      "id": "01J96N7ERG0009MAMR2DZMJX8W",
+      "name": "KeepYourselfSafe",
+      "count": 7
+    },
+    {
+      "src": "t",
+      "id": "425618",
+      "name": "LUL",
+      "count": 7
+    },
+    {
+      "src": "7",
+      "id": "01G1M77D4R0004YN3NKDRR9YKJ",
+      "name": "ok",
+      "count": 7
+    },
+    {
+      "src": "7",
+      "id": "01F61B1440000991F7SWQNMVX7",
+      "name": "KEKW",
+      "count": 7
+    },
+    {
+      "src": "7",
+      "id": "01GZE915N00003Y4J4V5GZZ3SG",
+      "name": "cat",
+      "count": 7
+    },
+    {
+      "src": "7",
+      "id": "01GBPSCGR00007Q17796BDN5AJ",
+      "name": "classic",
+      "count": 7
+    },
+    {
+      "src": "7",
+      "id": "01G66JT3C8000DDC9V23YM6H0H",
+      "name": "yo",
+      "count": 7
+    },
+    {
+      "src": "7",
+      "id": "01GX9P3ZT0000F30TNHG4JCVDY",
+      "name": "fire",
+      "count": 6
+    },
+    {
+      "src": "7",
+      "id": "01FS5ZCFG0000500DPPCXJWCP8",
+      "name": "o7",
+      "count": 6
+    },
+    {
+      "src": "7",
+      "id": "01FWS83HG0000ASC1GQNZR38QV",
+      "name": "ong",
+      "count": 5
+    },
+    {
+      "src": "7",
+      "id": "01JJ0D0C2XWZ640NP4WJKB8MYX",
+      "name": "cooked",
+      "count": 5
+    },
+    {
+      "src": "7",
+      "id": "01GHHFG6WG0006HPS76SG8TT7S",
+      "name": "interesting",
+      "count": 5
+    },
+    {
+      "src": "7",
+      "id": "01KBRTYG51TZFSJEG1YQNHBYTA",
+      "name": "peak",
+      "count": 4
+    },
+    {
+      "src": "7",
+      "id": "01M01EGMB443VRN2SN9HQ3AGZY",
+      "name": "catlick",
+      "count": 4
+    }
+  ],
+  "unused_7tv": [
+    {
+      "name": "!!!",
+      "id": "01KKF05PF5MNTE76Z7E6XMADXZ"
+    },
+    {
+      "name": "!unfollow",
+      "id": "01H28E1GM800080K50KTZJ9MV0"
+    },
+    {
+      "name": "((",
+      "id": "01K98XA97WQ27ME5S0VNRX9DPH"
+    },
+    {
+      "name": "....",
+      "id": "01JM5VD1KCW6AHE5NN10JJM6XA"
+    },
+    {
+      "name": "0_0",
+      "id": "01JVAXVAVN0MVB1CQN8AGXJAQS"
+    },
+    {
+      "name": "5Head",
+      "id": "01F6NPFQXG000AAS5FM9Q6GVCC"
+    },
+    {
+      "name": ":0",
+      "id": "01G9W2GJXR0006KF718VVZ1AD3"
+    },
+    {
+      "name": ":3",
+      "id": "01GDGK795G000CF58E0FY6XT24"
+    },
+    {
+      "name": ":33",
+      "id": "01GBQN3RB8000834DRET9JN9EM"
+    },
+    {
+      "name": ":D",
+      "id": "01F6RQ3JCR000ATZXMPM5NBZEN"
+    },
+    {
+      "name": ":DD",
+      "id": "01FZ1HB2DR000DPFPNZDKV8E9W"
+    },
+    {
+      "name": ":c",
+      "id": "01H1NANMP00005DBYT6M85RPAP"
+    },
+    {
+      "name": ":d",
+      "id": "01FEM1R99G000AEZ0QNPT4F7C1"
+    },
+    {
+      "name": "??",
+      "id": "01GTPEZZRR000E0XCKB736GR9V"
+    },
+    {
+      "name": "AAAA",
+      "id": "01FC4W70J80005D6HG0ANTP023"
+    },
+    {
+      "name": "AINTNOWAY",
+      "id": "01GDDQVMH000038Q48APH8VE3Q"
+    },
+    {
+      "name": "ALOO",
+      "id": "01GDH62MS80008084W9W7X7HTA"
+    },
+    {
+      "name": "AYAYA",
+      "id": "01F8CTQCZ800099FQVFJ9XQRM1"
+    },
+    {
+      "name": "AYOOO",
+      "id": "01FPKXNN100007BSRDBAS9AJ0K"
+    },
+    {
+      "name": "AbsoluteCinema",
+      "id": "01HWJCSNFR0004JB4FF7768518"
+    },
+    {
+      "name": "ActinUp",
+      "id": "01FRBYF950000B2Q7TXMREN2KC"
+    },
+    {
+      "name": "Addressme",
+      "id": "01K2VYY83W6FAF7TSPXVQBNCBE"
+    },
+    {
+      "name": "Alpha",
+      "id": "01H226B4E8000651A0D191ARQ1"
+    },
+    {
+      "name": "ApuBand",
+      "id": "01F6MS0Y00000C9EC1TDKWT093"
+    },
+    {
+      "name": "AshTwerk",
+      "id": "01FVTGQVNR0008TTS3W3849JBR"
+    },
+    {
+      "name": "Aura",
+      "id": "01JZ22WK9TY38QHGBKQ1T50F0G"
+    },
+    {
+      "name": "Aware",
+      "id": "01FFWH9WV80000JT8GHDKHJNZC"
+    },
+    {
+      "name": "Ayo",
+      "id": "01FT7859JG0001E12995B11BP7"
+    },
+    {
+      "name": "BASED",
+      "id": "01F031CCA80001TJB3006SVBHS"
+    },
+    {
+      "name": "BEG",
+      "id": "01GN02EAVR0007CMJMDDZVZEZ5"
+    },
+    {
+      "name": "BERRYinteresting",
+      "id": "01KZ7WVRMHRZ2W0MN2J74KKRX9"
+    },
+    {
+      "name": "BLANKIES",
+      "id": "01F63S8FHG000C5JJ7RZAXN6F1"
+    },
+    {
+      "name": "BLEHHHH",
+      "id": "01GBK572QR0005G72DGRQFK0BM"
+    },
+    {
+      "name": "BOOM",
+      "id": "01HHDQ31R00007Y31277X9P9A4"
+    },
+    {
+      "name": "Baileinsano2",
+      "id": "01JMHWGKNVYQQQX7Z5FMYHNDJ3"
+    },
+    {
+      "name": "Beange",
+      "id": "01FCPG1D0G00037YGEKHNTNZ4P"
+    },
+    {
+      "name": "Bedge",
+      "id": "01F6MXJD8R000F76KNAAV5HDGD"
+    },
+    {
+      "name": "Boris",
+      "id": "01GGHKMPYG0002QHZS7EWR6AF7"
+    },
+    {
+      "name": "BreakMyMonitor",
+      "id": "01G7BWYF900003P60HPZKBCH6A"
+    },
+    {
+      "name": "CAUGHT",
+      "id": "01H0SQNM9R0005HNCSM10SYJEQ"
+    },
+    {
+      "name": "CINEMA",
+      "id": "01JP971M5491QPKPZK9Z70ZVJ0"
+    },
+    {
+      "name": "COOKED",
+      "id": "01HR292BAR000264035KP5PR4Y"
+    },
+    {
+      "name": "COPIUM",
+      "id": "01F6ME7ADR0000WDA7ERT9H30R"
+    },
+    {
+      "name": "CUM",
+      "id": "01FBNGCDSR000AW7TRFK8RFTCG"
+    },
+    {
+      "name": "CatAHomie",
+      "id": "01F6X1FPK00000374S98X97XKC"
+    },
+    {
+      "name": "Catting",
+      "id": "01G7F7ZKRR000CY3BJ8KREXDC6"
+    },
+    {
+      "name": "Chatting",
+      "id": "01FAK9C8MR0004HKF2ZK1YPQ5A"
+    },
+    {
+      "name": "Cinema",
+      "id": "01GBFDVP18000CRDCG0DV7KEMY"
+    },
+    {
+      "name": "Clap",
+      "id": "01F6NE9AER000CKKT9BSDYGT0J"
+    },
+    {
+      "name": "ClickNow",
+      "id": "01M1KYMGHYC9689SHDYC57CKXF"
+    },
+    {
+      "name": "Clueless",
+      "id": "01F6T8NM9R0007M5BTFWSP1YSJ"
+    },
+    {
+      "name": "CokeShakey",
+      "id": "01H99VBR2R00010437TC9XTG5J"
+    },
+    {
+      "name": "Concerned",
+      "id": "01G55AX00R000B2BBGEQH5KW8K"
+    },
+    {
+      "name": "D:",
+      "id": "01GM78BAGR0001WBT5AMQY9YG3"
+    },
+    {
+      "name": "DEPRESSED",
+      "id": "01F6NSZ0F0000BEKN8ZXWJBYB0"
+    },
+    {
+      "name": "DIESOFCRINGE",
+      "id": "01FCX95ZG80009QXBMY7YYTVBJ"
+    },
+    {
+      "name": "Dance",
+      "id": "01F6PWXW5R0005589X3BDJC4QC"
+    },
+    {
+      "name": "Deadge",
+      "id": "01F8YE5QNR00081476FRV8XDEZ"
+    },
+    {
+      "name": "DoesHeKnow",
+      "id": "01GCYGH628000E4J8TDRW11Z28"
+    },
+    {
+      "name": "DonkTrio",
+      "id": "01JYC3T1HWTTHCWR6XK4TZ7TPB"
+    }
+  ],
+  "moments": {
+    "2927241555": [
+      {
+        "t": 9350,
+        "x": 8.0,
+        "count": 8,
+        "tag": "spike",
+        "words": [
+          "chovy"
+        ]
+      }
+    ],
+    "2934630921": [
+      {
+        "t": 4400,
+        "x": 9.0,
+        "count": 9,
+        "tag": "spike",
+        "words": [
+          "im"
+        ]
+      }
+    ],
+    "2938044275": [],
+    "2940922425": [],
+    "2941856838": []
+  },
+  "greet": {
+    "title": "🍔 shouldnt let a white boy get a lil motion 🍔 found my voice and i got a LOT to say, quite literally ama 🍔",
+    "date": "2026-11-27T01:26:29Z",
+    "first_stream": false,
+    "first_time": [
+      {
+        "name": "Rafetaga",
+        "color": "#B22222",
+        "messages": 33
+      },
+      {
+        "name": "yime____",
+        "color": "#2E8B57",
+        "messages": 27
+      },
+      {
+        "name": "jeshi626",
+        "color": "#C5FFE3",
+        "messages": 19
+      },
+      {
+        "name": "Q8altaria",
+        "color": "#008000",
+        "messages": 2
+      },
+      {
+        "name": "jera_mmo",
+        "color": "#FF69B4",
+        "messages": 2
+      },
+      {
+        "name": "owlsiee",
+        "color": "#8A2BE2",
+        "messages": 1
+      }
+    ],
+    "back": [
+      {
+        "name": "cokeknife",
+        "color": "#FF0000",
+        "messages": 1
+      }
+    ]
+  }
+}

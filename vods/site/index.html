@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>itsmotch VODs · Twitch streams with chat replay</title>
+  <meta name="description" content="Every itsmotch stream, with chat replay.">
+  <link rel="icon" id="favicon" href="https://unavatar.io/twitch/itsmotch">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="community.css">
+  <link rel="stylesheet" href="osrs.css">
+  <link rel="preconnect" href="https://i.ytimg.com">
+  <link rel="preconnect" href="https://static-cdn.jtvnw.net">
+  <link rel="preconnect" href="https://cdn.7tv.app">
+</head>
+<body>
+  <header>
+    <div class="logo"><a class="logo-ch" href="https://twitch.tv/itsmotch" target="_blank" rel="noopener" title="itsmotch on Twitch"><img class="avatar" id="avatar" alt=""><b>itsmotch</b></a> <a class="logo-home" href="./"><b><span>VODs</span></b></a></div>
+    <nav class="site-nav"><a href="./" class="on" aria-current="page" title="VODs" aria-label="VODs"><span class="ni" aria-hidden="true">📺</span><span class="nt">VODs</span></a><a href="shinies.html" title="Shinies" aria-label="Shinies"><span class="ni" aria-hidden="true">✨</span><span class="nt">Shinies</span></a><a href="osrs.html" title="OSRS" aria-label="OSRS"><span class="ni" aria-hidden="true">⚔️</span><span class="nt">OSRS</span></a><a href="profile.html" title="Chatters" aria-label="Chatters"><span class="ni" aria-hidden="true">💬</span><span class="nt">Chatters</span></a></nav>
+  </header>
+  <main>
+    <h1 class="sr-only">itsmotch Twitch VODs with chat replay</h1>
+    <section class="live" id="live">
+      <div class="live-embed" id="twitch-embed"></div>
+      <div class="live-side">
+        <div class="live-head"><span class="live-dot"></span><strong>LIVE NOW</strong></div>
+        <p>itsmotch is streaming right now.</p>
+        <a class="btn" href="https://twitch.tv/itsmotch" target="_blank" rel="noopener">Watch with chat on Twitch ↗</a>
+      </div>
+    </section>
+    <section class="recap" id="recap" hidden>
+      <div class="recap-label">Last time on itsmotch</div>
+      <div class="recap-body" id="recap-body"></div>
+    </section>
+    <section class="clips" id="continue" hidden>
+      <h2>Continue watching</h2>
+      <div class="clip-row" id="continue-row"></div>
+    </section>
+    <section class="panel-box" id="recent" hidden>
+      <div class="box-head"><h2>Recent VODs</h2><a href="#all" class="see-all">See all →</a></div>
+      <div class="recent-row" id="recent-row"></div>
+    </section>
+    <section class="panel-box" id="schedule" hidden>
+      <div class="box-head"><h2>Schedule</h2><span class="sched-next" id="sched-next"></span></div>
+      <div class="sched-row" id="sched-row"></div>
+      <p class="sched-note" id="sched-note" hidden></p>
+    </section>
+    <section class="panel-box" id="games" hidden>
+      <div class="box-head"><h2>Most played games</h2></div>
+      <div class="games-row" id="games-row"></div>
+    </section>
+    <section class="panel-box" id="shinies" hidden>
+      <div class="box-head"><h2>Shiny log</h2><a href="shinies.html" class="see-all" id="shiny-all">See all →</a></div>
+      <div class="shiny-row" id="shiny-row"></div>
+    </section>
+    <section class="panel-box" id="osrs" hidden>
+      <div class="box-head"><h2 id="osrs-title">OSRS</h2><a class="see-all" href="osrs.html">Full stats →</a></div>
+      <div class="home-osrs" id="osrs-tiles"></div>
+      <div class="clog-progress" id="osrs-progress"></div>
+      <div class="home-sub" id="osrs-sub">Recent collections</div>
+      <div class="clog-row" id="osrs-row"></div>
+    </section>
+    <section class="hs" id="board" hidden>
+      <div class="hs-head">
+        <img class="hs-avatar" id="hs-avatar" alt="">
+        <div class="hs-title">
+          <h2>Highscores</h2>
+          <div class="hs-month"><button id="board-prev" aria-label="Previous month">‹</button><span id="board-month"></span><button id="board-next" aria-label="Next month">›</button></div>
+          <div class="hs-sub">Top chatters this month</div>
+        </div>
+        <div class="eotm" id="eotm-wrap" hidden><div class="board-label">Emote of the month</div><div id="eotm"></div></div>
+      </div>
+      <ol class="hs-list" id="podium"></ol>
+    </section>
+    <h2 class="all-title" id="all">All VODs</h2>
+    <div class="controls">
+      <input id="q" type="search" placeholder="Search VODs…">
+      <div class="seg" id="sort">
+        <button data-sort="recent" class="active">Recent</button>
+        <button data-sort="popular">Popular</button>
+      </div>
+      <select id="game"><option value="">All games</option></select>
+      <span class="count" id="count"></span>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="more-wrap"><button class="more" id="more" type="button" hidden>Show more</button></div>
+    <section class="clips" id="clips" hidden>
+      <h2 id="clips-title">Top clips this month</h2>
+      <div class="clip-row" id="clip-row"></div>
+    </section>
+  </main>
+  <div class="modal" id="clip-modal" hidden role="dialog" aria-modal="true" aria-label="Clip">
+    <div class="modal-box">
+      <button class="modal-close" id="clip-close" aria-label="Close">✕</button>
+      <div class="modal-frame" id="clip-frame"></div>
+    </div>
+  </div>
+  <footer class="site-foot">♪ Music is removed from VODs for copyright reasons ♪<br><a href="https://twitch.tv/itsmotch" target="_blank" rel="noopener">Follow on Twitch</a> · <a href="privacy.html">Privacy</a><br><span class="homage">heavily inspired by <a href="https://poke.gg/" target="_blank" rel="noopener">poke.gg</a> 💚 long live Bogg Dann</span></footer>
+  <script src="common.js"></script>
+  <script src="anim.js" defer></script>
+  <script src="index.js"></script>
+  <script src="https://embed.twitch.tv/embed/v1.js"></script>
+  <script src="live.js"></script>
+  <script src="board.js"></script>
+  <script src="clips.js"></script>
+  <script src="schedule.js"></script>
+  <script src="shinies.js"></script>
+  <script src="osrs.js"></script>
+  <script src="home-extra.js"></script>
+</body>
+</html>

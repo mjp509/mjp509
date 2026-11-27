@@ -1,0 +1,310 @@
+#!/usr/bin/env python3
+"""Generate site/v/<id>/index.html (watch page with link-preview tags) for each VOD. Run at deploy."""
+import html
+import json
+import os
+
+import vodlib
+
+SITE = vodlib.ROOT / "site"
+
+
+def fmt_dur(s):
+    h, m = divmod(int(s) // 60, 60)
+    return f"{h}h {m}m" if h else f"{m}m"
+
+
+def slug(name):
+    import re
+    return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-") or "game"
+
+
+def game_pages(vods, site):
+    """site/game/<slug>/index.html for every game played, so each game has its own indexable page."""
+    template = (SITE / "game.html").read_text(encoding="utf-8")
+    games = {}
+    for v in vods:
+        for g in {v.get("game")} | {c.get("game") for c in v.get("chapters", [])}:
+            if g:
+                games.setdefault(g, []).append(v)
+    e = lambda t: html.escape(str(t), quote=True)
+    art = vodlib.load(vodlib.DATA / "games.json", {})
+    for g, vs in games.items():
+        url = f"{site}/game/{slug(g)}/" if site else ""
+        img = art.get(g) or f"https://static-cdn.jtvnw.net/ttv-boxart/{g.replace(' ', '%20')}-285x380.jpg"
+        hours = sum(v.get("duration", 0) for v in vs) / 3600
+        desc = (f"Every {g} stream by itsmotch with full Twitch chat replay. {len(vs)} VOD{'s' if len(vs) != 1 else ''}, "
+                f"{hours:.0f} hours" + (", plus the shiny log." if g == "PokeMMO" else "."))
+        head = (f"<title>{e(g)} VODs · itsmotch</title>\n  <meta name=\"description\" content=\"{e(desc)}\">\n"
+                f"  <meta property=\"og:title\" content=\"{e(g)} VODs · itsmotch\">\n  <meta property=\"og:description\" content=\"{e(desc)}\">"
+                + f"\n  <meta property=\"og:type\" content=\"website\">\n  <meta property=\"og:image\" content=\"{e(img)}\">"
+                + "\n  <meta name=\"twitter:card\" content=\"summary\">"
+                + (f"\n  <link rel=\"canonical\" href=\"{e(url)}\">\n  <meta property=\"og:url\" content=\"{e(url)}\">" if url else ""))
+        if url:
+            ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": f"{g} VODs · itsmotch", "url": url, "description": desc,
+                  "image": img, "about": {"@type": "VideoGame", "name": g},
+                  "mainEntity": {"@type": "ItemList", "itemListElement": [
+                      {"@type": "ListItem", "position": i + 1, "url": f"{site}/v/{v['id']}/", "name": v["title"]}
+                      for i, v in enumerate(sorted(vs, key=lambda v: v.get("date", ""), reverse=True)[:30])]}}
+            head += f'\n  <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script>'
+        page = (template.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n  <base href="../../">', 1)
+                .replace("<title>Game VODs · itsmotch</title>", head, 1)
+                .replace('  <meta name="robots" content="noindex">\n', "", 1)
+                .replace('<h1 class="page-title" id="game-title"></h1>', f'<h1 class="page-title" id="game-title">{e(g)} VODs</h1>', 1)
+                .replace("<body>", f'<body data-game="{e(g)}">', 1))
+        out = SITE / "game" / slug(g)
+        out.mkdir(parents=True, exist_ok=True)
+        (out / "index.html").write_text(page, encoding="utf-8")
+    return sorted(games, key=lambda g: -len(games[g]))
+
+
+def fmt_time(s):
+    h, rem = divmod(int(s), 3600)
+    return f"{h}:{rem // 60:02d}:{rem % 60:02d}" if h else f"{rem // 60}:{rem % 60:02d}"
+
+
+def fmt_date(iso):
+    from datetime import datetime
+    try:
+        from zoneinfo import ZoneInfo  # streamer's local day, matching what viewers in Saskatoon see
+        return datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(ZoneInfo("America/Regina")).strftime("%b %-d, %Y")
+    except ValueError:
+        return ""
+
+
+def iso_duration(sec):
+    h, rem = divmod(int(sec), 3600)
+    return f"PT{h}H{rem // 60}M{rem % 60}S"
+
+
+def meta(title, desc, image, page_title=None):
+    e = lambda s: html.escape(s, quote=True)
+    return (f'<title>{e(page_title or title)}</title>\n'
+            f'  <meta name="description" content="{e(desc)}">\n'
+            f'  <meta property="og:type" content="video.other">\n'
+            f'  <meta property="og:site_name" content="itsmotch VODs">\n'
+            f'  <meta property="og:title" content="{e(title)}">\n'
+            f'  <meta property="og:description" content="{e(desc)}">\n'
+            f'  <meta property="og:image" content="{e(image)}">\n'
+            f'  <meta name="twitter:card" content="summary_large_image">\n'
+            f'  <meta name="theme-color" content="#a970ff">')
+
+
+def round_favicon(url):
+    try:
+        import io
+        import urllib.request
+        from PIL import Image, ImageDraw
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "vod-site"}), timeout=30) as r:
+            img = Image.open(io.BytesIO(r.read())).convert("RGBA")
+        size, big = 128, 512
+        img = img.resize((big, big), Image.LANCZOS)
+        mask = Image.new("L", (big, big), 0)
+        ImageDraw.Draw(mask).ellipse((0, 0, big - 1, big - 1), fill=255)
+        img.putalpha(mask)
+        img.resize((size, size), Image.LANCZOS).save(SITE / "favicon.png")
+        return "favicon.png"
+    except Exception as e:
+        print(f"round favicon skipped: {e}")
+        return url
+
+
+def add_tracking():
+    """Google Analytics (repo variable GA_ID) and Search Console verification (GSC_VERIFY), when set."""
+    import re
+    ga = os.environ.get("GA_ID", "").strip()
+    gsc = os.environ.get("GSC_VERIFY", "").strip()
+    gsc = re.sub(r'.*content="([^"]+)".*', r"\1", gsc)  # accept the whole <meta> tag too
+    head = ""
+    if re.fullmatch(r"GTM-[A-Z0-9]{4,16}", ga):  # newer Google tag container, as shown in Google's setup page
+        head += (f'  <script async src="https://www.googletagmanager.com/gtm.js?id={ga}"></script>\n'
+                 "  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}"
+                 "gtag('js',new Date());</script>\n")
+    elif re.fullmatch(r"G-[A-Z0-9]{4,16}", ga):
+        head += (f'  <script async src="https://www.googletagmanager.com/gtag/js?id={ga}"></script>\n'
+                 f"  <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}"
+                 f"gtag('js',new Date());gtag('config','{ga}');</script>\n")
+    elif ga:
+        print(f"GA_ID '{ga}' doesn't look like a G-XXXXXXX or GTM-XXXXXXX ID; skipped")
+    if re.fullmatch(r"[A-Za-z0-9_-]{20,100}", gsc):
+        head += f'  <meta name="google-site-verification" content="{gsc}">\n'
+    elif gsc:
+        print("GSC_VERIFY doesn't look like a Search Console token; skipped")
+    if not head:
+        return
+    pages = ([SITE / n for n in ("index.html", "vod.html", "stats.html", "privacy.html", "404.html", "profile.html", "shinies.html", "osrs.html")]
+             + list((SITE / "v").glob("*/index.html")) + list((SITE / "game").glob("*/index.html")))
+    for f in pages:
+        if f.exists():
+            s = f.read_text(encoding="utf-8")
+            if "googletagmanager" not in s and "google-site-verification" not in s:
+                f.write_text(s.replace("<head>\n", "<head>\n" + head, 1) if "<head>\n" in s else s.replace("</head>", head + "</head>", 1), encoding="utf-8")
+
+
+def page_meta(site, image):
+    """Canonical link and link-preview tags for the hand-written pages that are in the sitemap."""
+    if not site:
+        return
+    e = lambda t: html.escape(str(t), quote=True)
+    pages = {"shinies.html": ("Shiny log · itsmotch", "Every PokeMMO shiny itsmotch has caught: encounters, method, route, nature and IVs, linked to the stream VOD."),
+             "osrs.html": ("OSRS stats · itsmotch", "itsmotch's Old School RuneScape account: skills, boss kill counts, raids, clues, pets and collection log progress."),
+             "privacy.html": ("Privacy · itsmotch VODs", "What itsmotch VODs collects (Google Analytics visit counts) and what stays in your browser.")}
+    for name, (title, desc) in pages.items():
+        f = SITE / name
+        s = f.read_text(encoding="utf-8")
+        if 'rel="canonical"' in s:
+            continue
+        url = f"{site}/{name}"
+        tags = (f'\n  <link rel="canonical" href="{e(url)}">\n  <meta property="og:type" content="website">'
+                f'\n  <meta property="og:url" content="{e(url)}">\n  <meta property="og:title" content="{e(title)}">'
+                f'\n  <meta property="og:description" content="{e(desc)}">\n  <meta property="og:image" content="{e(image)}">'
+                f'\n  <meta name="twitter:card" content="summary">')
+        if '<meta name="description"' not in s:
+            tags = f'\n  <meta name="description" content="{e(desc)}">' + tags
+        f.write_text(s.replace("</title>", "</title>" + tags, 1), encoding="utf-8")
+
+
+def bake_site_avatar():
+    """Use the site's own avatar (site/img/avatar.gif, else avatar.webp) for the header logo instead of the Twitch picture."""
+    pick = next((f"img/{n}" for n in ("avatar.gif", "avatar.webp", "avatar.png") if (SITE / "img" / n).exists()), None)
+    if not pick:
+        return
+    tag = '<img class="avatar" id="avatar" alt="">'
+    for name in ("index.html", "vod.html", "stats.html", "privacy.html", "game.html", "profile.html", "shinies.html", "osrs.html", "404.html"):
+        f = SITE / name
+        s = f.read_text(encoding="utf-8")
+        src = "/" + pick if name == "404.html" else pick  # 404 is served at any path
+        f.write_text(s.replace(tag, f'<img class="avatar" id="avatar" alt="itsmotch" src="{src}" data-fixed>', 1), encoding="utf-8")
+
+
+def bake_avatar(avatar):
+    fav = round_favicon(avatar)
+    for name in ("index.html", "vod.html", "stats.html", "privacy.html", "game.html", "profile.html", "shinies.html", "osrs.html"):
+        f = SITE / name
+        s = f.read_text(encoding="utf-8")
+        s = s.replace('id="favicon" href="https://unavatar.io/twitch/itsmotch"', f'id="favicon" href="{fav}"')
+        f.write_text(s.replace("https://unavatar.io/twitch/itsmotch", avatar), encoding="utf-8")
+
+
+def main():
+    channel = vodlib.load(vodlib.DATA / "channel.json", {})
+    if channel.get("avatar"):
+        bake_avatar(channel["avatar"])
+    bake_site_avatar()
+    site = os.environ.get("SITE_URL", "").rstrip("/")
+    if site.startswith("http://"):  # Pages reports http even with Enforce HTTPS on
+        site = "https://" + site[len("http://"):]
+    page_meta(site, channel.get("avatar") or (f"{site}/img/avatar.webp" if site else ""))
+    template = (SITE / "vod.html").read_text(encoding="utf-8")
+    vods = vodlib.load(vodlib.VODS, [])
+    moments = vodlib.load(vodlib.DATA / "moments.json", None) or vodlib.load(vodlib.DATA / "stats.json", {}).get("moments", {})
+    e = lambda t: html.escape(str(t), quote=True)
+    person = {"@type": "Person", "name": "itsmotch", "url": "https://www.twitch.tv/itsmotch"}
+    for v in vods:
+        game, date, dur = v.get("game", ""), fmt_date(v.get("date", "")), fmt_dur(v.get("duration", 0))
+        off = v.get("offset", 0) or 0
+        msgs = v.get("messages", 0)
+        desc = (f"itsmotch {game + ' ' if game else ''}stream{' from ' + date if date else ''} ({dur}). "
+                f"Watch the full Twitch VOD with chat replay" + (f" and all {msgs:,} chat messages." if msgs else "."))
+        summary = (f"itsmotch streamed {game or 'live'} for {dur}{' on ' + date if date else ''}"
+                   + (f", with {msgs:,} chat messages" if msgs else "") + ". Chat replays in sync with the video.")
+        thumb = f"https://i.ytimg.com/vi/{v['youtube']}/hqdefault.jpg"
+        url = f"{site}/v/{v['id']}/" if site else ""
+        views = (v.get("yt_views") or 0) + (v.get("twitch_views") or 0)
+        ld = {"@context": "https://schema.org", "@type": "VideoObject", "name": v["title"], "description": desc,
+              "thumbnailUrl": [thumb, f"https://i.ytimg.com/vi/{v['youtube']}/mqdefault.jpg"],
+              "uploadDate": v.get("date", ""), "duration": iso_duration(v.get("duration", 0)),
+              "embedUrl": f"https://www.youtube.com/embed/{v['youtube']}", "inLanguage": "en",
+              "author": person, "creator": person, "genre": game or None,
+              "interactionStatistic": {"@type": "InteractionCounter", "interactionType": {"@type": "WatchAction"}, "userInteractionCount": views}}
+        if url:
+            ld["url"] = url
+            clips = [(c["t"], c["game"]) for c in v.get("chapters", []) if len(v.get("chapters", [])) > 1]
+            clips += [(m["t"], "Chat moment" + (f": {', '.join(m['words'][:3])}" if m.get("words") else ""))
+                      for m in sorted(moments.get(v["id"], []), key=lambda m: -m.get("x", 0))[:6]]
+            parts = []
+            for t, name in sorted(clips):
+                start = max(0, int(t - off))
+                parts.append({"@type": "Clip", "name": name, "startOffset": start, "url": f"{url}?t={start}"})
+            for i, c in enumerate(parts):
+                c["endOffset"] = parts[i + 1]["startOffset"] if i + 1 < len(parts) else int(v.get("duration", 0) - off)
+            parts = [c for c in parts if c["endOffset"] > c["startOffset"]]
+            if parts:
+                ld["hasPart"] = parts
+        ld = {k: x for k, x in ld.items() if x is not None}
+        crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "itsmotch VODs", "item": f"{site}/"},
+            {"@type": "ListItem", "position": 2, "name": v["title"], "item": url}]} if url else None
+        jsonld = lambda o: f'\n  <script type="application/ld+json">{json.dumps(o, ensure_ascii=False).replace("</", "<\\/")}</script>'
+        extra = ((f'\n  <link rel="canonical" href="{e(url)}">\n  <meta property="og:url" content="{e(url)}">' if url else "")
+                 + f'\n  <meta property="og:image:width" content="480">\n  <meta property="og:image:height" content="360">'
+                 + (f'\n  <meta property="video:duration" content="{int(v.get("duration", 0))}">'
+                    f'\n  <meta property="video:release_date" content="{e(v.get("date", ""))}">')
+                 + jsonld(ld) + (jsonld(crumbs) if crumbs else ""))
+        page_title = " · ".join(x for x in [v["title"], f"{game} VOD" if game else "VOD", "itsmotch"] if x)
+        meta_line = " · ".join(x for x in [date, game, fmt_time(v.get("duration", 0))] if x)
+        page = (template
+                .replace('<meta charset="utf-8">', '<meta charset="utf-8">\n  <base href="../../">', 1)
+                .replace("<title>itsmotch VODs</title>", meta(v["title"], desc, thumb, page_title) + extra, 1)
+                .replace('<meta name="robots" content="noindex">', "", 1)
+                .replace('<h1 id="title"></h1>', f'<h1 id="title">{e(v["title"])}</h1>', 1)
+                .replace('<div class="meta" id="meta"></div>', f'<div class="meta" id="meta">{e(meta_line)}</div>', 1)
+                .replace('<p class="summary" id="summary"></p>', f'<p class="summary" id="summary">{e(summary)}</p>', 1)
+                .replace("<body>", f'<body data-vod="{e(v["id"])}">', 1))
+        page = page.replace('<meta name="description" content="Every itsmotch stream, with chat replay.">', "", 1)
+        out = SITE / "v" / v["id"]
+        out.mkdir(parents=True, exist_ok=True)
+        (out / "index.html").write_text(page, encoding="utf-8")
+
+    games = game_pages(vods, site)
+    if site:
+        def entry(v):
+            x = html.escape
+            dur, day, date = int(v.get("duration", 0)), v.get("date", "")[:10], v.get("date", "")
+            about = " ".join(w for w in ["itsmotch", v.get("game", ""), "stream with Twitch chat replay"] if w)
+            video = (f"<video:thumbnail_loc>https://i.ytimg.com/vi/{v['youtube']}/hqdefault.jpg</video:thumbnail_loc>"
+                     f"<video:title>{x(v['title'])}</video:title><video:description>{x(about)}</video:description>"
+                     f"<video:player_loc>https://www.youtube.com/embed/{v['youtube']}</video:player_loc>"
+                     + (f"<video:duration>{min(dur, 28800)}</video:duration>" if dur else "")
+                     + (f"<video:publication_date>{date}</video:publication_date>" if date else ""))
+            lastmod = f"<lastmod>{day}</lastmod>" if day else ""
+            return f"  <url><loc>{x(site + '/v/' + v['id'] + '/')}</loc>{lastmod}\n    <video:video>{video}</video:video></url>\n"
+        home_mod = f"<lastmod>{vods[0].get('date', '')[:10]}</lastmod>" if vods and vods[0].get("date") else ""
+        (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">\n'
+            f"  <url><loc>{site}/</loc>{home_mod}</url>\n  <url><loc>{site}/shinies.html</loc></url>\n  <url><loc>{site}/osrs.html</loc></url>\n"
+            + "".join(f"  <url><loc>{html.escape(site + '/game/' + slug(g) + '/')}</loc></url>\n" for g in games)
+            + "".join(entry(v) for v in vods) + "</urlset>\n", encoding="utf-8")
+        (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {site}/sitemap.xml\n", encoding="utf-8")
+
+    if channel.get("avatar"):
+        idx = SITE / "index.html"
+        s = idx.read_text(encoding="utf-8")
+        e = lambda t: html.escape(t, quote=True)
+        desc = "watch all of itsmotchs vods with chat replay"  # Discord card text (og:description)
+        seo = ("Watch every itsmotch Twitch stream with full chat replay: PokeMMO shiny hunts, OSRS and more, "
+               "plus clips, chat highscores, the shiny log and the schedule.")
+        s = s.replace('<meta name="description" content="Every itsmotch stream, with chat replay.">',
+                      f'<meta name="description" content="{e(seo)}">\n'
+                      f'  <meta property="og:type" content="website">\n'
+                      f'  <meta property="og:title" content="itsmotch">\n'
+                      f'  <meta property="og:description" content="{e(desc)}">\n'
+                      f'  <meta property="og:image" content="{e(channel["avatar"])}">\n'
+                      f'  <meta name="twitter:card" content="summary_large_image">', 1)
+        if site:
+            ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "itsmotch VODs", "url": f"{site}/",
+                   "about": {"@type": "Person", "name": "itsmotch", "url": "https://www.twitch.tv/itsmotch", "image": channel["avatar"]}},
+                  {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [
+                      {"@type": "ListItem", "position": i + 1, "url": f"{site}/v/{v['id']}/", "name": v["title"]}
+                      for i, v in enumerate(vods[:30])]}]
+            s = s.replace("  <link rel=\"stylesheet\" href=\"style.css\">",
+                          f'  <link rel="canonical" href="{site}/">\n'
+                          f'  <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script>\n'
+                          '  <link rel="stylesheet" href="style.css">', 1)
+        idx.write_text(s, encoding="utf-8")
+    add_tracking()
+    print(f"pages: {len(vods)} VOD pages")
+
+
+if __name__ == "__main__":
+    main()
