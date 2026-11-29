@@ -383,14 +383,18 @@ header nav.site-nav { margin-left: auto; display: flex; align-items: center; gap
 /* Comfortable tap targets for small text links */
 .see-all { display: inline-block; padding: 6px 0; }
 .site-foot a { display: inline-block; padding: 4px 2px; }
-/* "take it, use it" open-source link: first line of the footer, bold with a shimmer and a swaying bouquet */
+/* "take it, use it" open-source link: first line of the footer, neon pink (from the avatar) with swaying bouquets */
 .site-foot .oss { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 8px; padding: 4px 0;
   font-size: 15px; font-weight: 800; text-decoration: none; transition: transform .2s ease; }
 .site-foot .oss:hover { transform: translateY(-1px); }
-.site-foot .oss:hover .oss-t { text-decoration: underline; text-decoration-color: #a970ff88; text-underline-offset: 4px; }
-.oss-t { background: linear-gradient(90deg, #a970ff, #4ade80, #c9a7ff, #a970ff) 0 0 / 300% 100%; -webkit-background-clip: text;
-  background-clip: text; color: transparent; animation: oss-shine 5s linear infinite; }
+.site-foot .oss:hover .oss-t { text-decoration: underline; text-decoration-color: #e070e088; text-underline-offset: 4px; }
+.oss-t { color: #ffe3ff; animation: oss-neon 5s linear infinite;
+  text-shadow: 0 0 2px #fff, 0 0 6px #e070e0, 0 0 12px #e070e0, 0 0 22px #c94fd0, 0 0 38px #a93fb8; }
 .oss-f { display: inline-block; font-size: 18px; transform-origin: 50% 90%; animation: oss-sway 2.6s ease-in-out infinite; }
 .oss-f2 { animation-delay: -1.3s; }
-@keyframes oss-shine { to { background-position: 300% 0; } }
+@keyframes oss-neon {  /* neon sign: steady glow, soft breathing, the odd flicker */
+  0%, 16%, 20%, 23%, 61%, 64%, 100% { color: #ffe3ff; text-shadow: 0 0 2px #fff, 0 0 6px #e070e0, 0 0 12px #e070e0, 0 0 22px #c94fd0, 0 0 38px #a93fb8; }
+  40% { color: #ffd2ff; text-shadow: 0 0 1px #fff, 0 0 4px #e070e0, 0 0 8px #e070e0, 0 0 14px #c94fd0, 0 0 24px #a93fb8; }
+  18%, 21.5%, 62.5% { color: #9c5aa0; text-shadow: 0 0 2px #e070e044; }
+}
 @keyframes oss-sway { 0%, 100% { transform: rotate(-12deg); } 50% { transform: rotate(12deg); } }
