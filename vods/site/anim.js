@@ -27,8 +27,31 @@
     }
   }, { rootMargin: "0px 0px -6% 0px" });
 
+  // Neon: section headings stutter on once; progress bars fill up as they come into view
+  const HEADS = ".box-head h2, .all-title", TUBES = ".clog-bar > i, .o-bar > i, .lk .bar > i";
+  const neon = new IntersectionObserver(entries => {
+    for (const e of entries) {
+      if (!e.isIntersecting) continue;
+      const el = e.target;
+      neon.unobserve(el);
+      if (el.matches(HEADS)) {
+        el.classList.add("neon-on");
+        el.addEventListener("animationend", () => el.classList.remove("neon-on"), { once: true });
+      } else {
+        requestAnimationFrame(() => { el.classList.add("tube-go"); el.classList.remove("tube-wait"); });
+        el.addEventListener("transitionend", () => el.classList.remove("tube-go"), { once: true });
+      }
+    }
+  }, { threshold: .5 });
+
   const scan = root => {
     if (!root.querySelectorAll) return;
+    for (const el of [...(root.matches?.(HEADS + "," + TUBES) ? [root] : []), ...root.querySelectorAll(HEADS + "," + TUBES)]) {
+      if (el.dataset.neon) continue;
+      el.dataset.neon = "1";
+      if (el.matches(TUBES)) el.classList.add("tube-wait");
+      neon.observe(el);
+    }
     const els = [...(root.matches?.(SEL) ? [root] : []), ...root.querySelectorAll(SEL)];
     for (const el of els) {
       if (el.dataset.anim) continue;

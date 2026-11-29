@@ -161,8 +161,8 @@
 #stats .locked-h { margin-top: 18px; }
 .locked { display: grid; gap: 8px; }
 .lk { display: grid; grid-template-columns: 1fr 140px 230px; gap: 14px; align-items: center; font-size: 14px; }
-.lk .bar { height: 6px; background: var(--panel-2); border-radius: 3px; overflow: hidden; }
-.lk .bar i { display: block; height: 100%; background: var(--accent); border-radius: 3px; }
+.lk .bar { height: 6px; background: var(--panel-2); border-radius: 3px; }
+.lk .bar i { display: block; height: 100%; border-radius: 3px; background: #ffd0f6; box-shadow: 0 0 2px #fff, 0 0 6px var(--neon), 0 0 12px #e84bd099; }
 .lk .n { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; }
 @media (max-width: 560px) { .lk { grid-template-columns: 1fr auto; } .lk .bar { grid-column: 1 / -1; grid-row: 2; } }
 
