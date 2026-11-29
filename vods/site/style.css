@@ -383,3 +383,13 @@ header nav.site-nav { margin-left: auto; display: flex; align-items: center; gap
 /* Comfortable tap targets for small text links */
 .see-all { display: inline-block; padding: 6px 0; }
 .site-foot a { display: inline-block; padding: 4px 2px; }
+/* "take it, use it" open-source link: first line of the footer, bold with a shimmer and a swaying bouquet */
+.site-foot .oss { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 10px; padding: 7px 16px; border-radius: 999px;
+  font-size: 15px; font-weight: 800; text-decoration: none; background: #a970ff14; border: 1px solid #a970ff55;
+  transition: background-color .2s ease, border-color .2s ease, transform .2s ease; }
+.site-foot .oss:hover { background: #a970ff26; border-color: var(--accent); transform: translateY(-1px); }
+.oss-t { background: linear-gradient(90deg, #a970ff, #4ade80, #c9a7ff, #a970ff) 0 0 / 300% 100%; -webkit-background-clip: text;
+  background-clip: text; color: transparent; animation: oss-shine 5s linear infinite; }
+.oss-f { display: inline-block; font-size: 18px; transform-origin: 50% 90%; animation: oss-sway 2.6s ease-in-out infinite; }
+@keyframes oss-shine { to { background-position: 300% 0; } }
+@keyframes oss-sway { 0%, 100% { transform: rotate(-12deg); } 50% { transform: rotate(12deg); } }
