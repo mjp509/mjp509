@@ -11,7 +11,7 @@ from pathlib import Path
 
 import vodlib
 
-CHANNEL = os.environ.get("TWITCH_CHANNEL", "itsmotch")
+CHANNEL = vodlib.cfg("channel", "TWITCH_CHANNEL", "itsmotch").lower()
 TDL = os.environ.get("TDL", "TwitchDownloaderCLI")
 
 
@@ -43,8 +43,9 @@ def save_clips(helix, uid):
 
 def save_shinies():
     """Shiny showcase from shinyboard.net (public profile), for the shiny log."""
-    user = os.environ.get("SHINYBOARD_USER", "").strip() or "Mitchell"
+    user = vodlib.cfg("shinyboard_user", "SHINYBOARD_USER")
     if not user:
+        (vodlib.DATA / "shinies.json").unlink(missing_ok=True)
         return
     import html as htmllib
     import urllib.request
@@ -83,6 +84,26 @@ def save_osrs():
         osrs.build()
     except Exception as e:
         print(f"::warning::OSRS overview skipped: {e}")
+
+
+def save_weekly():
+    """Usual stream days from config.json, shown when the Twitch schedule is empty."""
+    from zoneinfo import ZoneInfo
+    s = vodlib.cfg("schedule") or {}
+    path = vodlib.DATA / "weekly.json"
+    if not isinstance(s, dict) or not s.get("days"):
+        path.unlink(missing_ok=True)
+        return
+    off = datetime.now(ZoneInfo(vodlib.cfg("time_zone", default="UTC"))).utcoffset().total_seconds() / 3600
+    vodlib.save(path, {**s, "utc_offset": int(off) if off == int(off) else off})
+
+
+def reset_data(old):
+    """The channel in config.json changed (e.g. a fresh copy of this repo): drop the old channel's VODs, chat and stats."""
+    print(f"Channel changed from {old}: clearing the old channel's data")
+    for f in [vodlib.VODS, vodlib.PENDING, vodlib.ROOT / "uploads.json", *(vodlib.DATA / "chat").glob("*.json"),
+              *vodlib.DATA.glob("*.json"), *(vodlib.ROOT / "insights").glob("*.json")]:
+        f.unlink(missing_ok=True)
 
 
 def save_schedule(helix, uid):
@@ -138,6 +159,9 @@ def save_avatars(helix):
 def save_new_chats():
     helix = twitch()
     user = helix(f"users?login={CHANNEL}")[0]
+    old = vodlib.load(vodlib.DATA / "channel.json", {})
+    if old.get("id") and old["id"] != user["id"]:
+        reset_data(old.get("name"))
     vodlib.save(vodlib.DATA / "channel.json", {"id": user["id"], "name": user.get("display_name", CHANNEL), "avatar": user.get("profile_image_url", "")})
     save_clips(helix, user["id"])
     live = helix(f"streams?user_id={user['id']}")
@@ -281,6 +305,7 @@ if __name__ == "__main__":
     except Exception as e:
         print(f"::warning::Couldn't fold live monitor data: {e}")
     save_new_chats()
+    save_weekly()
     save_shinies()
     save_osrs()
     match_youtube()
