@@ -87,7 +87,7 @@ def meta(title, desc, image, page_title=None):
             f'  <meta property="og:description" content="{e(desc)}">\n'
             f'  <meta property="og:image" content="{e(image)}">\n'
             f'  <meta name="twitter:card" content="summary_large_image">\n'
-            f'  <meta name="theme-color" content="#e84bd0">')
+            f'  <meta name="theme-color" content="#f47ee4">')
 
 
 def round_favicon(url):

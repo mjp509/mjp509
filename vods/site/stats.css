@@ -73,7 +73,7 @@
   background: var(--bg); scrollbar-width: none; }
 .tabs button { background: none; border: 0; color: var(--muted); font: inherit; font-weight: 600; padding: 8px 14px; border-radius: 8px; cursor: pointer; white-space: nowrap; }
 .tabs button:hover { color: var(--text); background: var(--panel); }
-.tabs button.active { color: #fff; background: var(--accent); }
+.tabs button.active { color: var(--on-accent); background: var(--accent); }
 #stats { padding-top: 6px; }
 .sub { color: var(--muted); font-size: 13px; font-weight: 400; }
 #stats h3 { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 18px 0 8px; }
@@ -114,7 +114,7 @@
 .seg-wrap { flex-wrap: wrap; gap: 6px; padding: 6px; margin: 10px 0 2px; width: fit-content; max-width: 100%; }
 .seg-wrap button { background: var(--panel-2); padding: 6px 12px; }
 .seg-wrap button:hover { color: var(--text); }
-.seg-wrap button.active { background: var(--accent); color: #fff; }
+.seg-wrap button.active { background: var(--accent); color: var(--on-accent); }
 .mini-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 8px; margin-top: 12px; }
 .mini-tiles div { background: var(--panel-2); border-radius: 8px; padding: 8px 10px; }
 .mini-tiles b { display: block; font-size: 19px; font-variant-numeric: tabular-nums; }
@@ -171,7 +171,7 @@
 .clip-btn { font-size: 12px; font-weight: 700; color: var(--accent); border: 1px solid #e84bd066; border-radius: 6px; padding: 4px 8px; white-space: nowrap; }
 .clip-btn:hover { background: #e84bd022; }
 @media (max-width: 560px) { .clip { grid-template-columns: auto 1fr; } .clip .x, .clip-btn { justify-self: start; } }
-.copy-btn { background: var(--accent); color: #fff; border: 0; border-radius: 8px; padding: 7px 12px; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+.copy-btn { background: var(--accent); color: var(--on-accent); border: 0; border-radius: 8px; padding: 7px 12px; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
 .week-best { margin: 12px 0 0; font-size: 14px; line-height: 1.5; }
 .week-best a { color: var(--accent); font-weight: 700; }
 .greet-list { display: flex; flex-wrap: wrap; gap: 6px; }
