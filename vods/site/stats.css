@@ -169,9 +169,10 @@
 /* clip buttons, weekly, greet */
 .clip { grid-template-columns: auto 1fr auto auto; }
 .clip-btn { font-size: 12px; font-weight: 700; color: var(--accent); border: 1px solid #e84bd066; border-radius: 6px; padding: 4px 8px; white-space: nowrap; }
-.clip-btn:hover { background: #e84bd022; }
+.clip-btn:hover { background: #e84bd022; box-shadow: var(--edge-glow); }
 @media (max-width: 560px) { .clip { grid-template-columns: auto 1fr; } .clip .x, .clip-btn { justify-self: start; } }
-.copy-btn { background: var(--accent); color: var(--on-accent); border: 0; border-radius: 8px; padding: 7px 12px; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+.copy-btn { background: var(--accent); color: var(--on-accent); border: 0; border-radius: 8px; padding: 7px 12px; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; transition: background-color .3s, box-shadow .35s; }
+.copy-btn:hover { background: #ff9cee; box-shadow: var(--btn-glow); }
 .week-best { margin: 12px 0 0; font-size: 14px; line-height: 1.5; }
 .week-best a { color: var(--accent); font-weight: 700; }
 .greet-list { display: flex; flex-wrap: wrap; gap: 6px; }
