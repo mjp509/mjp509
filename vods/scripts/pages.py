@@ -67,7 +67,7 @@ def fmt_date(iso):
     from datetime import datetime
     try:
         from zoneinfo import ZoneInfo  # streamer's local day, matching what viewers in Saskatoon see
-        return datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(ZoneInfo("America/Regina")).strftime("%b %-d, %Y")
+        return datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(ZoneInfo(vodlib.cfg("time_zone", default="UTC"))).strftime("%b %-d, %Y")
     except ValueError:
         return ""
 
@@ -141,6 +141,31 @@ def add_tracking():
                 f.write_text(s.replace("<head>\n", "<head>\n" + head, 1) if "<head>\n" in s else s.replace("</head>", head + "</head>", 1), encoding="utf-8")
 
 
+def rebrand(channel):
+    """The pages say "itsmotch" as a placeholder; swap in the channel from config.json (no-op for itsmotch)."""
+    if not channel or channel.lower() == "itsmotch":
+        return
+    files = [f for ext in ("*.html", "*.js", "*.css", "*.xml", "*.txt") for f in SITE.rglob(ext) if "data" not in f.relative_to(SITE).parts]
+    for f in files:
+        s = f.read_text(encoding="utf-8")
+        if "itsmotch" in s:
+            f.write_text(s.replace("itsmotch", channel), encoding="utf-8")
+
+
+def drop_unused():
+    """No shiny log / OSRS data (not set in config.json): remove those pages and their nav links."""
+    import re
+    for data, page in (("shinies.json", "shinies.html"), ("osrs.json", "osrs.html")):
+        if (vodlib.DATA / data).exists():
+            continue
+        (SITE / page).unlink(missing_ok=True)
+        link = re.compile(r'<a href="[./]*' + re.escape(page) + r'"[^>]*>.*?</a>')
+        for f in SITE.rglob("*.html"):
+            s = f.read_text(encoding="utf-8")
+            if page in s:
+                f.write_text(link.sub("", s), encoding="utf-8")
+
+
 def page_meta(site, image):
     """Canonical link and link-preview tags for the hand-written pages that are in the sitemap."""
     if not site:
@@ -191,7 +216,7 @@ def main():
     if channel.get("avatar"):
         bake_avatar(channel["avatar"])
     bake_site_avatar()
-    site = os.environ.get("SITE_URL", "").rstrip("/")
+    site = (os.environ.get("SITE_URL", "") or vodlib.cfg("site_url")).rstrip("/")
     if site.startswith("http://"):  # Pages reports http even with Enforce HTTPS on
         site = "https://" + site[len("http://"):]
     page_meta(site, channel.get("avatar") or (f"{site}/img/avatar.webp" if site else ""))
@@ -272,7 +297,8 @@ def main():
         home_mod = f"<lastmod>{vods[0].get('date', '')[:10]}</lastmod>" if vods and vods[0].get("date") else ""
         (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">\n'
-            f"  <url><loc>{site}/</loc>{home_mod}</url>\n  <url><loc>{site}/shinies.html</loc></url>\n  <url><loc>{site}/osrs.html</loc></url>\n"
+            f"  <url><loc>{site}/</loc>{home_mod}</url>\n"
+            + "".join(f"  <url><loc>{site}/{p}</loc></url>\n" for p, d in (("shinies.html", "shinies.json"), ("osrs.html", "osrs.json")) if (vodlib.DATA / d).exists())
             + "".join(f"  <url><loc>{html.escape(site + '/game/' + slug(g) + '/')}</loc></url>\n" for g in games)
             + "".join(entry(v) for v in vods) + "</urlset>\n", encoding="utf-8")
         (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {site}/sitemap.xml\n", encoding="utf-8")
@@ -281,9 +307,8 @@ def main():
         idx = SITE / "index.html"
         s = idx.read_text(encoding="utf-8")
         e = lambda t: html.escape(t, quote=True)
-        desc = "watch all of itsmotchs vods with chat replay"  # Discord card text (og:description)
-        seo = ("Watch every itsmotch Twitch stream with full chat replay: PokeMMO shiny hunts, OSRS and more, "
-               "plus clips, chat highscores, the shiny log and the schedule.")
+        desc = vodlib.cfg("tagline", default="Every itsmotch stream with chat replay")  # Discord card text (og:description)
+        seo = vodlib.cfg("seo_description", default="Watch every itsmotch Twitch stream with full chat replay.")
         s = s.replace('<meta name="description" content="Every itsmotch stream, with chat replay.">',
                       f'<meta name="description" content="{e(seo)}">\n'
                       f'  <meta property="og:type" content="website">\n'
@@ -303,6 +328,8 @@ def main():
                           '  <link rel="stylesheet" href="style.css">', 1)
         idx.write_text(s, encoding="utf-8")
     add_tracking()
+    rebrand(vodlib.cfg("channel", "TWITCH_CHANNEL", "itsmotch"))
+    drop_unused()
     print(f"pages: {len(vods)} VOD pages")
 
 

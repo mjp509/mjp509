@@ -73,7 +73,7 @@ def moments(chat, duration, skip_names=(), n=10):
 
 def main():
     channel = vodlib.load(vodlib.DATA / "channel.json", {})
-    me = (channel.get("name") or "itsmotch").lower()
+    me = (channel.get("name") or vodlib.cfg("channel", "TWITCH_CHANNEL")).lower()
     streams = sorted(vodlib.load(vodlib.VODS, []) + vodlib.load(vodlib.PENDING, []), key=lambda v: v["date"])
 
     seen, attendance, msg_count, last_seen = set(), Counter(), Counter(), {}

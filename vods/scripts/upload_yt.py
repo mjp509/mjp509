@@ -12,7 +12,7 @@ from pathlib import Path
 import vodlib
 
 UPLOADS = vodlib.ROOT / "uploads.json"
-SITE = os.environ.get("SITE_URL", "https://vods.itsmotch.com").rstrip("/")
+SITE = vodlib.cfg("site_url", "SITE_URL").rstrip("/")
 TDL = os.environ.get("TDL", "TwitchDownloaderCLI")
 CHUNK = 64 * 1024 * 1024
 API = "https://www.googleapis.com"
