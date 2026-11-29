@@ -1,6 +1,6 @@
 (async () => {
   let data;
-  try { const r = await fetch("data/clips.json", { cache: "no-cache" }); if (r.ok) data = await r.json(); } catch {}
+  data = await getJSON("clips.json");
   if (!data || !data.clips || !data.clips.length) return;
   const section = document.getElementById("clips"), modal = document.getElementById("clip-modal"), frame = document.getElementById("clip-frame");
   document.getElementById("clips-title").textContent = data.period === "month" ? "Top clips this month" : "Top clips";

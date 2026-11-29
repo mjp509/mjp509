@@ -8,8 +8,7 @@ const XP_AT = (() => { const t = [0, 0]; let p = 0; for (let l = 1; l < 127; l++
 const ago = u => { if (!u) return ""; const d = (Date.now() / 1000 - u) / 86400; return d < 1 / 24 ? "just now" : d < 1 ? `${Math.floor(d * 24)}h ago` : d < 2 ? "yesterday" : d < 30 ? `${Math.floor(d)}d ago` : new Date(u * 1000).toLocaleDateString(undefined, { month: "short", day: "numeric" }); };
 
 async function loadOsrs() {
-  try { const r = await fetch("data/osrs.json", { cache: "no-cache" }); if (r.ok) return await r.json(); } catch {}
-  return null;
+  return getJSON("osrs.json");
 }
 
 function itemImg(id, name, cls = "") {

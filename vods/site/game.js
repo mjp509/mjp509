@@ -3,7 +3,7 @@
   const grid = document.getElementById("grid");
   let vods = [], art = {};
   try { vods = await loadVods(); } catch {}
-  try { const r = await fetch("data/games.json", { cache: "no-cache" }); if (r.ok) art = await r.json(); } catch {}
+  art = (await getJSON("games.json")) || art;
   const list = vods.filter(v => v.game === game || (v.chapters || []).some(c => c.game === game))
     .sort((a, b) => (b.date || "").localeCompare(a.date || ""));
   const hours = list.reduce((a, v) => a + (v.duration || 0), 0) / 3600;
@@ -18,8 +18,8 @@
 
   grid.innerHTML = list.map(v => `
     <a class="card" href="v/${encodeURIComponent(v.id)}/">
-      <div class="thumb shimmer"><img loading="lazy" src="https://i.ytimg.com/vi/${esc(v.youtube)}/hqdefault.jpg" alt=""
-        onload="this.classList.add('loaded');this.parentNode.classList.remove('shimmer')" onerror="this.parentNode.classList.remove('shimmer')">
+      <div class="thumb shimmer"><img loading="lazy" src="https://i.ytimg.com/vi_webp/${esc(v.youtube)}/hqdefault.webp" decoding="async" alt=""
+        onload="this.classList.add('loaded');this.parentNode.classList.remove('shimmer')" onerror="if(!thumbFallback(this))this.parentNode.classList.remove('shimmer')">
         <span class="badge">${fmtTime(v.duration)}</span></div>
       <div class="info"><h3>${esc(v.title)}</h3><div class="meta">${fmtDate(v.date)}</div></div>
     </a>`).join("") || `<p class="empty">Nothing here yet.</p>`;

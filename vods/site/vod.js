@@ -150,7 +150,7 @@ function renderMore(vods, vod) {
   if (!pick.length) return;
   document.getElementById("more-row").innerHTML = pick.map(v => `
     <a class="more-card" href="v/${encodeURIComponent(v.id)}/">
-      <div class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi/${esc(v.youtube)}/mqdefault.jpg" alt="" onload="this.classList.add('loaded')"><span class="badge">${fmtTime(v.duration)}</span></div>
+      <div class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi_webp/${esc(v.youtube)}/mqdefault.webp" decoding="async" alt="" onload="this.classList.add('loaded')" onerror="thumbFallback(this)"><span class="badge">${fmtTime(v.duration)}</span></div>
       <div class="info"><h3>${esc(v.title)}</h3><div class="meta">${[fmtDate(v.date), esc(v.game || "")].filter(Boolean).join(" · ")}</div></div>
     </a>`).join("");
   document.getElementById("more-vods").hidden = false;
@@ -186,8 +186,7 @@ function renderMore(vods, vod) {
   }
 
   duration = vod.duration || 0;
-  const momentsP = fetch("data/moments.json", { cache: "no-cache" })
-    .then(r => r.ok ? r.json() : {}).then(m => m[vod.id] || []).catch(() => []);
+  const momentsP = getJSON("moments.json").then(m => (m || {})[vod.id] || []);
   momentsP.then(ms => {
     if (!ms.length) return;
     const top = ms.slice().sort((a, b) => b.x - a.x).slice(0, 6).sort((a, b) => a.t - b.t);
