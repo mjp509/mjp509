@@ -4,7 +4,7 @@
       "live_streams": 1,
       "linked": 1,
       "since": "2026-11-26T01:32:40Z",
-      "folded_until": "2026-11-29T02:14:12Z"
+      "folded_until": "2026-11-29T10:31:33Z"
     },
     "metrics": [
       {
@@ -367,7 +367,7 @@
         "gid": "457975278",
         "game": "PokeMMO",
         "slots_sampled": 48,
-        "samples": 55,
+        "samples": 56,
         "cells": [
           [
             0,
@@ -1448,10 +1448,10 @@
             2.0
           ],
           [
-            1,
+            2,
             7.0,
-            47,
-            6.71,
+            42,
+            5.93,
             3.0
           ],
           [
@@ -2397,13 +2397,13 @@
         "messages": 19
       },
       {
-        "name": "jera_mmo",
-        "color": "#FF69B4",
+        "name": "Q8altaria",
+        "color": "#008000",
         "messages": 2
       },
       {
-        "name": "Q8altaria",
-        "color": "#008000",
+        "name": "jera_mmo",
+        "color": "#FF69B4",
         "messages": 2
       },
       {
