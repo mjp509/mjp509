@@ -1,69 +1,113 @@
-# itsmotch VODs
+# Twitch VOD site
 
-Static VOD site: YouTube player + synced Twitch chat replay (with Twitch and 7TV emotes).
+A free website for your Twitch VODs: a YouTube player with the Twitch chat replayed next to it, in sync, with Twitch and 7TV emotes.
+It runs on GitHub Pages and GitHub Actions, so there's no server to pay for or look after.
 
-## Setup (once)
-1. Merge this branch into `main`.
-2. **Settings → Pages → Source: GitHub Actions**.
-3. **Settings → Secrets and variables → Actions → New repository secret**, add:
-   - `TWITCH_CLIENT_ID`, `TWITCH_CLIENT_SECRET`: register an app at dev.twitch.tv/console (redirect URL `http://localhost`, category Website Integration).
-   - `YOUTUBE_API_KEY`: console.cloud.google.com → new project → enable "YouTube Data API v3" → Credentials → API key.
-   - `YOUTUBE_CHANNEL_ID`: starts with `UC`, shown at youtube.com/account_advanced.
-4. Custom domain: **Settings → Pages → Custom domain**, then at your registrar:
-   - Subdomain (e.g. `vods.itsmotch.com`): `CNAME vods → mjp509.github.io`
-   - Root domain (e.g. `itsmotch.com`): `A` records `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` + `CNAME www → mjp509.github.io`
-   - On Cloudflare, set these records to **DNS only** (grey cloud).
-   - Once the check passes, tick **Enforce HTTPS**.
+What you get:
+- A homepage of every stream, with clips, chat highscores, your schedule and a recap of the last stream
+- A page for every VOD, with chat replay, chat search and key moments
+- A page for every game you've streamed
+- Chatter profiles with badges (`/profile.html?u=name`)
+- A private stats page (`/stats.html`) with chat activity, a clip finder, viewer trends and your best time to stream
+- Optional extras: a PokeMMO shiny log ([shinyboard.net](https://shinyboard.net)), an Old School RuneScape stats page ([TempleOSRS](https://templeosrs.com)), automatic YouTube uploads, and live viewer tracking
+
+## Make your own
+
+### 1. Copy the repo
+Fork this repo. Only `vods/`, `.github/workflows/` and `.gitignore` are needed, so you can delete everything else.
+Then open your copy's **Actions** tab and turn workflows on.
+
+### 2. Edit `vods/config.json`
+Everything specific to a channel lives in this one file.
+
+| Setting | What it is |
+|---|---|
+| `channel` | Your Twitch username |
+| `site_url` | Where the site will live, e.g. `https://yourname.github.io/your-repo` or your own domain |
+| `time_zone` | Your [time zone](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones), e.g. `America/New_York` |
+| `tagline` | The text under the link when the site is shared on Discord |
+| `seo_description` | The text under your site in Google results |
+| `schedule` | Your usual stream days and start time, shown when your Twitch schedule is empty. Delete it to hide this. |
+| `shinyboard_user` | Your shinyboard.net name, for the shiny log. Leave it empty to turn off the shiny log. |
+| `osrs_rsn` | Your OSRS name, for the OSRS page. Leave it empty to turn off the OSRS page. Sync your collection log with the TempleOSRS RuneLite plugin. |
+
+The first sync sees that the channel is different, clears the old channel's VODs, chat and stats, and starts fresh with yours.
+
+### 3. Your avatar
+Replace `vods/site/img/avatar.webp` with your own picture, or add an `avatar.gif` (a GIF wins over the webp).
+Delete the file to use your Twitch profile picture instead.
+
+### 4. Add your keys
+Go to **Settings → Secrets and variables → Actions → New repository secret** and add:
+- `TWITCH_CLIENT_ID` and `TWITCH_CLIENT_SECRET`: register an app at [dev.twitch.tv/console](https://dev.twitch.tv/console). Use redirect URL `http://localhost` and category Website Integration.
+- `YOUTUBE_API_KEY`: in [Google Cloud](https://console.cloud.google.com), create a project, enable "YouTube Data API v3", then go to Credentials and make an API key.
+- `YOUTUBE_CHANNEL_ID`: starts with `UC`; it's shown at [youtube.com/account_advanced](https://www.youtube.com/account_advanced).
+
+Keys only ever go in secrets, never in the code.
+
+### 5. Turn on GitHub Pages
+Go to **Settings → Pages** and set **Source** to **GitHub Actions**.
+
+If you want your own domain, enter it under **Custom domain**, then add a DNS record at your domain provider:
+- Subdomain (e.g. `vods.example.com`): `CNAME vods → <your-github-name>.github.io`
+- Root domain (e.g. `example.com`): `A` records `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`, plus `CNAME www → <your-github-name>.github.io`
+
+Once the check passes, tick **Enforce HTTPS**.
+
+### 6. First sync
+Go to **Actions → Sync VODs → Run workflow**. When it finishes, the site deploys by itself.
 
 ## After each stream
-Upload the VOD to YouTube as **Public** with the **same title** as on Twitch. That's it.
+Upload the VOD to YouTube as **Public**, with the **same title** it had on Twitch. That's all you do.
 
-Every 2 hours, **Sync VODs** saves the chat for new Twitch VODs and publishes each one once its YouTube upload appears.
+Every 2 hours, **Sync VODs** saves the chat of new Twitch VODs and publishes each one as soon as its YouTube upload shows up.
+Twitch deletes VODs after a while (7 to 60 days, depending on your account), and the chat has to be saved before that, so leave the sync running.
 
-## Unlisted uploads (optional)
-Add secrets `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` (Google OAuth, scope `youtube.readonly`, signed in as the channel owner).
-The sync then sees unlisted uploads and matches them by title or length, so no Add VOD step is needed.
+## Optional extras
 
-## Auto upload to YouTube (optional)
-After each stream, **Upload to YouTube** downloads the Twitch VOD and uploads it to your channel as unlisted with the Twitch title,
-then the sync publishes it. Use OBS's Twitch VOD Track so the VOD has no music.
-1. Google Cloud → OAuth consent screen → **Publish app** (in testing, sign-ins expire after 7 days).
-2. Sign in again with scopes `youtube.upload youtube.readonly` and replace the `YT_REFRESH_TOKEN` secret.
-3. **Settings → Secrets and variables → Actions → Variables**: add `AUTO_UPLOAD` = `true`.
-4. Until Google audits the project (YouTube API Services audit form), uploads are locked to private:
-   set each one to Unlisted in YouTube Studio and the next sync publishes it.
+### Unlisted uploads
+To upload as Unlisted instead of Public, add secrets `YT_CLIENT_ID`, `YT_CLIENT_SECRET` and `YT_REFRESH_TOKEN`.
+These come from a Google OAuth sign-in with scope `youtube.readonly`, signed in as the channel owner.
+The sync can then see unlisted uploads and matches them by title or length.
 
-## Manual
-- **Actions → Sync VODs → Run workflow**: sync now.
-- **Actions → Add VOD**: paste the YouTube link (unlisted is fine). Leave the Twitch link blank to attach it to your newest saved stream, or paste one to pick a specific VOD.
+### Automatic YouTube uploads
+After each stream, **Upload to YouTube** downloads the Twitch VOD and uploads it to your channel as unlisted with the Twitch title.
+Use OBS's Twitch VOD Track if you don't want your music in the VOD.
+1. Set up unlisted uploads (above).
+2. Google Cloud → OAuth consent screen → **Publish app** (while it's in testing, sign-ins expire after 7 days).
+3. Sign in again with scopes `youtube.upload youtube.readonly` and replace the `YT_REFRESH_TOKEN` secret.
+4. **Settings → Secrets and variables → Actions → Variables**: add `AUTO_UPLOAD` = `true`.
+5. Until Google audits your project (the YouTube API Services audit form), uploads are stuck on Private.
+   Set each one to Unlisted in YouTube Studio and the next sync publishes it.
 
-## Live monitor
-**Live monitor** runs every 10 minutes. While you're live it records viewers, your rank among live channels in your category
-and similar-size channels; while offline it samples your usual categories hourly (best time to stream).
-Data is kept in the Actions cache and folded into `vods/insights/` by each sync. Twitch has no viewer history,
-so these stats start from the first stream after it's turned on.
+### Live viewer tracking
+**Live monitor** runs every 10 minutes. While you're live it records viewers, your rank in your category and channels around your size.
+While you're offline, it samples your usual categories every hour, to find your best time to stream. It all shows up on the stats page.
+Twitch keeps no viewer history, so this starts with your next stream.
 
-Follower + sub tracking (optional): secret `TWITCH_USER_REFRESH_TOKEN`, a Twitch refresh token for the channel owner with scopes `moderator:read:followers channel:read:subscriptions`.
+GitHub often runs scheduled workflows hours late, which can miss whole streams.
+For reliable tracking, run `vods/cloudflare/monitor-ping.js` as a free Cloudflare Worker with a cron trigger every 10 minutes. It needs:
+- a Worker secret `GITHUB_TOKEN`: a fine-grained GitHub token for your repo with **Actions: Read and write**
+- a Worker variable `GITHUB_REPO`: your `owner/repo`
 
-**Actions → Add past stream stats**: type in avg viewers, peak viewers and followers gained from Twitch's
-Stream Summary for streams the live monitor didn't record (blank stream = most recent). Live-monitor data takes priority.
+To track followers and subs too, add the secret `TWITCH_USER_REFRESH_TOKEN`: a Twitch refresh token for the channel owner, with scopes `moderator:read:followers channel:read:subscriptions`.
 
-## Stats
-Leaderboard counts at most 1 message per 10s per chatter.
+For streams the monitor missed, use **Actions → Add past stream stats**. Type in the numbers from Twitch's Stream Summary.
 
-Open `/stats.html` on your site (not linked anywhere; a noindex tag keeps it out of search results). Updates after every sync:
-clip finder, chat activity by game / hour / day / start time, new vs returning chatters, top chatters,
-regulars who stopped coming, emote usage, unused 7TV emotes.
+### Google Analytics and Search Console
+Add these repository **variables** (not secrets):
+- `GA_ID`: your Google Tag Manager (`GTM-…`) or Analytics (`G-…`) ID
+- `GSC_VERIFY`: the code from Search Console's "HTML tag" verification method
 
-## Community
-- **Shiny log** (`/shinies.html`): imported from the public shinyboard.net showcase on every sync (repo variable `SHINYBOARD_USER`, default `Mitchell`).
-- **Game pages** (`/game/<game>/`): every game streamed gets its own page; PokeMMO's includes the shiny log.
-- **Chatter profiles** (`/profile.html?u=name`): messages, streams, streaks, favorite emote, first message and badges, rebuilt from chat on every sync.
-- **Last time on itsmotch**: recap of the latest stream at the top of the homepage.
-- **OSRS Recent Collections**: 25 latest collection log items from TempleOSRS (repo variable `OSRS_RSN`; sync your log with the TempleOSRS RuneLite plugin).
-- **Site avatar**: `vods/site/img/avatar.gif` (or `avatar.webp`) replaces the Twitch picture in the header logo and Highscores. A GIF wins if both exist.
+If you don't use Google Analytics, edit `vods/site/privacy.html` to match.
 
-## Reliable live monitoring (Cloudflare Worker)
-GitHub runs scheduled workflows hours late, so the Live monitor can miss whole streams. Once a monitor run sees you live it
-keeps sampling every 2 minutes and re-launches itself until you go offline, but something has to start it promptly:
-`vods/cloudflare/monitor-ping.js` is a Cloudflare Worker that starts it every 10 minutes (setup steps in the file header).
+## Manual workflows
+- **Actions → Sync VODs**: sync now instead of waiting.
+- **Actions → Add VOD**: paste a YouTube link (unlisted is fine). Leave the Twitch link blank to attach it to your newest saved stream, or paste one to choose the VOD.
+- **Actions → Add past stream stats**: fill in stats for a stream the live monitor didn't record.
+
+## Good to know
+- `/stats.html` isn't linked anywhere, and a noindex tag keeps it out of search results. Anyone with the link can still open it.
+- The chat leaderboard counts at most one message per 10 seconds per chatter.
+- The pages say "itsmotch" in the code. When the site is built, that's swapped for the `channel` in your config.
+- The footer is yours to keep or change. Take it, use it, just make it your own.

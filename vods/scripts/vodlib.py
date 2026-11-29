@@ -12,6 +12,18 @@ VODS = DATA / "vods.json"
 PENDING = ROOT / "pending.json"
 
 
+def cfg(key, env=None, default=""):
+    """Setting from vods/config.json; a non-empty environment variable (e.g. a repo variable) overrides it."""
+    import os
+    if env and os.environ.get(env, "").strip():
+        return os.environ[env].strip()
+    if not hasattr(cfg, "data"):
+        f = ROOT / "config.json"
+        cfg.data = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+    v = cfg.data.get(key, default)
+    return v if isinstance(v, (dict, list)) else str(v or default)
+
+
 def get_json(url, headers=None, data=None):
     req = urllib.request.Request(url, data=data, headers={"User-Agent": "vod-site", **(headers or {})})
     try:

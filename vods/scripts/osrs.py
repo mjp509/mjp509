@@ -1,6 +1,5 @@
 """OSRS character overview from TempleOSRS (repo variable OSRS_RSN) -> site/data/osrs.json."""
 import math
-import os
 import re
 import urllib.parse
 
@@ -53,8 +52,9 @@ def get(path, **q):
 
 
 def build():
-    rsn = os.environ.get("OSRS_RSN", "").strip()
+    rsn = vodlib.cfg("osrs_rsn", "OSRS_RSN")
     if not rsn:
+        (vodlib.DATA / "osrs.json").unlink(missing_ok=True)
         return
     try:
         info = get("player_info.php", player=rsn, formattedrsn=1, dateformat="unix", cloginfo=1)

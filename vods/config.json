@@ -1,0 +1,19 @@
+{
+  "channel": "itsmotch",
+  "site_url": "https://vods.itsmotch.com",
+  "time_zone": "America/Regina",
+  "tagline": "watch all of itsmotchs vods with chat replay",
+  "seo_description": "Watch every itsmotch Twitch stream with full chat replay: PokeMMO shiny hunts, OSRS and more, plus clips, chat highscores, the shiny log and the schedule.",
+  "shinyboard_user": "Mitchell",
+  "osrs_rsn": "motchers",
+  "schedule": {
+    "days": [
+      "Tue",
+      "Thu",
+      "Fri"
+    ],
+    "time": "19:00",
+    "approx": true,
+    "note": "or once every blue moon </3"
+  }
+}
