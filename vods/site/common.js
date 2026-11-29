@@ -21,9 +21,29 @@ function cwSave(all) {
   try { localStorage.setItem("cw", JSON.stringify(all)); } catch {}
 }
 
+// Memoized data loader: each file is fetched at most once per page. At deploy, the small data files are
+// packed into one bundle that the page preloads (<link data-bundle>), so they all arrive in a single request.
+const jsonMemo = {};
+let dataBundle;
+function getJSON(name) {
+  if (!dataBundle) {
+    const link = document.querySelector("link[data-bundle]");
+    dataBundle = link ? fetch(link.href).then(r => (r.ok ? r.json() : {})).catch(() => ({})) : Promise.resolve({});
+  }
+  return (jsonMemo[name] ??= dataBundle
+    .then(b => (name in b ? b[name] : fetch("data/" + name, { cache: "no-cache" }).then(r => (r.ok ? r.json() : null))))
+    .catch(() => null));
+}
+
 async function loadVods() {
-  const r = await fetch("data/vods.json", { cache: "no-cache" });
-  return r.ok ? r.json() : [];
+  return [...((await getJSON("vods.json")) || [])];
+}
+
+// YouTube thumbnails: WebP first (smaller), JPEG if a video has no WebP version. Returns true if it switched.
+function thumbFallback(img) {
+  if (!img.src.includes("/vi_webp/")) return false;
+  img.src = img.src.replace("/vi_webp/", "/vi/").replace(".webp", ".jpg");
+  return true;
 }
 
 
@@ -53,8 +73,7 @@ function emoteLink(src, id, inner) {
 (async () => {
   let avatar = "https://unavatar.io/twitch/itsmotch";
   try {
-    const r = await fetch("data/channel.json", { cache: "no-cache" });
-    if (r.ok) avatar = (await r.json()).avatar || avatar;
+    avatar = ((await getJSON("channel.json")) || {}).avatar || avatar;
   } catch {}
   const img = document.getElementById("avatar");
   if (img && img.hasAttribute("data-fixed")) {  // site's own avatar, baked in at deploy

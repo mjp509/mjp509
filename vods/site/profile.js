@@ -3,9 +3,8 @@
   const box = document.getElementById("profile");
   let data, vods = [], pics = {};
   try {
-    const [c, v, a] = await Promise.all([fetch("data/chatters.json", { cache: "no-cache" }), loadVods(),
-      fetch("data/avatars.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : {}).catch(() => ({}))]);
-    data = c.ok ? await c.json() : null; vods = v; pics = a || {};
+    const [c, v, a] = await Promise.all([getJSON("chatters.json"), loadVods(), getJSON("avatars.json")]);
+    data = c; vods = v; pics = a || {};
   } catch {}
   // Twitch serves 70x70 / 150x150 / 300x300 versions of each profile picture
   const pic = (key, size) => pics[key] ? pics[key].replace(/-\d+x\d+\./, `-${size}x${size}.`) : "";

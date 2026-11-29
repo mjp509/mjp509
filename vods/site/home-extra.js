@@ -2,7 +2,7 @@
 (async () => {
   const MOMENT = { funny: "😂", hype: "🔥", shock: "😳", sad: "😭", spike: "📈" };
   let r = null;
-  try { const res = await fetch("data/recap.json", { cache: "no-cache" }); if (res.ok) r = await res.json(); } catch {}
+  r = await getJSON("recap.json");
   if (r && r.id) {
     const link = t => r.published ? `v/${encodeURIComponent(r.id)}/${t != null ? `?t=${Math.max(0, Math.floor(t - (r.offset || 0)))}` : ""}` : null;
     const title = link() ? `<a class="recap-title" href="${link()}">${esc(r.title)}</a>` : `<span class="recap-title">${esc(r.title)}</span>`;

@@ -116,15 +116,20 @@ def add_tracking():
     gsc = os.environ.get("GSC_VERIFY", "").strip()
     gsc = re.sub(r'.*content="([^"]+)".*', r"\1", gsc)  # accept the whole <meta> tag too
     head = ""
-    if re.fullmatch(r"GTM-[A-Z0-9]{4,16}", ga):  # newer Google tag container, as shown in Google's setup page
-        head += (f'  <script async src="https://www.googletagmanager.com/gtm.js?id={ga}"></script>\n'
-                 "  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}"
-                 "gtag('js',new Date());</script>\n")
-    elif re.fullmatch(r"G-[A-Z0-9]{4,16}", ga):
-        head += (f'  <script async src="https://www.googletagmanager.com/gtag/js?id={ga}"></script>\n'
-                 f"  <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}"
-                 f"gtag('js',new Date());gtag('config','{ga}');</script>\n")
-    elif ga:
+    # The tag loads once the page has finished loading (and only once a prerendered page is actually opened),
+    # so analytics never slows the first paint or counts hover-prerenders as visits
+    src = (f"https://www.googletagmanager.com/gtm.js?id={ga}" if re.fullmatch(r"GTM-[A-Z0-9]{4,16}", ga)
+           else f"https://www.googletagmanager.com/gtag/js?id={ga}" if re.fullmatch(r"G-[A-Z0-9]{4,16}", ga) else "")
+    if src:
+        config = f"gtag('config','{ga}');" if ga.startswith("G-") else ""
+        head += ("  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}"
+                 f"gtag('js',new Date());{config}"
+                 "(function(){function go(){var s=document.createElement('script');s.async=true;"
+                 f"s.src='{src}';document.head.appendChild(s)}}"
+                 "function idle(){'requestIdleCallback'in window?requestIdleCallback(go,{timeout:2500}):setTimeout(go,1200)}"
+                 "function start(){document.readyState==='complete'?idle():addEventListener('load',idle,{once:true})}"
+                 "document.prerendering?document.addEventListener('prerenderingchange',start,{once:true}):start()})();</script>\n")
+    if ga and not src:
         print(f"GA_ID '{ga}' doesn't look like a G-XXXXXXX or GTM-XXXXXXX ID; skipped")
     if re.fullmatch(r"[A-Za-z0-9_-]{20,100}", gsc):
         head += f'  <meta name="google-site-verification" content="{gsc}">\n'

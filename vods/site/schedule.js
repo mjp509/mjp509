@@ -1,11 +1,11 @@
 (async () => {
   let data;
-  try { const r = await fetch("data/schedule.json", { cache: "no-cache" }); if (r.ok) data = await r.json(); } catch {}
+  data = await getJSON("schedule.json");
   const now = Date.now();
   let segs = ((data && data.segments) || []).filter(s => Date.parse(s.end || s.start) + (s.end ? 0 : 4 * 36e5) > now).slice(0, 7);
   let weekly = null;
   if (!segs.length) {  // no Twitch schedule: fall back to the usual weekly days in data/weekly.json
-    try { const r = await fetch("data/weekly.json", { cache: "no-cache" }); if (r.ok) weekly = await r.json(); } catch {}
+    weekly = await getJSON("weekly.json");
     if (weekly && weekly.days) {
       const DOW = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"], [hh, mm] = weekly.time.split(":").map(Number);
       const off = (weekly.utc_offset || 0) * 36e5;

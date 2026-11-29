@@ -24,8 +24,7 @@ function shinyCard(s, vodByDay, compact) {
 }
 
 async function loadShinies() {
-  try { const r = await fetch("data/shinies.json", { cache: "no-cache" }); if (r.ok) return await r.json(); } catch {}
-  return null;
+  return getJSON("shinies.json");
 }
 
 (async () => {

@@ -171,7 +171,7 @@ function emptyBlock(el, msg = "Not enough data yet.") { el.outerHTML = `<p class
 
 // ---------- main ----------
 (async () => {
-  const [s, vods] = await Promise.all([fetch("data/stats.json", { cache: "no-cache" }).then(r => r.ok ? r.json() : null), loadVods()]);
+  const [s, vods] = await Promise.all([getJSON("stats.json"), loadVods()]);
   $("stats").classList.remove("is-loading");
   if (!s || !s.streams.length) {
     $("stats").innerHTML = `<div class="empty-state"><div class="empty-icon" style="font-size:40px">📊</div><h2>No stats yet</h2><p>Stats appear after your first stream is saved.</p></div>`;
