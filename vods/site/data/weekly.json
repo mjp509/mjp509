@@ -1,7 +1,11 @@
 {
-  "days": ["Tue", "Thu", "Fri"],
+  "days": [
+    "Tue",
+    "Thu",
+    "Fri"
+  ],
   "time": "19:00",
-  "utc_offset": -6,
   "approx": true,
-  "note": "or once every blue moon </3"
+  "note": "or once every blue moon </3",
+  "utc_offset": -6
 }
