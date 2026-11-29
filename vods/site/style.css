@@ -391,5 +391,6 @@ header nav.site-nav { margin-left: auto; display: flex; align-items: center; gap
 .oss-t { background: linear-gradient(90deg, #a970ff, #4ade80, #c9a7ff, #a970ff) 0 0 / 300% 100%; -webkit-background-clip: text;
   background-clip: text; color: transparent; animation: oss-shine 5s linear infinite; }
 .oss-f { display: inline-block; font-size: 18px; transform-origin: 50% 90%; animation: oss-sway 2.6s ease-in-out infinite; }
+.oss-f2 { animation-delay: -1.3s; }
 @keyframes oss-shine { to { background-position: 300% 0; } }
 @keyframes oss-sway { 0%, 100% { transform: rotate(-12deg); } 50% { transform: rotate(12deg); } }
