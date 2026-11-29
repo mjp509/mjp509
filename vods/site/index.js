@@ -20,7 +20,7 @@ function renderContinue(vods) {
   section.hidden = !list.length;
   document.getElementById("continue-row").innerHTML = list.map(([id, p]) => { const v = byId[id]; return `
     <a class="clip-card cw" href="v/${encodeURIComponent(id)}/">
-      <div class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi/${esc(v.youtube)}/hqdefault.jpg" alt="" onload="this.classList.add('loaded')">
+      <div class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi_webp/${esc(v.youtube)}/hqdefault.webp" decoding="async" alt="" onload="this.classList.add('loaded')" onerror="thumbFallback(this)">
         <button class="cw-x" type="button" data-id="${esc(id)}" aria-label="Remove">✕</button>
         <span class="badge">${fmtTime(p.d - p.t)} left</span>${progressBar(id)}</div>
       <div class="info"><h3>${esc(v.title)}</h3><div class="meta">${fmtDate(v.date)}</div></div>
@@ -43,7 +43,7 @@ function renderRecent(vods, art) {
   document.getElementById("recent-row").innerHTML = list.map(v => `
     <div class="rcard">
       <a class="thumb" href="v/${encodeURIComponent(v.id)}/">
-        <img loading="lazy" src="https://i.ytimg.com/vi/${esc(v.youtube)}/hqdefault.jpg" alt="" onload="this.classList.add('loaded')">
+        <img fetchpriority="high" src="https://i.ytimg.com/vi_webp/${esc(v.youtube)}/hqdefault.webp" decoding="async" alt="" onload="this.classList.add('loaded')" onerror="thumbFallback(this)">
         <span class="badge left">${fmtDate(v.date)}</span><span class="badge">${fmtTime(v.duration)}</span>${progressBar(v.id)}
       </a>
       <div class="rinfo">
@@ -78,7 +78,7 @@ function renderGames(vods, art, pick) {
     return;
   }
   let art = {};
-  try { const r = await fetch("data/games.json", { cache: "no-cache" }); if (r.ok) art = await r.json(); } catch {}
+  art = (await getJSON("games.json")) || art;
   renderContinue(vods);
   renderRecent(vods, art);
   const q = document.getElementById("q");
@@ -107,9 +107,9 @@ function renderGames(vods, art, pick) {
     grid.innerHTML = list.length ? list.map(v => `
       <a class="card" href="v/${encodeURIComponent(v.id)}/">
         <div class="thumb shimmer">
-          <img loading="lazy" src="https://i.ytimg.com/vi/${esc(v.youtube)}/hqdefault.jpg" alt=""
+          <img loading="lazy" src="https://i.ytimg.com/vi_webp/${esc(v.youtube)}/hqdefault.webp" decoding="async" alt=""
             onload="this.classList.add('loaded');this.parentNode.classList.remove('shimmer')"
-            onerror="this.parentNode.classList.remove('shimmer')">
+            onerror="if(!thumbFallback(this))this.parentNode.classList.remove('shimmer')">
           <span class="badge">${fmtTime(v.duration)}</span>${progressBar(v.id)}
         </div>
         <div class="info">

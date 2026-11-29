@@ -3,7 +3,7 @@ name: Deploy VOD site
 on:
   push:
     branches: [main]
-    paths: ["vods/site/**", "vods/config.json", "vods/scripts/pages.py", ".github/workflows/deploy-vods.yml"]
+    paths: ["vods/site/**", "vods/config.json", "vods/scripts/pages.py", "vods/scripts/speed.py", "vods/scripts/sw_template.js", ".github/workflows/deploy-vods.yml"]
   workflow_run:
     workflows: ["Add VOD", "Sync VODs", "Add past stream stats"]
     types: [completed]
@@ -32,7 +32,7 @@ jobs:
           ref: ${{ github.event.workflow_run.head_branch || github.ref }}
       - id: pages
         uses: actions/configure-pages@v5
-      - run: pip install --quiet pillow && python3 vods/scripts/pages.py
+      - run: pip install --quiet pillow && python3 vods/scripts/pages.py && python3 vods/scripts/speed.py
         env:
           SITE_URL: ${{ steps.pages.outputs.base_url }}
           GA_ID: ${{ vars.GA_ID }}
