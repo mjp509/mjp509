@@ -26,10 +26,11 @@
 .o-skill .lv-of { position: absolute; right: 10px; top: 9px; color: var(--muted); font-size: 11px; }
 .o-skill.max .lv { color: #f5c842; }
 .o-skill.max { background: linear-gradient(135deg, #f5c84214, var(--panel-2)); }
-.o-bar { display: block; height: 4px; background: #ffffff14; border-radius: 999px; overflow: hidden; margin-top: 5px; }
-.o-bar > i { display: block; height: 100%; background: var(--accent); border-radius: 999px; }
-.o-skill.max .o-bar > i { background: #f5c842; }
+.o-bar { display: block; height: 4px; background: #ffffff14; border-radius: 999px; margin-top: 5px; }
+.o-bar > i { display: block; height: 100%; border-radius: 999px; background: #ffd0f6; box-shadow: 0 0 2px #fff, 0 0 6px var(--neon), 0 0 12px #e84bd099; }
+.o-skill.max .o-bar > i { background: #ffeeb8; box-shadow: 0 0 2px #fff, 0 0 6px #f5c842, 0 0 12px #f5c84299; }
 .o-bar.big { height: 10px; margin-top: 8px; }
+.o-bar.big > i { background: #ffd0f6; box-shadow: 0 0 3px #fff, 0 0 8px var(--neon), 0 0 16px var(--accent), 0 0 26px #b8329f99; }
 .o-total { display: flex; justify-content: space-between; margin-top: 10px; padding: 10px 12px; background: var(--panel-2); border-radius: 8px; color: var(--muted); font-size: 13px; }
 .o-total b { color: var(--text); font-size: 16px; margin-left: 4px; }
 .o-total:hover { box-shadow: inset 0 0 0 1px var(--accent); }
