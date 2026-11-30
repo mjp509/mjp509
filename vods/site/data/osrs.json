@@ -7,181 +7,181 @@
   },
   "url": "https://templeosrs.com/player/collection-log.php?player=motchers",
   "mode": "Main",
-  "updated": 1795163664,
+  "updated": 1796022152,
   "combat": 123.85,
   "total_level": 2080,
-  "total_xp": 161539184,
-  "rank": 407800,
-  "ehp": 324.72,
+  "total_xp": 161549272,
+  "rank": 409856,
+  "ehp": 324.76,
   "ehb": 98.28,
   "skills": [
     {
       "name": "Attack",
       "level": 99,
       "xp": 14821626,
-      "rank": 275484,
+      "rank": 276459,
       "ehp": 0
     },
     {
       "name": "Hitpoints",
       "level": 99,
       "xp": 23442284,
-      "rank": 384760,
+      "rank": 386382,
       "ehp": 0.12
     },
     {
       "name": "Mining",
       "level": 85,
       "xp": 3384054,
-      "rank": 569495,
+      "rank": 571627,
       "ehp": 35.6
     },
     {
       "name": "Strength",
       "level": 99,
       "xp": 17858504,
-      "rank": 323829,
+      "rank": 325396,
       "ehp": 0
     },
     {
       "name": "Agility",
       "level": 77,
       "xp": 1478219,
-      "rank": 738962,
+      "rank": 742311,
       "ehp": 29.48
     },
     {
       "name": "Smithing",
       "level": 80,
       "xp": 1990757,
-      "rank": 667128,
+      "rank": 668980,
       "ehp": 4.79
     },
     {
       "name": "Defence",
       "level": 99,
       "xp": 14940356,
-      "rank": 212965,
+      "rank": 213752,
       "ehp": 18.04
     },
     {
       "name": "Herblore",
       "level": 72,
       "xp": 917788,
-      "rank": 942494,
+      "rank": 944785,
       "ehp": 3.49
     },
     {
       "name": "Fishing",
       "level": 80,
       "xp": 2047495,
-      "rank": 828291,
+      "rank": 830239,
       "ehp": 17.24
     },
     {
       "name": "Ranged",
       "level": 99,
       "xp": 16834728,
-      "rank": 447946,
+      "rank": 449445,
       "ehp": 12.71
     },
     {
       "name": "Thieving",
       "level": 80,
       "xp": 2012697,
-      "rank": 641630,
+      "rank": 643410,
       "ehp": 10.85
     },
     {
       "name": "Cooking",
       "level": 99,
       "xp": 13181741,
-      "rank": 269885,
+      "rank": 270656,
       "ehp": 14.74
     },
     {
       "name": "Prayer",
       "level": 80,
       "xp": 2014949,
-      "rank": 700423,
+      "rank": 703469,
       "ehp": 1.01
     },
     {
       "name": "Crafting",
       "level": 80,
       "xp": 2076866,
-      "rank": 760673,
+      "rank": 762820,
       "ehp": 4.47
     },
     {
       "name": "Firemaking",
       "level": 80,
       "xp": 1990692,
-      "rank": 1159901,
+      "rank": 1162339,
       "ehp": 4.0
     },
     {
       "name": "Magic",
       "level": 99,
-      "xp": 13469741,
-      "rank": 489069,
+      "xp": 13469871,
+      "rank": 490751,
       "ehp": 0.07
     },
     {
       "name": "Fletching",
       "level": 80,
       "xp": 2032956,
-      "rank": 890491,
+      "rank": 892566,
       "ehp": 0.01
     },
     {
       "name": "Woodcutting",
       "level": 87,
       "xp": 4060238,
-      "rank": 569751,
+      "rank": 571762,
       "ehp": 21.75
     },
     {
       "name": "Runecraft",
       "level": 74,
       "xp": 1108335,
-      "rank": 598087,
+      "rank": 599844,
       "ehp": 26.33
     },
     {
       "name": "Slayer",
       "level": 91,
       "xp": 5912752,
-      "rank": 550689,
+      "rank": 552369,
       "ehp": 81.99
     },
     {
       "name": "Farming",
       "level": 93,
       "xp": 7787168,
-      "rank": 491478,
+      "rank": 492990,
       "ehp": 5.75
     },
     {
       "name": "Hunter",
       "level": 82,
       "xp": 2498109,
-      "rank": 516836,
+      "rank": 518175,
       "ehp": 7.55
     },
     {
       "name": "Construction",
       "level": 83,
       "xp": 2845471,
-      "rank": 548226,
+      "rank": 549997,
       "ehp": 3.43
     },
     {
       "name": "Sailing",
       "level": 83,
-      "xp": 2831658,
-      "rank": 226953,
-      "ehp": 21.31
+      "xp": 2841616,
+      "rank": 229084,
+      "ehp": 21.36
     }
   ],
   "bosses": [
@@ -548,11 +548,20 @@
     "total": 72
   },
   "gains": {
-    "since": "2026-10-30 00:17:10",
-    "xp": 0,
-    "ehp": 0,
+    "since": "2026-10-30 08:41:50",
+    "xp": 10088,
+    "ehp": 0.05,
     "ehb": 0,
-    "skills": [],
+    "skills": [
+      [
+        "Sailing",
+        9958
+      ],
+      [
+        "Magic",
+        130
+      ]
+    ],
     "bosses": []
   },
   "items": []
