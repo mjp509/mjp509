@@ -4,7 +4,7 @@
       "live_streams": 1,
       "linked": 1,
       "since": "2026-11-26T01:32:40Z",
-      "folded_until": "2026-11-30T01:01:59Z"
+      "folded_until": "2026-11-30T22:56:20Z"
     },
     "metrics": [
       {
@@ -366,8 +366,8 @@
       {
         "gid": "457975278",
         "game": "PokeMMO",
-        "slots_sampled": 49,
-        "samples": 58,
+        "slots_sampled": 51,
+        "samples": 60,
         "cells": [
           [
             0,
@@ -433,11 +433,11 @@
             1.5
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            7.0,
+            24,
+            3.43,
+            4.0
           ],
           [
             0,
@@ -524,11 +524,11 @@
             0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            21.0,
+            75,
+            3.57,
+            3.0
           ],
           [
             0,
@@ -1549,7 +1549,7 @@
       }
     ],
     "followers": {
-      "current": 286,
+      "current": 285,
       "as_of": "2026-11-30",
       "history": [
         [
@@ -1622,16 +1622,16 @@
         ],
         [
           "2026-11-30",
-          286
+          285
         ]
       ],
       "d7": {
-        "gained": 3,
+        "gained": 2,
         "since": "2026-11-23",
         "full": true
       },
       "d30": {
-        "gained": 2,
+        "gained": 1,
         "since": "2026-11-13",
         "full": false
       }
@@ -1743,7 +1743,7 @@
         "new_chatters": 17,
         "messages": 514
       },
-      "followers": 3,
+      "followers": 2,
       "subs": 1,
       "best": null,
       "from": "2026-11-23",
