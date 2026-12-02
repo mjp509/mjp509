@@ -4,7 +4,7 @@
       "live_streams": 1,
       "linked": 1,
       "since": "2026-11-26T01:32:40Z",
-      "folded_until": "2026-11-29T18:51:00Z"
+      "folded_until": "2026-12-01T11:29:05Z"
     },
     "metrics": [
       {
@@ -366,8 +366,8 @@
       {
         "gid": "457975278",
         "game": "PokeMMO",
-        "slots_sampled": 49,
-        "samples": 57,
+        "slots_sampled": 52,
+        "samples": 61,
         "cells": [
           [
             0,
@@ -377,11 +377,11 @@
             0
           ],
           [
-            1,
-            15.0,
-            82,
-            5.47,
-            3.0
+            2,
+            14.5,
+            80,
+            5.48,
+            2.5
           ],
           [
             0,
@@ -433,11 +433,11 @@
             1.5
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            7.0,
+            24,
+            3.43,
+            4.0
           ],
           [
             0,
@@ -524,11 +524,11 @@
             0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            21.0,
+            75,
+            3.57,
+            3.0
           ],
           [
             0,
@@ -615,11 +615,11 @@
             3.0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            6.0,
+            41,
+            6.83,
+            3.0
           ],
           [
             0,
@@ -1549,8 +1549,8 @@
       }
     ],
     "followers": {
-      "current": 286,
-      "as_of": "2026-11-29",
+      "current": 285,
+      "as_of": "2026-12-01",
       "history": [
         [
           "2026-11-13",
@@ -1619,22 +1619,30 @@
         [
           "2026-11-29",
           286
+        ],
+        [
+          "2026-11-30",
+          285
+        ],
+        [
+          "2026-12-01",
+          285
         ]
       ],
       "d7": {
-        "gained": 3,
-        "since": "2026-11-22",
+        "gained": 2,
+        "since": "2026-11-24",
         "full": true
       },
       "d30": {
-        "gained": 2,
+        "gained": 1,
         "since": "2026-11-13",
         "full": false
       }
     },
     "subs": {
       "current": 5,
-      "as_of": "2026-11-29",
+      "as_of": "2026-12-01",
       "history": [
         [
           "2026-11-13",
@@ -1703,11 +1711,19 @@
         [
           "2026-11-29",
           5
+        ],
+        [
+          "2026-11-30",
+          5
+        ],
+        [
+          "2026-12-01",
+          5
         ]
       ],
       "d7": {
         "gained": 1,
-        "since": "2026-11-22",
+        "since": "2026-11-24",
         "full": true
       },
       "d30": {
@@ -1718,28 +1734,28 @@
     },
     "weekly": {
       "this": {
-        "streams": 3,
-        "hours": 7.8,
+        "streams": 2,
+        "hours": 6.0,
         "avg_viewers": 10.0,
         "peak_viewers": 10,
-        "chatters": 33,
-        "new_chatters": 20,
-        "messages": 866
+        "chatters": 23,
+        "new_chatters": 11,
+        "messages": 569
       },
       "last": {
-        "streams": 1,
-        "hours": 2.1,
+        "streams": 2,
+        "hours": 3.9,
         "avg_viewers": null,
         "peak_viewers": null,
-        "chatters": 10,
-        "new_chatters": 8,
-        "messages": 217
+        "chatters": 21,
+        "new_chatters": 17,
+        "messages": 514
       },
-      "followers": 3,
+      "followers": 2,
       "subs": 1,
       "best": null,
-      "from": "2026-11-22",
-      "to": "2026-11-29"
+      "from": "2026-11-24",
+      "to": "2026-12-01"
     }
   },
   "overview": {
