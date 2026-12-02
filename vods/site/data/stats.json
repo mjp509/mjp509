@@ -1754,8 +1754,8 @@
       "followers": 2,
       "subs": 1,
       "best": null,
-      "from": "2026-11-24",
-      "to": "2026-12-01"
+      "from": "2026-11-25",
+      "to": "2026-12-02"
     }
   },
   "overview": {
@@ -2413,13 +2413,13 @@
         "messages": 19
       },
       {
-        "name": "Q8altaria",
-        "color": "#008000",
+        "name": "jera_mmo",
+        "color": "#FF69B4",
         "messages": 2
       },
       {
-        "name": "jera_mmo",
-        "color": "#FF69B4",
+        "name": "Q8altaria",
+        "color": "#008000",
         "messages": 2
       },
       {
