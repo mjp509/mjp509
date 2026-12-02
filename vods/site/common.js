@@ -61,6 +61,20 @@ function readable(color) {
 function gameSlug(g) { return String(g).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "game"; }
 function profileLink(name, html) { return `<a class="chatter" href="profile.html?u=${encodeURIComponent(String(name).toLowerCase())}">${html}</a>`; }
 
+// Temporary security-logging notice (privacy policy has the details); disappears by itself after December 25, 2026
+(() => {
+  if (Date.now() >= Date.parse("2026-12-26T06:00:00Z")) return;
+  try { if (localStorage.getItem("notice-seclog-2026") === "1") return; } catch {}
+  const bar = document.createElement("div");
+  bar.className = "sec-notice";
+  bar.setAttribute("role", "status");
+  bar.innerHTML = `<span class="sec-icon" aria-hidden="true">⚠️</span><span class="sec-text"><b>Heads up:</b> after a suspicious traffic spike on December 1, this site is logging visitor IP addresses until December 25.
+    <a href="privacy.html#security-logging">What's logged and why</a></span><button type="button" class="sec-x" aria-label="Dismiss notice">✕</button>`;
+  bar.querySelector(".sec-x").onclick = () => { bar.remove(); try { localStorage.setItem("notice-seclog-2026", "1"); } catch {} };
+  const header = document.querySelector("body > header");
+  header ? header.after(bar) : document.body.prepend(bar);
+})();
+
 function track(name, params) {
   try { if (window.gtag) gtag("event", name, params || {}); } catch {}
 }

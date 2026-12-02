@@ -420,3 +420,12 @@ header nav.site-nav { margin-left: auto; display: flex; align-items: center; gap
 @keyframes neon-breathe { to { text-shadow: 0 0 1px #fff, 0 0 4px #ff6ee6, 0 0 9px #ff6ee6, 0 0 16px #e84bd0, 0 0 26px #b8329f; } }
 @keyframes neon-flicker { 0%, 91%, 91.6%, 92.4%, 93.4%, 100% { opacity: 1; } 91.3% { opacity: .35; } 92% { opacity: .6; } 92.9% { opacity: .2; } }
 @keyframes oss-sway { 0%, 100% { transform: rotate(-12deg); } 50% { transform: rotate(12deg); } }
+
+/* Temporary security-logging notice under the header */
+.sec-notice { display: flex; align-items: center; gap: 10px; margin: 12px auto 0; max-width: 1240px; width: calc(100% - 40px);
+  padding: 10px 14px; border-radius: var(--radius); background: #f5c8421a; border: 1px solid #f5c84266; color: var(--text); font-size: 14px; line-height: 1.45; }
+.sec-notice .sec-text { flex: 1; min-width: 0; }
+.sec-notice a { color: #f5c842; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.sec-notice .sec-x { flex: none; background: none; border: 0; color: var(--muted); font-size: 15px; cursor: pointer; padding: 4px 6px; border-radius: 6px; }
+.sec-notice .sec-x:hover { color: var(--text); background: var(--panel-2); }
+@media (max-width: 700px) { .sec-notice { width: calc(100% - 24px); font-size: 13px; } }
