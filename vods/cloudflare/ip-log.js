@@ -1,4 +1,4 @@
-// Cloudflare Worker: temporary security log of requests to the site, December 2 to 25, 2026 (see privacy.html).
+// Cloudflare Worker: temporary security log of requests to itsmotch.com addresses, December 2 to 25, 2026 (see privacy.html).
 // Every request passes straight through to the site; the log entry is written in the background, so pages are
 // never held up or broken by it. Logging stops on its own after December 25, and a daily cleanup wipes the
 // whole log once January 25, 2027 has passed.
@@ -6,7 +6,8 @@
 // Setup (Cloudflare dashboard):
 // 1. Workers & Pages -> Create -> Create Worker -> name it "vods-ip-log" -> Deploy -> Edit code -> paste this file -> Deploy.
 // 2. The Worker's Settings -> Bindings -> Add -> D1 database: variable name DB, database vods-ip-log.
-// 3. Settings -> Domains & Routes -> Add -> Route: vods.itsmotch.com/*  (zone itsmotch.com), failure mode "Fail open".
+// 3. Settings -> Domains & Routes -> Add -> Route, once for each (zone itsmotch.com, failure mode "Fail open"):
+//    vods.itsmotch.com/*   itsmotch.com/*   www.itsmotch.com/*   stats.itsmotch.com/*
 // 4. Settings -> Trigger Events -> Add -> Cron Triggers: 17 7 * * *  (daily cleanup check).
 
 const LOG_UNTIL = Date.parse("2026-12-26T06:00:00Z");     // end of December 25 in Saskatchewan (UTC-6)
@@ -31,7 +32,7 @@ function log(request, url, env) {
   const cf = request.cf || {};
   const h = name => (request.headers.get(name) || "").slice(0, 300);
   return env.DB.prepare(
-    "INSERT INTO visits (ts, ip, method, path, ua, referer, country, asn, org) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)"
-  ).bind(new Date().toISOString(), h("CF-Connecting-IP"), request.method, (url.pathname + url.search).slice(0, 500),
+    "INSERT INTO visits (ts, ip, host, method, path, ua, referer, country, asn, org) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)"
+  ).bind(new Date().toISOString(), h("CF-Connecting-IP"), url.host, request.method, (url.pathname + url.search).slice(0, 500),
     h("User-Agent"), h("Referer"), cf.country || "", cf.asn || null, (cf.asOrganization || "").slice(0, 200)).run();
 }

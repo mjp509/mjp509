@@ -68,7 +68,7 @@ function profileLink(name, html) { return `<a class="chatter" href="profile.html
   const bar = document.createElement("div");
   bar.className = "sec-notice";
   bar.setAttribute("role", "status");
-  bar.innerHTML = `<span class="sec-icon" aria-hidden="true">⚠️</span><span class="sec-text"><b>Heads up:</b> after a suspicious traffic spike on December 1, this site is logging visitor IP addresses until December 25.
+  bar.innerHTML = `<span class="sec-icon" aria-hidden="true">⚠️</span><span class="sec-text"><b>Heads up:</b> after a suspicious traffic spike on itsmotch.com on December 1, visitor IP addresses are being logged until December 25.
     <a href="privacy.html#security-logging">What's logged and why</a></span><button type="button" class="sec-x" aria-label="Dismiss notice">✕</button>`;
   bar.querySelector(".sec-x").onclick = () => { bar.remove(); try { localStorage.setItem("notice-seclog-2026", "1"); } catch {} };
   const header = document.querySelector("body > header");
