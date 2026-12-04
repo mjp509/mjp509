@@ -4,7 +4,7 @@
       "live_streams": 1,
       "linked": 1,
       "since": "2026-11-26T01:32:40Z",
-      "folded_until": "2026-12-03T11:46:08Z"
+      "folded_until": "2026-12-04T07:25:25Z"
     },
     "metrics": [
       {
@@ -367,7 +367,7 @@
         "gid": "457975278",
         "game": "PokeMMO",
         "slots_sampled": 53,
-        "samples": 63,
+        "samples": 64,
         "cells": [
           [
             0,
@@ -1091,11 +1091,11 @@
             0
           ],
           [
-            1,
-            14.0,
-            57,
-            4.07,
-            2.0
+            2,
+            9.0,
+            46,
+            5.11,
+            5.5
           ],
           [
             0,
@@ -1550,7 +1550,7 @@
     ],
     "followers": {
       "current": 285,
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "history": [
         [
           "2026-11-13",
@@ -1635,11 +1635,15 @@
         [
           "2026-12-03",
           285
+        ],
+        [
+          "2026-12-04",
+          285
         ]
       ],
       "d7": {
-        "gained": 0,
-        "since": "2026-11-26",
+        "gained": -1,
+        "since": "2026-11-27",
         "full": true
       },
       "d30": {
@@ -1650,7 +1654,7 @@
     },
     "subs": {
       "current": 5,
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "history": [
         [
           "2026-11-13",
@@ -1735,11 +1739,15 @@
         [
           "2026-12-03",
           5
+        ],
+        [
+          "2026-12-04",
+          5
         ]
       ],
       "d7": {
         "gained": 0,
-        "since": "2026-11-26",
+        "since": "2026-11-27",
         "full": true
       },
       "d30": {
@@ -1750,28 +1758,28 @@
     },
     "weekly": {
       "this": {
-        "streams": 1,
-        "hours": 3.0,
+        "streams": 0,
+        "hours": 0.0,
         "avg_viewers": null,
         "peak_viewers": null,
-        "chatters": 13,
-        "new_chatters": 6,
-        "messages": 257
+        "chatters": 0,
+        "new_chatters": 0,
+        "messages": 0
       },
       "last": {
         "streams": 3,
-        "hours": 6.8,
+        "hours": 7.8,
         "avg_viewers": 10.0,
         "peak_viewers": 10,
-        "chatters": 29,
-        "new_chatters": 22,
-        "messages": 826
+        "chatters": 33,
+        "new_chatters": 20,
+        "messages": 866
       },
-      "followers": 0,
+      "followers": -1,
       "subs": 0,
       "best": null,
-      "from": "2026-11-26",
-      "to": "2026-12-03"
+      "from": "2026-11-27",
+      "to": "2026-12-04"
     }
   },
   "overview": {
