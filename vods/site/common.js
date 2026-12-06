@@ -75,6 +75,9 @@ function profileLink(name, html) { return `<a class="chatter" href="profile.html
   header ? header.after(bar) : document.body.prepend(bar);
 })();
 
+// Count Spotify clicks from the header
+document.addEventListener("click", e => { if (e.target.closest && e.target.closest(".nav-spotify")) track("spotify_click"); });
+
 function track(name, params) {
   try { if (window.gtag) gtag("event", name, params || {}); } catch {}
 }
