@@ -61,16 +61,16 @@ function readable(color) {
 function gameSlug(g) { return String(g).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "game"; }
 function profileLink(name, html) { return `<a class="chatter" href="profile.html?u=${encodeURIComponent(String(name).toLowerCase())}">${html}</a>`; }
 
-// Temporary security-logging notice (privacy policy has the details); disappears by itself after December 25, 2026
+// Banner for the channel point wheel release; disappears by itself after January 31, 2027
 (() => {
-  if (Date.now() >= Date.parse("2026-12-26T06:00:00Z")) return;
-  try { if (localStorage.getItem("notice-seclog-2026") === "1") return; } catch {}
+  if (Date.now() >= Date.parse("2027-02-01T06:00:00Z")) return;
+  try { if (localStorage.getItem("notice-wheel-2026") === "1") return; } catch {}
   const bar = document.createElement("div");
-  bar.className = "sec-notice";
-  bar.setAttribute("role", "status");
-  bar.innerHTML = `<span class="sec-icon" aria-hidden="true">⚠️</span><span class="sec-text"><b>Heads up:</b> after a suspicious traffic spike on itsmotch.com on December 1, visitor IP addresses are being logged until December 25.
-    <a href="privacy.html#security-logging">What's logged and why</a></span><button type="button" class="sec-x" aria-label="Dismiss notice">✕</button>`;
-  bar.querySelector(".sec-x").onclick = () => { bar.remove(); try { localStorage.setItem("notice-seclog-2026", "1"); } catch {} };
+  bar.className = "site-notice";
+  bar.innerHTML = `<span class="site-icon" aria-hidden="true">🎡</span><span class="site-text"><b>New:</b> the channel point wheel from itsmotch's streams is free for your stream too.
+    <a href="https://github.com/mjp509/wheelv222" target="_blank" rel="noopener">Get it on GitHub</a></span><button type="button" class="site-x" aria-label="Dismiss banner">✕</button>`;
+  bar.querySelector("a").onclick = () => track("wheel_banner_click");
+  bar.querySelector(".site-x").onclick = () => { bar.remove(); try { localStorage.setItem("notice-wheel-2026", "1"); } catch {} };
   const header = document.querySelector("body > header");
   header ? header.after(bar) : document.body.prepend(bar);
 })();
