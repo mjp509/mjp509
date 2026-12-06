@@ -430,3 +430,9 @@ header nav.site-nav { margin-left: auto; display: flex; align-items: center; gap
 .site-notice .site-x { flex: none; background: none; border: 0; color: var(--muted); font-size: 15px; cursor: pointer; padding: 4px 6px; border-radius: 6px; }
 .site-notice .site-x:hover { color: var(--text); background: var(--panel-2); }
 @media (max-width: 700px) { .site-notice { width: calc(100% - 24px); font-size: 13px; } }
+
+/* 2:22 AM soldier (soldier.js) */
+.soldier { position: fixed; bottom: 0; left: 0; height: 180px; z-index: 50; pointer-events: none;
+  animation: soldier-walk 9s linear infinite; }
+@keyframes soldier-walk { from { transform: translateX(-220px); } to { transform: translateX(100vw); } }
+@media (max-width: 700px) { .soldier { height: 120px; } }
