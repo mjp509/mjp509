@@ -1,4 +1,5 @@
-// Cloudflare Worker: temporary security log of requests to itsmotch.com addresses, December 2 to 25, 2026 (see privacy.html).
+// Cloudflare Worker: temporary security log of requests to itsmotch.com addresses, December 2 to 5, 2026 (see privacy.html).
+// Logging was ended early on December 5, 2026 (routes removed in Cloudflare); this copy also stops logging after that date.
 // Every request passes straight through to the site; the log entry is written in the background, so pages are
 // never held up or broken by it. Logging stops on its own after December 25, and a daily cleanup wipes the
 // whole log once January 25, 2027 has passed.
@@ -10,7 +11,7 @@
 //    vods.itsmotch.com/*   itsmotch.com/*   www.itsmotch.com/*   stats.itsmotch.com/*
 // 4. Settings -> Trigger Events -> Add -> Cron Triggers: 17 7 * * *  (daily cleanup check).
 
-const LOG_UNTIL = Date.parse("2026-12-26T06:00:00Z");     // end of December 25 in Saskatchewan (UTC-6)
+const LOG_UNTIL = Date.parse("2026-12-06T06:00:00Z");     // end of December 5 in Saskatchewan (UTC-6): ended early
 const DELETE_AFTER = Date.parse("2027-01-25T06:00:00Z");  // the whole log is deleted after this
 
 export default {
