@@ -68,7 +68,7 @@ function profileLink(name, html) { return `<a class="chatter" href="profile.html
   const bar = document.createElement("div");
   bar.className = "site-notice";
   bar.innerHTML = `<span class="site-icon" aria-hidden="true">🎡</span><span class="site-text"><b>New:</b> the channel point wheel from itsmotch's streams is free for your stream too.
-    <a href="https://github.com/mjp509/wheelv222" target="_blank" rel="noopener">Get it on GitHub</a></span><button type="button" class="site-x" aria-label="Dismiss banner">✕</button>`;
+    <a href="https://github.com/mjp509/channel-point-wheel" target="_blank" rel="noopener">Get it on GitHub</a></span><button type="button" class="site-x" aria-label="Dismiss banner">✕</button>`;
   bar.querySelector("a").onclick = () => track("wheel_banner_click");
   bar.querySelector(".site-x").onclick = () => { bar.remove(); try { localStorage.setItem("notice-wheel-2026", "1"); } catch {} };
   const header = document.querySelector("body > header");
