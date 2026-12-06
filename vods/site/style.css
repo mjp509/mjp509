@@ -384,6 +384,7 @@ header nav.site-nav { margin-left: auto; display: flex; align-items: center; gap
 .site-nav a { display: inline-flex; align-items: center; gap: 6px; padding: 7px 11px; border-radius: 999px; color: var(--muted); white-space: nowrap;
   font-weight: 600; font-size: 14px; transition: background-color .15s ease, color .15s ease; }
 .site-nav a:hover { background: var(--panel-2); color: var(--text); box-shadow: inset 0 0 0 1px #f47ee455, 0 0 12px #e84bd022; }
+.site-nav a.nav-spotify:hover { color: #1ed760; box-shadow: inset 0 0 0 1px #1ed76055, 0 0 12px #1ed76022; }
 .site-nav a.on { background: #e84bd026; color: var(--text); box-shadow: inset 0 0 0 1px #e84bd066, 0 0 14px #e84bd033; }
 .site-nav .ni { font-size: 16px; line-height: 1; }
 @media (max-width: 700px) {
