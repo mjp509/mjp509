@@ -1,5 +1,111 @@
 [
   {
+    "month": "2026-12",
+    "emote": {
+      "id": "01HQ5S4MW80008FKJ26EWGDFW9",
+      "name": "oh",
+      "uses": 5
+    },
+    "top": [
+      {
+        "name": "NightWind02",
+        "color": "#00FF7F",
+        "messages": 44,
+        "emote": {
+          "src": "7",
+          "id": "01F61B1440000991F7SWQNMVX7",
+          "name": "KEKW"
+        }
+      },
+      {
+        "name": "ApparentlyAustin",
+        "color": "#2AE700",
+        "messages": 39,
+        "emote": {
+          "src": "7",
+          "id": "01FP8VKKG8000EJT2EVEY3JR0Q",
+          "name": "burger"
+        }
+      },
+      {
+        "name": "EwYouStink",
+        "color": "#0000FF",
+        "messages": 26,
+        "emote": {
+          "src": "7",
+          "id": "01M5HZ74GGXK4QKX9F7WHFCAT7",
+          "name": "aga0"
+        }
+      },
+      {
+        "name": "oohsoo_",
+        "color": "#FF0000",
+        "messages": 22,
+        "emote": {
+          "src": "7",
+          "id": "01HQ5S4MW80008FKJ26EWGDFW9",
+          "name": "oh"
+        }
+      },
+      {
+        "name": "DrexsteinA",
+        "color": "#00FF7F",
+        "messages": 17,
+        "emote": {
+          "src": "7",
+          "id": "01FF3R5C30000FF5VVCKV49G6J",
+          "name": "xdd"
+        }
+      },
+      {
+        "name": "ToraiKazuchi",
+        "color": "#FF0000",
+        "messages": 5,
+        "emote": {
+          "src": "t",
+          "id": "425618",
+          "name": "LUL"
+        }
+      },
+      {
+        "name": "zdammers03",
+        "color": "#5F9EA0",
+        "messages": 4,
+        "emote": {
+          "src": "7",
+          "id": "01JM0AM4PT4VCWBF7YPAKP7VKQ",
+          "name": "agahi"
+        }
+      },
+      {
+        "name": "Bloom2D_",
+        "color": "#8A2BE2",
+        "messages": 2,
+        "emote": {
+          "src": "t",
+          "id": "emotesv2_0fc868cc13614c5c98457056938d1562",
+          "name": "YappingDuckUncommon"
+        }
+      },
+      {
+        "name": "jdc316",
+        "color": "#8A2BE2",
+        "messages": 2,
+        "emote": null
+      },
+      {
+        "name": "smokemmo",
+        "color": "#2E8B57",
+        "messages": 1,
+        "emote": {
+          "src": "7",
+          "id": "01K1Z1TGNZP1TYMNXKPJ9F7XQP",
+          "name": "agaburger"
+        }
+      }
+    ]
+  },
+  {
     "month": "2026-11",
     "emote": {
       "id": "01HMBMJPV0000D32KQCYBK4S1D",
