@@ -21,7 +21,9 @@
       }
     ],
     "messages": 217,
-    "offset": 0.0
+    "offset": 0.0,
+    "twitch_views": 79,
+    "yt_views": 0
   },
   {
     "id": "2941856838",
@@ -38,8 +40,8 @@
     ],
     "messages": 257,
     "offset": 0.0,
-    "twitch_views": 202,
-    "yt_views": 2
+    "twitch_views": 224,
+    "yt_views": 13
   },
   {
     "id": "2940922425",
@@ -57,7 +59,7 @@
     "messages": 312,
     "offset": 0.0,
     "twitch_views": 116,
-    "yt_views": 2
+    "yt_views": 6
   },
   {
     "id": "2938044275",
@@ -74,8 +76,8 @@
     ],
     "messages": 297,
     "offset": 0.0,
-    "twitch_views": 91,
-    "yt_views": 1
+    "twitch_views": 95,
+    "yt_views": 18
   },
   {
     "id": "2934630921",
@@ -92,8 +94,8 @@
     ],
     "messages": 217,
     "offset": 0.0,
-    "twitch_views": 57,
-    "yt_views": 3
+    "twitch_views": 58,
+    "yt_views": 7
   },
   {
     "id": "2927241555",
@@ -110,7 +112,7 @@
     ],
     "messages": 480,
     "offset": 0.0,
-    "twitch_views": 97,
-    "yt_views": 10
+    "twitch_views": 98,
+    "yt_views": 11
   }
 ]
