@@ -1,19 +1,19 @@
 {
-  "streams": 5,
+  "streams": 6,
   "badges": [
     {
       "id": "og",
       "emoji": "🌱",
       "name": "Day one",
       "how": "Chatted in the very first saved stream",
-      "pct": 39
+      "pct": 38
     },
     {
       "id": "regular",
       "emoji": "🍔",
       "name": "Regular",
       "how": "Chatted in 3 streams",
-      "pct": 11
+      "pct": 21
     },
     {
       "id": "loyal",
@@ -34,7 +34,7 @@
       "emoji": "🔥",
       "name": "On a roll",
       "how": "Chatted in 3 streams in a row",
-      "pct": 7
+      "pct": 8
     },
     {
       "id": "streak5",
@@ -48,7 +48,7 @@
       "emoji": "🗣️",
       "name": "Chatterbox",
       "how": "Sent 100 messages",
-      "pct": 7
+      "pct": 6
     },
     {
       "id": "novelist",
@@ -62,21 +62,21 @@
       "emoji": "😂",
       "name": "Emote enjoyer",
       "how": "Used 50 emotes",
-      "pct": 7
+      "pct": 6
     },
     {
       "id": "podium",
       "emoji": "🏆",
       "name": "Podium",
       "how": "Finished top 3 in a monthly highscore",
-      "pct": 7
+      "pct": 8
     },
     {
       "id": "bluemoon",
       "emoji": "🌙",
       "name": "Blue moon",
       "how": "Caught an off-schedule stream",
-      "pct": 54
+      "pct": 52
     },
     {
       "id": "nightowl",
@@ -90,11 +90,11 @@
     "drexsteina": {
       "n": "DrexsteinA",
       "c": "#00FF7F",
-      "m": 41,
-      "s": 2,
-      "streak": 0,
+      "m": 58,
+      "s": 3,
+      "streak": 1,
       "best": 1,
-      "e": 20,
+      "e": 33,
       "fav": {
         "src": "t",
         "id": "425618",
@@ -106,8 +106,12 @@
         "t": 754,
         "text": "buh"
       },
-      "last": "2938044275",
+      "last": "2960000588",
       "recent": [
+        [
+          "2960000588",
+          17
+        ],
         [
           "2938044275",
           36
@@ -119,17 +123,18 @@
       ],
       "b": [
         "og",
+        "regular",
         "bluemoon"
       ]
     },
     "ewyoustink": {
       "n": "EwYouStink",
       "c": "#0000FF",
-      "m": 172,
-      "s": 5,
-      "streak": 5,
-      "best": 5,
-      "e": 89,
+      "m": 199,
+      "s": 6,
+      "streak": 6,
+      "best": 6,
+      "e": 105,
       "fav": {
         "src": "7",
         "id": "01HMBMJPV0000D32KQCYBK4S1D",
@@ -141,8 +146,12 @@
         "t": 796,
         "text": "EwYouStink subscribed at Tier 1. They've subscribed for 19 months, currently on a 19 month streak! aga"
       },
-      "last": "2941856838",
+      "last": "2960000588",
       "recent": [
+        [
+          "2960000588",
+          27
+        ],
         [
           "2941856838",
           27
@@ -210,11 +219,11 @@
     "smokemmo": {
       "n": "smokemmo",
       "c": "#2E8B57",
-      "m": 26,
-      "s": 2,
-      "streak": 0,
+      "m": 27,
+      "s": 3,
+      "streak": 1,
       "best": 1,
-      "e": 6,
+      "e": 7,
       "fav": {
         "src": "7",
         "id": "01KJ1K7SM3J0R0DM8HDRH5FKPQ",
@@ -226,8 +235,12 @@
         "t": 1076,
         "text": "itsmot17GlorpAga"
       },
-      "last": "2940922425",
+      "last": "2960000588",
       "recent": [
+        [
+          "2960000588",
+          1
+        ],
         [
           "2940922425",
           2
@@ -239,6 +252,7 @@
       ],
       "b": [
         "og",
+        "regular",
         "bluemoon"
       ]
     },
@@ -277,7 +291,7 @@
       "c": "#FF0000",
       "m": 23,
       "s": 2,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 6,
       "fav": {
@@ -309,15 +323,15 @@
     "zdammers03": {
       "n": "zdammers03",
       "c": "#5F9EA0",
-      "m": 18,
-      "s": 2,
-      "streak": 0,
+      "m": 24,
+      "s": 3,
+      "streak": 1,
       "best": 1,
-      "e": 6,
+      "e": 9,
       "fav": {
         "src": "7",
-        "id": "01FP8VKKG8000EJT2EVEY3JR0Q",
-        "name": "burger"
+        "id": "01JM0AM4PT4VCWBF7YPAKP7VKQ",
+        "name": "agahi"
       },
       "first": {
         "vod": "2927241555",
@@ -325,8 +339,12 @@
         "t": 4297,
         "text": "ur the reason faia doesnt have her pc anymore"
       },
-      "last": "2940922425",
+      "last": "2960000588",
       "recent": [
+        [
+          "2960000588",
+          6
+        ],
         [
           "2940922425",
           5
@@ -338,6 +356,7 @@
       ],
       "b": [
         "og",
+        "regular",
         "bluemoon"
       ]
     },
@@ -374,11 +393,11 @@
     "nightwind02": {
       "n": "NightWind02",
       "c": "#00FF7F",
-      "m": 301,
-      "s": 4,
-      "streak": 2,
-      "best": 2,
-      "e": 51,
+      "m": 362,
+      "s": 5,
+      "streak": 3,
+      "best": 3,
+      "e": 63,
       "fav": {
         "src": "7",
         "id": "01F61B1440000991F7SWQNMVX7",
@@ -390,8 +409,12 @@
         "t": 5485,
         "text": "i dont see no posters up"
       },
-      "last": "2941856838",
+      "last": "2960000588",
       "recent": [
+        [
+          "2960000588",
+          61
+        ],
         [
           "2941856838",
           34
@@ -412,6 +435,7 @@
       "b": [
         "og",
         "regular",
+        "streak3",
         "chatterbox",
         "emotes",
         "podium",
@@ -630,7 +654,7 @@
       "c": "#DAA520",
       "m": 73,
       "s": 3,
-      "streak": 2,
+      "streak": 0,
       "best": 2,
       "e": 14,
       "fav": {
@@ -721,12 +745,12 @@
     },
     "toraikazuchi": {
       "n": "ToraiKazuchi",
-      "c": "",
-      "m": 7,
-      "s": 2,
-      "streak": 0,
+      "c": "#FF0000",
+      "m": 15,
+      "s": 3,
+      "streak": 1,
       "best": 1,
-      "e": 2,
+      "e": 6,
       "fav": {
         "src": "7",
         "id": "01F5VW2TKR0003RCV2Z6JBHCST",
@@ -738,8 +762,12 @@
         "t": 651,
         "text": "catKISS"
       },
-      "last": "2940922425",
+      "last": "2960000588",
       "recent": [
+        [
+          "2960000588",
+          8
+        ],
         [
           "2940922425",
           6
@@ -750,21 +778,22 @@
         ]
       ],
       "b": [
+        "regular",
         "bluemoon"
       ]
     },
     "apparentlyaustin": {
       "n": "ApparentlyAustin",
       "c": "#2AE700",
-      "m": 18,
-      "s": 2,
-      "streak": 0,
+      "m": 69,
+      "s": 3,
+      "streak": 1,
       "best": 2,
-      "e": 12,
+      "e": 21,
       "fav": {
         "src": "7",
-        "id": "01K80Z6FEW6ZG9JCXJTS8A5603",
-        "name": "67"
+        "id": "01FP8VKKG8000EJT2EVEY3JR0Q",
+        "name": "burger"
       },
       "first": {
         "vod": "2934630921",
@@ -772,8 +801,12 @@
         "t": 1189,
         "text": "676 roselia"
       },
-      "last": "2938044275",
+      "last": "2960000588",
       "recent": [
+        [
+          "2960000588",
+          51
+        ],
         [
           "2938044275",
           10
@@ -784,6 +817,8 @@
         ]
       ],
       "b": [
+        "regular",
+        "podium",
         "bluemoon",
         "nightowl"
       ]
@@ -793,7 +828,7 @@
       "c": "#8A2BE2",
       "m": 218,
       "s": 4,
-      "streak": 4,
+      "streak": 0,
       "best": 4,
       "e": 62,
       "fav": {
@@ -869,7 +904,7 @@
       "c": "#DAA520",
       "m": 16,
       "s": 2,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 7,
       "fav": {
@@ -966,11 +1001,11 @@
     "bloom2d_": {
       "n": "Bloom2D_",
       "c": "#8A2BE2",
-      "m": 2,
-      "s": 1,
-      "streak": 0,
+      "m": 4,
+      "s": 2,
+      "streak": 1,
       "best": 1,
-      "e": 1,
+      "e": 3,
       "fav": {
         "src": "t",
         "id": "emotesv2_c789dcff8ea14d2b87c7ebe53dfc8e05",
@@ -982,8 +1017,12 @@
         "t": 330,
         "text": "deadlock stream when"
       },
-      "last": "2938044275",
+      "last": "2960000588",
       "recent": [
+        [
+          "2960000588",
+          2
+        ],
         [
           "2938044275",
           2
@@ -1058,7 +1097,7 @@
       "c": "#1E90FF",
       "m": 35,
       "s": 3,
-      "streak": 3,
+      "streak": 0,
       "best": 3,
       "e": 10,
       "fav": {
@@ -1398,7 +1437,7 @@
       "c": "#C5FFE3",
       "m": 19,
       "s": 1,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 3,
       "fav": {
@@ -1426,7 +1465,7 @@
       "c": "#2E8B57",
       "m": 27,
       "s": 1,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 2,
       "fav": {
@@ -1454,7 +1493,7 @@
       "c": "#B22222",
       "m": 33,
       "s": 1,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 13,
       "fav": {
@@ -1482,7 +1521,7 @@
       "c": "#008000",
       "m": 2,
       "s": 1,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 0,
       "fav": null,
@@ -1506,7 +1545,7 @@
       "c": "#8A2BE2",
       "m": 1,
       "s": 1,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 0,
       "fav": null,
@@ -1530,7 +1569,7 @@
       "c": "#FF69B4",
       "m": 2,
       "s": 1,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 2,
       "fav": {
@@ -1548,6 +1587,58 @@
       "recent": [
         [
           "2941856838",
+          2
+        ]
+      ],
+      "b": []
+    },
+    "oohsoo_": {
+      "n": "oohsoo_",
+      "c": "#FF0000",
+      "m": 24,
+      "s": 1,
+      "streak": 1,
+      "best": 1,
+      "e": 8,
+      "fav": {
+        "src": "7",
+        "id": "01HQ5S4MW80008FKJ26EWGDFW9",
+        "name": "oh"
+      },
+      "first": {
+        "vod": "2960000588",
+        "date": "2026-12-16T01:57:17Z",
+        "t": 436,
+        "text": "hello number 1 spidget griefer"
+      },
+      "last": "2960000588",
+      "recent": [
+        [
+          "2960000588",
+          24
+        ]
+      ],
+      "b": []
+    },
+    "jdc316": {
+      "n": "jdc316",
+      "c": "#8A2BE2",
+      "m": 2,
+      "s": 1,
+      "streak": 1,
+      "best": 1,
+      "e": 0,
+      "fav": null,
+      "first": {
+        "vod": "2960000588",
+        "date": "2026-12-16T01:57:17Z",
+        "t": 3752,
+        "text": "jdc316 subscribed with Prime. They've subscribed for 8 months! free money"
+      },
+      "last": "2960000588",
+      "recent": [
+        [
+          "2960000588",
           2
         ]
       ],

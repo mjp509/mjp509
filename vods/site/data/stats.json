@@ -69,68 +69,68 @@
       }
     ],
     "report": {
-      "id": "2941856838",
-      "title": "🍔 shouldnt let a white boy get a lil motion 🍔 found my voice and i got a LOT to say, quite literally ama 🍔",
-      "date": "2026-11-27T01:26:29Z",
+      "id": "2960000588",
+      "title": "🍔 never give up hunters 猎人们绝不放弃 fortune god works mysterious ways 财神以神秘的方式运作 patience today rewarded tomorrow 今日的耐心明日有回报 🍔",
+      "date": "2026-12-16T01:57:17Z",
       "metrics": [
         {
           "key": "mpm",
           "label": "Messages / min",
           "higher": true,
-          "value": 1.4,
-          "baseline": 2.19,
-          "baseline_n": 4,
-          "delta_pct": -36.1,
+          "value": 1.46,
+          "baseline": 2.03,
+          "baseline_n": 5,
+          "delta_pct": -28.1,
           "place": 5,
-          "of": 5,
+          "of": 6,
           "best": false
         },
         {
           "key": "chatters",
           "label": "Unique chatters",
           "higher": true,
-          "value": 13,
-          "baseline": 14.25,
-          "baseline_n": 4,
-          "delta_pct": -8.8,
-          "place": 4,
-          "of": 5,
+          "value": 10,
+          "baseline": 14,
+          "baseline_n": 5,
+          "delta_pct": -28.6,
+          "place": 5,
+          "of": 6,
           "best": false
         },
         {
           "key": "new",
           "label": "New chatters",
           "higher": true,
-          "value": 6,
-          "baseline": 10,
-          "baseline_n": 4,
-          "delta_pct": -40.0,
-          "place": 4,
-          "of": 5,
+          "value": 2,
+          "baseline": 9.2,
+          "baseline_n": 5,
+          "delta_pct": -78.3,
+          "place": 6,
+          "of": 6,
           "best": false
         },
         {
           "key": "return_rate",
           "label": "Returning chatters %",
           "higher": true,
-          "value": 53.8,
-          "baseline": 40.8,
-          "baseline_n": 3,
-          "delta_pct": 31.9,
-          "place": 2,
-          "of": 4,
-          "best": false
+          "value": 80.0,
+          "baseline": 44.05,
+          "baseline_n": 4,
+          "delta_pct": 81.6,
+          "place": 1,
+          "of": 5,
+          "best": true
         },
         {
           "key": "hours",
           "label": "Stream length (h)",
           "higher": null,
-          "value": 3.05,
-          "baseline": 2.5,
-          "baseline_n": 4,
-          "delta_pct": 22.0,
-          "place": 2,
-          "of": 5,
+          "value": 2.48,
+          "baseline": 2.61,
+          "baseline_n": 5,
+          "delta_pct": -5.0,
+          "place": 4,
+          "of": 6,
           "best": false
         }
       ]
@@ -220,6 +220,23 @@
         "engagement": null,
         "follow_rate": null,
         "hours": 3.05
+      },
+      {
+        "id": "2960000588",
+        "date": "2026-12-16T01:57:17Z",
+        "title": "🍔 never give up hunters 猎人们绝不放弃 fortune god works mysterious ways 财神以神秘的方式运作 patience today rewarded tomorrow 今日的耐心明日有回报 🍔",
+        "avg_viewers": null,
+        "peak_viewers": null,
+        "followers_gained": null,
+        "subs_change": null,
+        "cat_top_pct": null,
+        "mpm": 1.46,
+        "chatters": 10,
+        "new": 2,
+        "return_rate": 80.0,
+        "engagement": null,
+        "follow_rate": null,
+        "hours": 2.48
       }
     ],
     "curves": {
@@ -265,13 +282,20 @@
         "id": "2938044275",
         "date": "2026-11-23T03:09:54Z",
         "new": 9,
-        "came_back": 2,
-        "rate": 22.2
+        "came_back": 3,
+        "rate": 33.3
       },
       {
         "id": "2940922425",
         "date": "2026-11-26T01:32:46Z",
         "new": 5,
+        "came_back": 0,
+        "rate": 0.0
+      },
+      {
+        "id": "2941856838",
+        "date": "2026-11-27T01:26:29Z",
+        "new": 6,
         "came_back": 0,
         "rate": 0.0
       }
@@ -316,7 +340,7 @@
         }
       ]
     },
-    "regulars_30d": 5,
+    "regulars_30d": 6,
     "category": [
       {
         "game": "PokeMMO",
@@ -1774,6 +1798,15 @@
     },
     "weekly": {
       "this": {
+        "streams": 1,
+        "hours": 2.5,
+        "avg_viewers": null,
+        "peak_viewers": null,
+        "chatters": 10,
+        "new_chatters": 2,
+        "messages": 217
+      },
+      "last": {
         "streams": 0,
         "hours": 0.0,
         "avg_viewers": null,
@@ -1782,28 +1815,19 @@
         "new_chatters": 0,
         "messages": 0
       },
-      "last": {
-        "streams": 3,
-        "hours": 7.8,
-        "avg_viewers": 10.0,
-        "peak_viewers": 10,
-        "chatters": 33,
-        "new_chatters": 20,
-        "messages": 866
-      },
-      "followers": -1,
+      "followers": 0,
       "subs": 0,
       "best": null,
-      "from": "2026-11-29",
-      "to": "2026-12-06"
+      "from": "2026-12-09",
+      "to": "2026-12-16"
     }
   },
   "overview": {
-    "streams": 5,
-    "hours": 13.1,
-    "messages": 1563,
-    "chatters": 46,
-    "mpm": 2.0
+    "streams": 6,
+    "hours": 15.5,
+    "messages": 1780,
+    "chatters": 48,
+    "mpm": 1.91
   },
   "streams": [
     {
@@ -1886,39 +1910,59 @@
       "returning": 7,
       "hours": 3.05,
       "return_rate": 53.8
+    },
+    {
+      "id": "2960000588",
+      "title": "🍔 never give up hunters 猎人们绝不放弃 fortune god works mysterious ways 财神以神秘的方式运作 patience today rewarded tomorrow 今日的耐心明日有回报 🍔",
+      "date": "2026-12-16T01:57:17Z",
+      "duration": 8930,
+      "messages": 217,
+      "mpm": 1.46,
+      "chatters": 10,
+      "new": 2,
+      "returning": 8,
+      "hours": 2.48,
+      "return_rate": 80.0
     }
   ],
   "games": [
     {
       "game": "PokeMMO",
-      "hours": 13.1,
-      "messages": 1563,
-      "streams": 5,
-      "mpm": 2.0
+      "hours": 15.3,
+      "messages": 1767,
+      "streams": 6,
+      "mpm": 1.93
+    },
+    {
+      "game": "VALORANT",
+      "hours": 0.3,
+      "messages": 13,
+      "streams": 1,
+      "mpm": 0.84
     }
   ],
   "by_hour": [
     {
       "hour": 0,
-      "mpm": 2.1,
-      "streams": 5
+      "mpm": 2.13,
+      "streams": 6
     },
     {
       "hour": 1,
-      "mpm": 1.89,
-      "streams": 5
+      "mpm": 1.79,
+      "streams": 6
     },
     {
       "hour": 2,
-      "mpm": 1.8,
-      "streams": 3
+      "mpm": 1.38,
+      "streams": 4
     }
   ],
   "top_chatters": [
     {
       "name": "nightwind02",
-      "messages": 301,
-      "streams": 4
+      "messages": 362,
+      "streams": 5
     },
     {
       "name": "piinguh",
@@ -1927,12 +1971,17 @@
     },
     {
       "name": "ewyoustink",
-      "messages": 172,
-      "streams": 5
+      "messages": 199,
+      "streams": 6
     },
     {
       "name": "rdaniii",
       "messages": 73,
+      "streams": 3
+    },
+    {
+      "name": "apparentlyaustin",
+      "messages": 69,
       "streams": 3
     },
     {
@@ -1941,14 +1990,14 @@
       "streams": 1
     },
     {
+      "name": "drexsteina",
+      "messages": 58,
+      "streams": 3
+    },
+    {
       "name": "solheadz",
       "messages": 57,
       "streams": 1
-    },
-    {
-      "name": "drexsteina",
-      "messages": 41,
-      "streams": 2
     },
     {
       "name": "r00mdk",
@@ -1981,14 +2030,24 @@
       "streams": 1
     },
     {
+      "name": "smokemmo",
+      "messages": 27,
+      "streams": 3
+    },
+    {
       "name": "yime____",
       "messages": 27,
       "streams": 1
     },
     {
-      "name": "smokemmo",
-      "messages": 26,
-      "streams": 2
+      "name": "zdammers03",
+      "messages": 24,
+      "streams": 3
+    },
+    {
+      "name": "oohsoo_",
+      "messages": 24,
+      "streams": 1
     },
     {
       "name": "cokeknife",
@@ -1999,21 +2058,6 @@
       "name": "lunalost1",
       "messages": 23,
       "streams": 1
-    },
-    {
-      "name": "deeb_777",
-      "messages": 21,
-      "streams": 2
-    },
-    {
-      "name": "jeshi626",
-      "messages": 19,
-      "streams": 1
-    },
-    {
-      "name": "zdammers03",
-      "messages": 18,
-      "streams": 2
     }
   ],
   "lapsed": [],
@@ -2022,7 +2066,13 @@
       "src": "7",
       "id": "01HMBMJPV0000D32KQCYBK4S1D",
       "name": "aga",
-      "count": 22
+      "count": 23
+    },
+    {
+      "src": "7",
+      "id": "01FP8VKKG8000EJT2EVEY3JR0Q",
+      "name": "burger",
+      "count": 20
     },
     {
       "src": "7",
@@ -2032,74 +2082,98 @@
     },
     {
       "src": "7",
-      "id": "01FP8VKKG8000EJT2EVEY3JR0Q",
-      "name": "burger",
-      "count": 16
-    },
-    {
-      "src": "7",
       "id": "01F5PCRCE0000BAN36SW3MYWMV",
       "name": "lol",
-      "count": 14
+      "count": 15
     },
     {
       "src": "7",
       "id": "01FZ975PV8000B4AWRZNMVNEXN",
       "name": "LOL",
-      "count": 12
+      "count": 13
     },
     {
       "src": "7",
       "id": "01KZZ0P5200816262RQ6FTKMAA",
       "name": "hihihi",
+      "count": 11
+    },
+    {
+      "src": "7",
+      "id": "01GQFT1WF80002Q9KS8SKQMHHY",
+      "name": "buh",
+      "count": 10
+    },
+    {
+      "src": "t",
+      "id": "425618",
+      "name": "LUL",
       "count": 10
     },
     {
       "src": "7",
       "id": "01JV61YVT3SWGS7JVR08YVN4TJ",
       "name": "work",
-      "count": 9
+      "count": 10
     },
     {
       "src": "7",
-      "id": "01GQFT1WF80002Q9KS8SKQMHHY",
-      "name": "buh",
-      "count": 8
+      "id": "01HQ5S4MW80008FKJ26EWGDFW9",
+      "name": "oh",
+      "count": 9
     },
     {
       "src": "7",
       "id": "01G1N8W84800087QC0373CF714",
       "name": "wtf",
-      "count": 8
+      "count": 9
     },
     {
       "src": "7",
-      "id": "01H4R91D18000DJFJ3EESSP8NT",
-      "name": "motch",
-      "count": 8
-    },
-    {
-      "src": "7",
-      "id": "01J96N7ERG0009MAMR2DZMJX8W",
-      "name": "KeepYourselfSafe",
-      "count": 7
-    },
-    {
-      "src": "t",
-      "id": "425618",
-      "name": "LUL",
-      "count": 7
-    },
-    {
-      "src": "7",
-      "id": "01G1M77D4R0004YN3NKDRR9YKJ",
-      "name": "ok",
-      "count": 7
+      "id": "01GX9P3ZT0000F30TNHG4JCVDY",
+      "name": "fire",
+      "count": 9
     },
     {
       "src": "7",
       "id": "01F61B1440000991F7SWQNMVX7",
       "name": "KEKW",
+      "count": 9
+    },
+    {
+      "src": "7",
+      "id": "01H4R91D18000DJFJ3EESSP8NT",
+      "name": "motch",
+      "count": 9
+    },
+    {
+      "src": "7",
+      "id": "01J96N7ERG0009MAMR2DZMJX8W",
+      "name": "KeepYourselfSafe",
+      "count": 8
+    },
+    {
+      "src": "7",
+      "id": "01GBPSCGR00007Q17796BDN5AJ",
+      "name": "classic",
+      "count": 8
+    },
+    {
+      "src": "7",
+      "id": "01G66JT3C8000DDC9V23YM6H0H",
+      "name": "yo",
+      "count": 8
+    },
+    {
+      "src": "7",
+      "id": "01FS5ZCFG0000500DPPCXJWCP8",
+      "name": "o7",
+      "count": 8
+    },
+    {
+      "src": "7",
+      "id": "01G1M77D4R0004YN3NKDRR9YKJ",
+      "name": "ok",
       "count": 7
     },
     {
@@ -2110,57 +2184,27 @@
     },
     {
       "src": "7",
-      "id": "01GBPSCGR00007Q17796BDN5AJ",
-      "name": "classic",
-      "count": 7
-    },
-    {
-      "src": "7",
-      "id": "01G66JT3C8000DDC9V23YM6H0H",
-      "name": "yo",
-      "count": 7
-    },
-    {
-      "src": "7",
-      "id": "01GX9P3ZT0000F30TNHG4JCVDY",
-      "name": "fire",
+      "id": "01JJ0D0C2XWZ640NP4WJKB8MYX",
+      "name": "cooked",
       "count": 6
     },
     {
       "src": "7",
-      "id": "01FS5ZCFG0000500DPPCXJWCP8",
-      "name": "o7",
+      "id": "01GHHFG6WG0006HPS76SG8TT7S",
+      "name": "interesting",
       "count": 6
+    },
+    {
+      "src": "7",
+      "id": "01JR9K9P2PEVZ4P78498QWPZEW",
+      "name": "L",
+      "count": 5
     },
     {
       "src": "7",
       "id": "01FWS83HG0000ASC1GQNZR38QV",
       "name": "ong",
       "count": 5
-    },
-    {
-      "src": "7",
-      "id": "01JJ0D0C2XWZ640NP4WJKB8MYX",
-      "name": "cooked",
-      "count": 5
-    },
-    {
-      "src": "7",
-      "id": "01GHHFG6WG0006HPS76SG8TT7S",
-      "name": "interesting",
-      "count": 5
-    },
-    {
-      "src": "7",
-      "id": "01KBRTYG51TZFSJEG1YQNHBYTA",
-      "name": "peak",
-      "count": 4
-    },
-    {
-      "src": "7",
-      "id": "01M01EGMB443VRN2SN9HQ3AGZY",
-      "name": "catlick",
-      "count": 4
     }
   ],
   "unused_7tv": [
@@ -2221,10 +2265,6 @@
       "id": "01GTPEZZRR000E0XCKB736GR9V"
     },
     {
-      "name": "AAAA",
-      "id": "01FC4W70J80005D6HG0ANTP023"
-    },
-    {
       "name": "AINTNOWAY",
       "id": "01GDDQVMH000038Q48APH8VE3Q"
     },
@@ -2283,10 +2323,6 @@
     {
       "name": "BEG",
       "id": "01GN02EAVR0007CMJMDDZVZEZ5"
-    },
-    {
-      "name": "BERRYinteresting",
-      "id": "01KZ7WVRMHRZ2W0MN2J74KKRX9"
     },
     {
       "name": "BLANKIES",
@@ -2403,6 +2439,14 @@
     {
       "name": "DonkTrio",
       "id": "01JYC3T1HWTTHCWR6XK4TZ7TPB"
+    },
+    {
+      "name": "Drake",
+      "id": "01F5PFXKP80004R630K8ESP57S"
+    },
+    {
+      "name": "EDM",
+      "id": "01F6W1T7XR0002M7WQ84WYZ5HF"
     }
   ],
   "moments": {
@@ -2430,50 +2474,25 @@
     ],
     "2938044275": [],
     "2940922425": [],
-    "2941856838": []
+    "2941856838": [],
+    "2960000588": []
   },
   "greet": {
-    "title": "🍔 shouldnt let a white boy get a lil motion 🍔 found my voice and i got a LOT to say, quite literally ama 🍔",
-    "date": "2026-11-27T01:26:29Z",
+    "title": "🍔 never give up hunters 猎人们绝不放弃 fortune god works mysterious ways 财神以神秘的方式运作 patience today rewarded tomorrow 今日的耐心明日有回报 🍔",
+    "date": "2026-12-16T01:57:17Z",
     "first_stream": false,
     "first_time": [
       {
-        "name": "Rafetaga",
-        "color": "#B22222",
-        "messages": 33
+        "name": "oohsoo_",
+        "color": "#FF0000",
+        "messages": 24
       },
       {
-        "name": "yime____",
-        "color": "#2E8B57",
-        "messages": 27
-      },
-      {
-        "name": "jeshi626",
-        "color": "#C5FFE3",
-        "messages": 19
-      },
-      {
-        "name": "Q8altaria",
-        "color": "#008000",
-        "messages": 2
-      },
-      {
-        "name": "jera_mmo",
-        "color": "#FF69B4",
-        "messages": 2
-      },
-      {
-        "name": "owlsiee",
+        "name": "jdc316",
         "color": "#8A2BE2",
-        "messages": 1
+        "messages": 2
       }
     ],
-    "back": [
-      {
-        "name": "cokeknife",
-        "color": "#FF0000",
-        "messages": 1
-      }
-    ]
+    "back": []
   }
 }
