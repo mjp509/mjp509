@@ -4,7 +4,7 @@
       "live_streams": 1,
       "linked": 1,
       "since": "2026-11-26T01:32:40Z",
-      "folded_until": "2026-12-19T01:14:03Z"
+      "folded_until": "2026-12-19T06:20:48Z"
     },
     "metrics": [
       {
@@ -390,8 +390,8 @@
       {
         "gid": "457975278",
         "game": "PokeMMO",
-        "slots_sampled": 63,
-        "samples": 82,
+        "slots_sampled": 64,
+        "samples": 83,
         "cells": [
           [
             0,
@@ -1276,11 +1276,11 @@
             0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            13.0,
+            71,
+            5.46,
+            3.0
           ],
           [
             0,
