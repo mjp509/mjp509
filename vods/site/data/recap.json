@@ -1,18 +1,18 @@
 {
-  "id": "2963619985",
-  "title": " 🍔 would you love me if i was a burger? 🍔",
-  "date": "2026-12-20T01:48:29Z",
+  "id": "2964373786",
+  "title": "🍔 birds of a feather flock together 🍔",
+  "date": "2026-12-20T21:25:04Z",
   "game": "PokeMMO",
-  "duration": 11280,
-  "messages": 210,
-  "chatters": 20,
-  "new": 9,
+  "duration": 1310,
+  "messages": 1,
+  "chatters": 1,
+  "new": 0,
   "offset": 0.0,
-  "published": true,
+  "published": false,
   "top": {
-    "name": "DrexsteinA",
-    "color": "#00FF7F",
-    "messages": 31
+    "name": "mystoline",
+    "color": "#8A2BE2",
+    "messages": 1
   },
   "moments": []
 }

@@ -1,5 +1,5 @@
 {
-  "streams": 7,
+  "streams": 8,
   "badges": [
     {
       "id": "og",
@@ -13,7 +13,7 @@
       "emoji": "🍔",
       "name": "Regular",
       "how": "Chatted in 3 streams",
-      "pct": 19
+      "pct": 21
     },
     {
       "id": "loyal",
@@ -92,7 +92,7 @@
       "c": "#00FF7F",
       "m": 89,
       "s": 4,
-      "streak": 2,
+      "streak": 0,
       "best": 2,
       "e": 56,
       "fav": {
@@ -138,7 +138,7 @@
       "c": "#0000FF",
       "m": 206,
       "s": 7,
-      "streak": 7,
+      "streak": 0,
       "best": 7,
       "e": 118,
       "fav": {
@@ -335,7 +335,7 @@
       "c": "#5F9EA0",
       "m": 44,
       "s": 4,
-      "streak": 2,
+      "streak": 0,
       "best": 2,
       "e": 15,
       "fav": {
@@ -409,7 +409,7 @@
       "c": "#00FF7F",
       "m": 373,
       "s": 6,
-      "streak": 4,
+      "streak": 0,
       "best": 4,
       "e": 65,
       "fav": {
@@ -466,7 +466,7 @@
       "c": "#FF69B4",
       "m": 6,
       "s": 2,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 2,
       "fav": {
@@ -810,7 +810,7 @@
       "c": "#2AE700",
       "m": 79,
       "s": 4,
-      "streak": 2,
+      "streak": 0,
       "best": 2,
       "e": 29,
       "fav": {
@@ -855,7 +855,7 @@
       "c": "#8A2BE2",
       "m": 220,
       "s": 5,
-      "streak": 1,
+      "streak": 0,
       "best": 4,
       "e": 62,
       "fav": {
@@ -907,7 +907,7 @@
       "c": "#0000FF",
       "m": 17,
       "s": 2,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 2,
       "fav": {
@@ -975,7 +975,7 @@
       "c": "#FF0000",
       "m": 22,
       "s": 3,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 5,
       "fav": {
@@ -1361,11 +1361,11 @@
     "mystoline": {
       "n": "mystoline",
       "c": "#8A2BE2",
-      "m": 36,
-      "s": 2,
-      "streak": 1,
-      "best": 1,
-      "e": 15,
+      "m": 37,
+      "s": 3,
+      "streak": 2,
+      "best": 2,
+      "e": 16,
       "fav": {
         "src": "7",
         "id": "01GA4TYKW0000EN50T4AGZ0CK8",
@@ -1377,8 +1377,12 @@
         "t": 487,
         "text": "aga"
       },
-      "last": "2963619985",
+      "last": "2964373786",
       "recent": [
+        [
+          "2964373786",
+          1
+        ],
         [
           "2963619985",
           2
@@ -1389,6 +1393,7 @@
         ]
       ],
       "b": [
+        "regular",
         "bluemoon"
       ]
     },
@@ -1671,7 +1676,7 @@
       "c": "#8A2BE2",
       "m": 5,
       "s": 2,
-      "streak": 2,
+      "streak": 0,
       "best": 2,
       "e": 0,
       "fav": null,
@@ -1701,7 +1706,7 @@
       "c": "#00FEBA",
       "m": 4,
       "s": 1,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 0,
       "fav": null,
@@ -1727,7 +1732,7 @@
       "c": "#4FC3F7",
       "m": 21,
       "s": 1,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 12,
       "fav": {
@@ -1757,7 +1762,7 @@
       "c": "#00FF7F",
       "m": 11,
       "s": 1,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 5,
       "fav": {
@@ -1787,7 +1792,7 @@
       "c": "#DAA520",
       "m": 1,
       "s": 1,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 0,
       "fav": null,
@@ -1813,7 +1818,7 @@
       "c": "#FF69B4",
       "m": 1,
       "s": 1,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 0,
       "fav": null,
@@ -1839,7 +1844,7 @@
       "c": "#FFFF00",
       "m": 20,
       "s": 1,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 10,
       "fav": {
@@ -1869,7 +1874,7 @@
       "c": "",
       "m": 10,
       "s": 1,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 0,
       "fav": null,
@@ -1895,7 +1900,7 @@
       "c": "#8A2BE2",
       "m": 7,
       "s": 1,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 3,
       "fav": {
@@ -1925,7 +1930,7 @@
       "c": "#0000FF",
       "m": 12,
       "s": 1,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 7,
       "fav": {

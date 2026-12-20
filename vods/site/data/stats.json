@@ -69,116 +69,68 @@
       }
     ],
     "report": {
-      "id": "2963619985",
-      "title": " 🍔 would you love me if i was a burger? 🍔",
-      "date": "2026-12-20T01:48:29Z",
+      "id": "2964373786",
+      "title": "🍔 birds of a feather flock together 🍔",
+      "date": "2026-12-20T21:25:04Z",
       "metrics": [
-        {
-          "key": "avg_viewers",
-          "label": "Avg viewers",
-          "higher": true,
-          "value": 12.3,
-          "baseline": 9.9,
-          "baseline_n": 2,
-          "delta_pct": 24.2,
-          "place": 1,
-          "of": 3,
-          "best": true
-        },
-        {
-          "key": "peak_viewers",
-          "label": "Peak viewers",
-          "higher": true,
-          "value": 22,
-          "baseline": 13.5,
-          "baseline_n": 2,
-          "delta_pct": 63.0,
-          "place": 1,
-          "of": 3,
-          "best": true
-        },
-        {
-          "key": "cat_top_pct",
-          "label": "Category rank (top %)",
-          "higher": false,
-          "value": 14.6,
-          "baseline": 19.0,
-          "baseline_n": 1,
-          "delta_pct": -23.2,
-          "place": 1,
-          "of": 2,
-          "best": true
-        },
         {
           "key": "mpm",
           "label": "Messages / min",
           "higher": true,
-          "value": 1.12,
-          "baseline": 1.94,
-          "baseline_n": 6,
-          "delta_pct": -42.2,
-          "place": 7,
-          "of": 7,
+          "value": 0.05,
+          "baseline": 1.82,
+          "baseline_n": 7,
+          "delta_pct": -97.3,
+          "place": 8,
+          "of": 8,
           "best": false
         },
         {
           "key": "chatters",
           "label": "Unique chatters",
           "higher": true,
-          "value": 20,
-          "baseline": 13.33,
-          "baseline_n": 6,
-          "delta_pct": 50.0,
-          "place": 1,
-          "of": 7,
-          "best": true
+          "value": 1,
+          "baseline": 14.29,
+          "baseline_n": 7,
+          "delta_pct": -93.0,
+          "place": 8,
+          "of": 8,
+          "best": false
         },
         {
           "key": "new",
           "label": "New chatters",
           "higher": true,
-          "value": 9,
-          "baseline": 8,
-          "baseline_n": 6,
-          "delta_pct": 12.5,
-          "place": 2,
-          "of": 7,
+          "value": 0,
+          "baseline": 8.14,
+          "baseline_n": 7,
+          "delta_pct": -100.0,
+          "place": 8,
+          "of": 8,
           "best": false
         },
         {
           "key": "return_rate",
           "label": "Returning chatters %",
           "higher": true,
-          "value": 55.0,
-          "baseline": 51.24,
-          "baseline_n": 5,
-          "delta_pct": 7.3,
-          "place": 3,
-          "of": 6,
-          "best": false
-        },
-        {
-          "key": "engagement",
-          "label": "Chatters per viewer",
-          "higher": true,
-          "value": 1.63,
-          "baseline": 1.67,
-          "baseline_n": 2,
-          "delta_pct": -2.4,
-          "place": 2,
-          "of": 3,
-          "best": false
+          "value": 100.0,
+          "baseline": 51.87,
+          "baseline_n": 6,
+          "delta_pct": 92.8,
+          "place": 1,
+          "of": 7,
+          "best": true
         },
         {
           "key": "hours",
           "label": "Stream length (h)",
           "higher": null,
-          "value": 3.13,
-          "baseline": 2.59,
-          "baseline_n": 6,
-          "delta_pct": 20.9,
-          "place": 2,
-          "of": 7,
+          "value": 0.36,
+          "baseline": 2.67,
+          "baseline_n": 7,
+          "delta_pct": -86.5,
+          "place": 8,
+          "of": 8,
           "best": false
         }
       ]
@@ -302,6 +254,23 @@
         "engagement": 1.63,
         "follow_rate": null,
         "hours": 3.13
+      },
+      {
+        "id": "2964373786",
+        "date": "2026-12-20T21:25:04Z",
+        "title": "🍔 birds of a feather flock together 🍔",
+        "avg_viewers": null,
+        "peak_viewers": null,
+        "followers_gained": null,
+        "subs_change": null,
+        "cat_top_pct": null,
+        "mpm": 0.05,
+        "chatters": 1,
+        "new": 0,
+        "return_rate": 100.0,
+        "engagement": null,
+        "follow_rate": null,
+        "hours": 0.36
       }
     ],
     "curves": {
@@ -1297,6 +1266,13 @@
         "new": 2,
         "came_back": 1,
         "rate": 50.0
+      },
+      {
+        "id": "2963619985",
+        "date": "2026-12-20T01:48:29Z",
+        "new": 9,
+        "came_back": 0,
+        "rate": 0.0
       }
     ],
     "advice": {
@@ -1309,6 +1285,15 @@
           "detail": "12.3 recently vs 9.9 before.",
           "tip": "Whatever changed recently is working: keep the same games, times and length while it lasts.",
           "tab": "trends"
+        },
+        {
+          "tag": "Community",
+          "weight": 62,
+          "basis": "chatters with 3+ streams who missed your last 3",
+          "title": "2 regulars stopped showing up",
+          "detail": "rdaniii and levyticus215 chatted in several streams but none of your last 3.",
+          "tip": "A quick shoutout or message can bring regulars back. They're also worth asking what changed.",
+          "tab": "community"
         }
       ],
       "locked": [
@@ -1342,7 +1327,7 @@
         }
       ]
     },
-    "regulars_30d": 9,
+    "regulars_30d": 8,
     "category": [
       {
         "game": "Brawlhalla",
@@ -4055,13 +4040,13 @@
     },
     "weekly": {
       "this": {
-        "streams": 2,
-        "hours": 5.6,
+        "streams": 3,
+        "hours": 6.0,
         "avg_viewers": 12.3,
         "peak_viewers": 22,
         "chatters": 24,
         "new_chatters": 11,
-        "messages": 427
+        "messages": 428
       },
       "last": {
         "streams": 0,
@@ -4080,11 +4065,11 @@
     }
   },
   "overview": {
-    "streams": 7,
-    "hours": 18.7,
-    "messages": 1990,
+    "streams": 8,
+    "hours": 19.0,
+    "messages": 1991,
     "chatters": 57,
-    "mpm": 1.78
+    "mpm": 1.74
   },
   "streams": [
     {
@@ -4200,15 +4185,28 @@
       "cat_rank": 9.0,
       "cat_channels": 69.0,
       "engagement": 1.63
+    },
+    {
+      "id": "2964373786",
+      "title": "🍔 birds of a feather flock together 🍔",
+      "date": "2026-12-20T21:25:04Z",
+      "duration": 1310,
+      "messages": 1,
+      "mpm": 0.05,
+      "chatters": 1,
+      "new": 0,
+      "returning": 1,
+      "hours": 0.36,
+      "return_rate": 100.0
     }
   ],
   "games": [
     {
       "game": "PokeMMO",
-      "hours": 16.7,
-      "messages": 1928,
-      "streams": 7,
-      "mpm": 1.92
+      "hours": 17.1,
+      "messages": 1929,
+      "streams": 8,
+      "mpm": 1.88
     },
     {
       "game": "VALORANT",
@@ -4228,8 +4226,8 @@
   "by_hour": [
     {
       "hour": 0,
-      "mpm": 2.08,
-      "streams": 7
+      "mpm": 1.83,
+      "streams": 8
     },
     {
       "hour": 1,
@@ -4290,8 +4288,8 @@
     },
     {
       "name": "mystoline",
-      "messages": 36,
-      "streams": 2
+      "messages": 37,
+      "streams": 3
     },
     {
       "name": "r00mdk",
@@ -4344,7 +4342,18 @@
       "streams": 1
     }
   ],
-  "lapsed": [],
+  "lapsed": [
+    {
+      "name": "rdaniii",
+      "streams": 3,
+      "last": "2026-11-27T01:26:29Z"
+    },
+    {
+      "name": "levyticus215",
+      "streams": 3,
+      "last": "2026-11-27T01:26:29Z"
+    }
+  ],
   "emotes": [
     {
       "src": "7",
@@ -4390,6 +4399,12 @@
     },
     {
       "src": "7",
+      "id": "01KZZ0P5200816262RQ6FTKMAA",
+      "name": "hihihi",
+      "count": 13
+    },
+    {
+      "src": "7",
       "id": "01GQFT1WF80002Q9KS8SKQMHHY",
       "name": "buh",
       "count": 12
@@ -4398,12 +4413,6 @@
       "src": "7",
       "id": "01F61B1440000991F7SWQNMVX7",
       "name": "KEKW",
-      "count": 12
-    },
-    {
-      "src": "7",
-      "id": "01KZZ0P5200816262RQ6FTKMAA",
-      "name": "hihihi",
       "count": 12
     },
     {
@@ -4760,70 +4769,14 @@
     "2940922425": [],
     "2941856838": [],
     "2960000588": [],
-    "2963619985": []
+    "2963619985": [],
+    "2964373786": []
   },
   "greet": {
-    "title": " 🍔 would you love me if i was a burger? 🍔",
-    "date": "2026-12-20T01:48:29Z",
+    "title": "🍔 birds of a feather flock together 🍔",
+    "date": "2026-12-20T21:25:04Z",
     "first_stream": false,
-    "first_time": [
-      {
-        "name": "rogerrips",
-        "color": "#4FC3F7",
-        "messages": 21
-      },
-      {
-        "name": "KingCorbsy",
-        "color": "#FFFF00",
-        "messages": 20
-      },
-      {
-        "name": "awdovah",
-        "color": "#0000FF",
-        "messages": 12
-      },
-      {
-        "name": "TheDuckEnjoyer",
-        "color": "#00FF7F",
-        "messages": 11
-      },
-      {
-        "name": "akhimdfk",
-        "color": "",
-        "messages": 10
-      },
-      {
-        "name": "TorrentGam1ng",
-        "color": "#8A2BE2",
-        "messages": 7
-      },
-      {
-        "name": "xlejesse",
-        "color": "#00FEBA",
-        "messages": 4
-      },
-      {
-        "name": "Amberkatz04",
-        "color": "#FF69B4",
-        "messages": 1
-      },
-      {
-        "name": "Ashuri99",
-        "color": "#DAA520",
-        "messages": 1
-      }
-    ],
-    "back": [
-      {
-        "name": "Austin_Cliff306",
-        "color": "#0000FF",
-        "messages": 6
-      },
-      {
-        "name": "HuntressClairice",
-        "color": "#FF69B4",
-        "messages": 3
-      }
-    ]
+    "first_time": [],
+    "back": []
   }
 }
