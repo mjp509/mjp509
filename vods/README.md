@@ -32,6 +32,7 @@ Everything specific to a channel lives in this one file.
 | `schedule` | Your usual stream days and start time, shown when your Twitch schedule is empty. Delete it to hide this. |
 | `shinyboard_user` | Your shinyboard.net name, for the shiny log. Leave it empty to turn off the shiny log. |
 | `osrs_rsn` | Your OSRS name, for the OSRS page. Leave it empty to turn off the OSRS page. Sync your collection log with the TempleOSRS RuneLite plugin. |
+| `auto_upload` | `true` to upload each stream to YouTube by itself (see Automatic YouTube uploads). |
 
 The first sync sees that the channel is different, clears the old channel's VODs, chat and stats, and starts fresh with yours.
 
@@ -78,7 +79,7 @@ Use OBS's Twitch VOD Track if you don't want your music in the VOD.
 1. Set up unlisted uploads (above).
 2. Google Cloud → OAuth consent screen → **Publish app** (while it's in testing, sign-ins expire after 7 days).
 3. Sign in again with scopes `youtube.upload youtube.readonly` and replace the `YT_REFRESH_TOKEN` secret.
-4. **Settings → Secrets and variables → Actions → Variables**: add `AUTO_UPLOAD` = `true`.
+4. Set `"auto_upload": true` in `vods/config.json`.
 5. Until Google audits your project (the YouTube API Services audit form), uploads are stuck on Private.
    Set each one to Unlisted in YouTube Studio and the next sync publishes it.
 

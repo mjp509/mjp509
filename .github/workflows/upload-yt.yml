@@ -17,24 +17,20 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 340
     steps:
-      - name: Check secrets
-        id: check
-        env:
-          ON: ${{ vars.AUTO_UPLOAD }}
-          T: ${{ secrets.YT_REFRESH_TOKEN }}
-        run: |
-          if [ "$ON" = "true" ] && [ -n "$T" ]; then echo "ok=1" >> "$GITHUB_OUTPUT"; else echo "::notice::Auto upload is off (variable AUTO_UPLOAD)"; fi
-
       - uses: actions/checkout@v4
-        if: steps.check.outputs.ok
         with:
           ref: main
           persist-credentials: false  # keep the push token away from third-party tools run below
 
       - name: Anything to upload?
         id: todo
-        if: steps.check.outputs.ok
-        run: echo "go=$(python3 vods/scripts/upload_yt.py --check)" >> "$GITHUB_OUTPUT"
+        env:
+          AUTO_UPLOAD: ${{ vars.AUTO_UPLOAD }}
+          T: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          on=$(python3 -c 'import sys; sys.path.insert(0, "vods/scripts"); import vodlib; print(vodlib.cfg("auto_upload", "AUTO_UPLOAD").lower())')
+          if [ "$on" != "true" ] || [ -z "$T" ]; then echo "::notice::Auto upload is off (auto_upload in vods/config.json)"; exit 0; fi
+          echo "go=$(python3 vods/scripts/upload_yt.py --check)" >> "$GITHUB_OUTPUT"
 
       - name: Free disk space
         if: steps.todo.outputs.go == 'yes'
