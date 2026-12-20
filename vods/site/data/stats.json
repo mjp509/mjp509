@@ -4,7 +4,7 @@
       "live_streams": 2,
       "linked": 2,
       "since": "2026-11-26T01:32:40Z",
-      "folded_until": "2026-12-20T07:42:19Z"
+      "folded_until": "2026-12-20T13:49:02Z"
     },
     "metrics": [
       {
@@ -1463,8 +1463,8 @@
       {
         "gid": "457975278",
         "game": "PokeMMO",
-        "slots_sampled": 69,
-        "samples": 89,
+        "slots_sampled": 70,
+        "samples": 90,
         "cells": [
           [
             0,
@@ -2566,11 +2566,11 @@
             0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            15.0,
+            101,
+            6.73,
+            3.0
           ],
           [
             0,
@@ -2647,8 +2647,8 @@
       {
         "gid": "460316",
         "game": "Brawlhalla",
-        "slots_sampled": 2,
-        "samples": 2,
+        "slots_sampled": 3,
+        "samples": 3,
         "cells": [
           [
             0,
@@ -3750,11 +3750,11 @@
             0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            34.0,
+            491,
+            14.44,
+            3.0
           ],
           [
             0,
@@ -4803,13 +4803,13 @@
         "messages": 4
       },
       {
-        "name": "Amberkatz04",
-        "color": "#FF69B4",
+        "name": "Ashuri99",
+        "color": "#DAA520",
         "messages": 1
       },
       {
-        "name": "Ashuri99",
-        "color": "#DAA520",
+        "name": "Amberkatz04",
+        "color": "#FF69B4",
         "messages": 1
       }
     ],
