@@ -217,6 +217,9 @@ def bake_avatar(avatar):
 
 
 def main():
+    # Settings the pages read in the browser (live status, Spotify via Discord)
+    vodlib.save(vodlib.DATA / "site.json", {"channel": vodlib.cfg("channel", "TWITCH_CHANNEL", "itsmotch").lower(),
+                                           "discord_id": vodlib.cfg("discord_id")})
     channel = vodlib.load(vodlib.DATA / "channel.json", {})
     if channel.get("avatar"):
         bake_avatar(channel["avatar"])
