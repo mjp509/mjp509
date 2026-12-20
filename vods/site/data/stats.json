@@ -4605,6 +4605,10 @@
       "id": "01GN02EAVR0007CMJMDDZVZEZ5"
     },
     {
+      "name": "BIGDOG",
+      "id": "01MAAG3X1XMGRNAC4WD9STJT8F"
+    },
+    {
       "name": "BLANKIES",
       "id": "01F63S8FHG000C5JJ7RZAXN6F1"
     },
@@ -4727,10 +4731,6 @@
     {
       "name": "Erm",
       "id": "01GNG5CGM000043VNACR8SMB6D"
-    },
-    {
-      "name": "ErmIDontThinkSo",
-      "id": "01J12550600001G047ZN4C5D8T"
     }
   ],
   "moments": {
@@ -4803,13 +4803,13 @@
         "messages": 4
       },
       {
-        "name": "Amberkatz04",
-        "color": "#FF69B4",
+        "name": "Ashuri99",
+        "color": "#DAA520",
         "messages": 1
       },
       {
-        "name": "Ashuri99",
-        "color": "#DAA520",
+        "name": "Amberkatz04",
+        "color": "#FF69B4",
         "messages": 1
       }
     ],
