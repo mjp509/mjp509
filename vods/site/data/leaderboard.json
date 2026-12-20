@@ -1,5 +1,111 @@
 [
   {
+    "month": "2026-12",
+    "emote": {
+      "id": "01FS5ZCFG0000500DPPCXJWCP8",
+      "name": "o7",
+      "uses": 8
+    },
+    "top": [
+      {
+        "name": "NightWind02",
+        "color": "#00FF7F",
+        "messages": 52,
+        "emote": {
+          "src": "7",
+          "id": "01HMBMJPV0000D32KQCYBK4S1D",
+          "name": "aga"
+        }
+      },
+      {
+        "name": "ApparentlyAustin",
+        "color": "#2AE700",
+        "messages": 48,
+        "emote": {
+          "src": "7",
+          "id": "01FP8VKKG8000EJT2EVEY3JR0Q",
+          "name": "burger"
+        }
+      },
+      {
+        "name": "DrexsteinA",
+        "color": "#00FF7F",
+        "messages": 45,
+        "emote": {
+          "src": "7",
+          "id": "01FF3R5C30000FF5VVCKV49G6J",
+          "name": "xdd"
+        }
+      },
+      {
+        "name": "EwYouStink",
+        "color": "#0000FF",
+        "messages": 33,
+        "emote": {
+          "src": "7",
+          "id": "01GD0BSJMG000FR6FMGA73Z2C6",
+          "name": "WIDEALERT"
+        }
+      },
+      {
+        "name": "oohsoo_",
+        "color": "#FF0000",
+        "messages": 22,
+        "emote": {
+          "src": "7",
+          "id": "01HQ5S4MW80008FKJ26EWGDFW9",
+          "name": "oh"
+        }
+      },
+      {
+        "name": "zdammers03",
+        "color": "#5F9EA0",
+        "messages": 22,
+        "emote": {
+          "src": "7",
+          "id": "01JM0AM4PT4VCWBF7YPAKP7VKQ",
+          "name": "agahi"
+        }
+      },
+      {
+        "name": "rogerrips",
+        "color": "#4FC3F7",
+        "messages": 20,
+        "emote": {
+          "src": "7",
+          "id": "01FS5ZCFG0000500DPPCXJWCP8",
+          "name": "o7"
+        }
+      },
+      {
+        "name": "KingCorbsy",
+        "color": "#FFFF00",
+        "messages": 18,
+        "emote": {
+          "src": "t",
+          "id": "425618",
+          "name": "LUL"
+        }
+      },
+      {
+        "name": "awdovah",
+        "color": "#0000FF",
+        "messages": 12,
+        "emote": {
+          "src": "t",
+          "id": "emotesv2_fafc35a31a234c49afa9f366cbc2832b",
+          "name": "LULRare"
+        }
+      },
+      {
+        "name": "akhimdfk",
+        "color": "",
+        "messages": 9,
+        "emote": null
+      }
+    ]
+  },
+  {
     "month": "2026-11",
     "emote": {
       "id": "01HMBMJPV0000D32KQCYBK4S1D",

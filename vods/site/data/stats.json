@@ -1,10 +1,10 @@
 {
   "insights": {
     "monitor": {
-      "live_streams": 1,
-      "linked": 1,
+      "live_streams": 2,
+      "linked": 2,
       "since": "2026-11-26T01:32:40Z",
-      "folded_until": "2026-12-06T02:39:21Z"
+      "folded_until": "2026-12-20T13:49:02Z"
     },
     "metrics": [
       {
@@ -69,68 +69,116 @@
       }
     ],
     "report": {
-      "id": "2941856838",
-      "title": "🍔 shouldnt let a white boy get a lil motion 🍔 found my voice and i got a LOT to say, quite literally ama 🍔",
-      "date": "2026-11-27T01:26:29Z",
+      "id": "2963619985",
+      "title": " 🍔 would you love me if i was a burger? 🍔",
+      "date": "2026-12-20T01:48:29Z",
       "metrics": [
+        {
+          "key": "avg_viewers",
+          "label": "Avg viewers",
+          "higher": true,
+          "value": 12.3,
+          "baseline": 9.9,
+          "baseline_n": 2,
+          "delta_pct": 24.2,
+          "place": 1,
+          "of": 3,
+          "best": true
+        },
+        {
+          "key": "peak_viewers",
+          "label": "Peak viewers",
+          "higher": true,
+          "value": 22,
+          "baseline": 13.5,
+          "baseline_n": 2,
+          "delta_pct": 63.0,
+          "place": 1,
+          "of": 3,
+          "best": true
+        },
+        {
+          "key": "cat_top_pct",
+          "label": "Category rank (top %)",
+          "higher": false,
+          "value": 14.6,
+          "baseline": 19.0,
+          "baseline_n": 1,
+          "delta_pct": -23.2,
+          "place": 1,
+          "of": 2,
+          "best": true
+        },
         {
           "key": "mpm",
           "label": "Messages / min",
           "higher": true,
-          "value": 1.4,
-          "baseline": 2.19,
-          "baseline_n": 4,
-          "delta_pct": -36.1,
-          "place": 5,
-          "of": 5,
+          "value": 1.12,
+          "baseline": 1.94,
+          "baseline_n": 6,
+          "delta_pct": -42.2,
+          "place": 7,
+          "of": 7,
           "best": false
         },
         {
           "key": "chatters",
           "label": "Unique chatters",
           "higher": true,
-          "value": 13,
-          "baseline": 14.25,
-          "baseline_n": 4,
-          "delta_pct": -8.8,
-          "place": 4,
-          "of": 5,
-          "best": false
+          "value": 20,
+          "baseline": 13.33,
+          "baseline_n": 6,
+          "delta_pct": 50.0,
+          "place": 1,
+          "of": 7,
+          "best": true
         },
         {
           "key": "new",
           "label": "New chatters",
           "higher": true,
-          "value": 6,
-          "baseline": 10,
-          "baseline_n": 4,
-          "delta_pct": -40.0,
-          "place": 4,
-          "of": 5,
+          "value": 9,
+          "baseline": 8,
+          "baseline_n": 6,
+          "delta_pct": 12.5,
+          "place": 2,
+          "of": 7,
           "best": false
         },
         {
           "key": "return_rate",
           "label": "Returning chatters %",
           "higher": true,
-          "value": 53.8,
-          "baseline": 40.8,
-          "baseline_n": 3,
-          "delta_pct": 31.9,
+          "value": 55.0,
+          "baseline": 51.24,
+          "baseline_n": 5,
+          "delta_pct": 7.3,
+          "place": 3,
+          "of": 6,
+          "best": false
+        },
+        {
+          "key": "engagement",
+          "label": "Chatters per viewer",
+          "higher": true,
+          "value": 1.63,
+          "baseline": 1.67,
+          "baseline_n": 2,
+          "delta_pct": -2.4,
           "place": 2,
-          "of": 4,
+          "of": 3,
           "best": false
         },
         {
           "key": "hours",
           "label": "Stream length (h)",
           "higher": null,
-          "value": 3.05,
-          "baseline": 2.5,
-          "baseline_n": 4,
-          "delta_pct": 22.0,
+          "value": 3.13,
+          "baseline": 2.59,
+          "baseline_n": 6,
+          "delta_pct": 20.9,
           "place": 2,
-          "of": 5,
+          "of": 7,
           "best": false
         }
       ]
@@ -220,6 +268,40 @@
         "engagement": null,
         "follow_rate": null,
         "hours": 3.05
+      },
+      {
+        "id": "2960000588",
+        "date": "2026-12-16T01:57:17Z",
+        "title": "🍔 never give up hunters 猎人们绝不放弃 fortune god works mysterious ways 财神以神秘的方式运作 patience today rewarded tomorrow 今日的耐心明日有回报 🍔",
+        "avg_viewers": null,
+        "peak_viewers": null,
+        "followers_gained": null,
+        "subs_change": null,
+        "cat_top_pct": null,
+        "mpm": 1.46,
+        "chatters": 10,
+        "new": 2,
+        "return_rate": 80.0,
+        "engagement": null,
+        "follow_rate": null,
+        "hours": 2.48
+      },
+      {
+        "id": "2963619985",
+        "date": "2026-12-20T01:48:29Z",
+        "title": " 🍔 would you love me if i was a burger? 🍔",
+        "avg_viewers": 12.3,
+        "peak_viewers": 22,
+        "followers_gained": null,
+        "subs_change": null,
+        "cat_top_pct": 14.6,
+        "mpm": 1.12,
+        "chatters": 20,
+        "new": 9,
+        "return_rate": 55.0,
+        "engagement": 1.63,
+        "follow_rate": null,
+        "hours": 3.13
       }
     ],
     "curves": {
@@ -244,6 +326,933 @@
             "PokeMMO"
           ]
         ]
+      },
+      "2963619985": {
+        "followers": [],
+        "viewers": [
+          [
+            9.5,
+            3
+          ],
+          [
+            11.5,
+            3
+          ],
+          [
+            13.6,
+            6
+          ],
+          [
+            15.6,
+            6
+          ],
+          [
+            17.6,
+            8
+          ],
+          [
+            19.6,
+            8
+          ],
+          [
+            21.6,
+            8
+          ],
+          [
+            23.6,
+            7
+          ],
+          [
+            25.7,
+            7
+          ],
+          [
+            27.7,
+            7
+          ],
+          [
+            29.7,
+            9
+          ],
+          [
+            31.7,
+            9
+          ],
+          [
+            33.7,
+            9
+          ],
+          [
+            35.7,
+            17
+          ],
+          [
+            37.7,
+            13
+          ],
+          [
+            39.8,
+            13
+          ],
+          [
+            41.8,
+            14
+          ],
+          [
+            43.8,
+            14
+          ],
+          [
+            45.8,
+            14
+          ],
+          [
+            47.8,
+            16
+          ],
+          [
+            49.8,
+            18
+          ],
+          [
+            51.8,
+            18
+          ],
+          [
+            53.8,
+            18
+          ],
+          [
+            55.9,
+            17
+          ],
+          [
+            57.9,
+            17
+          ],
+          [
+            58.1,
+            17
+          ],
+          [
+            60.1,
+            18
+          ],
+          [
+            62.1,
+            18
+          ],
+          [
+            64.1,
+            18
+          ],
+          [
+            66.2,
+            22
+          ],
+          [
+            68.2,
+            22
+          ],
+          [
+            70.2,
+            20
+          ],
+          [
+            72.2,
+            20
+          ],
+          [
+            74.2,
+            20
+          ],
+          [
+            76.2,
+            19
+          ],
+          [
+            78.2,
+            19
+          ],
+          [
+            80.2,
+            18
+          ],
+          [
+            82.2,
+            18
+          ],
+          [
+            84.2,
+            19
+          ],
+          [
+            86.2,
+            19
+          ],
+          [
+            88.2,
+            15
+          ],
+          [
+            90.3,
+            15
+          ],
+          [
+            92.3,
+            13
+          ],
+          [
+            94.3,
+            13
+          ],
+          [
+            96.3,
+            15
+          ],
+          [
+            98.3,
+            10
+          ],
+          [
+            100.3,
+            10
+          ],
+          [
+            102.3,
+            10
+          ],
+          [
+            104.3,
+            11
+          ],
+          [
+            106.3,
+            11
+          ],
+          [
+            106.6,
+            11
+          ],
+          [
+            108.6,
+            15
+          ],
+          [
+            110.6,
+            14
+          ],
+          [
+            112.6,
+            14
+          ],
+          [
+            114.6,
+            12
+          ],
+          [
+            116.7,
+            12
+          ],
+          [
+            118.7,
+            11
+          ],
+          [
+            120.7,
+            11
+          ],
+          [
+            122.7,
+            11
+          ],
+          [
+            124.7,
+            14
+          ],
+          [
+            126.7,
+            14
+          ],
+          [
+            128.7,
+            13
+          ],
+          [
+            130.7,
+            13
+          ],
+          [
+            132.8,
+            10
+          ],
+          [
+            134.8,
+            10
+          ],
+          [
+            136.8,
+            9
+          ],
+          [
+            138.8,
+            12
+          ],
+          [
+            140.8,
+            12
+          ],
+          [
+            142.8,
+            9
+          ],
+          [
+            144.8,
+            9
+          ],
+          [
+            146.8,
+            12
+          ],
+          [
+            148.9,
+            12
+          ],
+          [
+            150.9,
+            9
+          ],
+          [
+            152.9,
+            8
+          ],
+          [
+            154.9,
+            8
+          ],
+          [
+            155.2,
+            8
+          ],
+          [
+            157.2,
+            7
+          ],
+          [
+            159.2,
+            7
+          ],
+          [
+            161.2,
+            7
+          ],
+          [
+            163.2,
+            9
+          ],
+          [
+            165.2,
+            8
+          ],
+          [
+            167.2,
+            8
+          ],
+          [
+            169.2,
+            8
+          ],
+          [
+            171.2,
+            9
+          ],
+          [
+            173.2,
+            10
+          ],
+          [
+            175.2,
+            10
+          ],
+          [
+            177.2,
+            9
+          ],
+          [
+            179.2,
+            9
+          ],
+          [
+            181.2,
+            10
+          ],
+          [
+            183.2,
+            10
+          ],
+          [
+            185.2,
+            9
+          ],
+          [
+            187.3,
+            9
+          ]
+        ],
+        "rank": [
+          [
+            9.5,
+            7,
+            14,
+            "PokeMMO"
+          ],
+          [
+            11.5,
+            8,
+            14,
+            "PokeMMO"
+          ],
+          [
+            13.6,
+            6,
+            14,
+            "PokeMMO"
+          ],
+          [
+            15.6,
+            6,
+            15,
+            "PokeMMO"
+          ],
+          [
+            17.6,
+            6,
+            14,
+            "PokeMMO"
+          ],
+          [
+            19.6,
+            6,
+            17,
+            "PokeMMO"
+          ],
+          [
+            21.6,
+            5,
+            17,
+            "PokeMMO"
+          ],
+          [
+            23.6,
+            5,
+            18,
+            "PokeMMO"
+          ],
+          [
+            25.7,
+            6,
+            18,
+            "PokeMMO"
+          ],
+          [
+            27.7,
+            7,
+            19,
+            "PokeMMO"
+          ],
+          [
+            29.7,
+            5,
+            17,
+            "PokeMMO"
+          ],
+          [
+            31.7,
+            5,
+            18,
+            "PokeMMO"
+          ],
+          [
+            33.7,
+            4,
+            18,
+            "PokeMMO"
+          ],
+          [
+            35.7,
+            1,
+            18,
+            "PokeMMO"
+          ],
+          [
+            37.7,
+            1,
+            18,
+            "PokeMMO"
+          ],
+          [
+            39.8,
+            1,
+            18,
+            "PokeMMO"
+          ],
+          [
+            41.8,
+            1,
+            18,
+            "PokeMMO"
+          ],
+          [
+            43.8,
+            1,
+            18,
+            "PokeMMO"
+          ],
+          [
+            45.8,
+            2,
+            18,
+            "PokeMMO"
+          ],
+          [
+            47.8,
+            1,
+            18,
+            "PokeMMO"
+          ],
+          [
+            49.8,
+            1,
+            18,
+            "PokeMMO"
+          ],
+          [
+            51.8,
+            1,
+            20,
+            "PokeMMO"
+          ],
+          [
+            53.8,
+            1,
+            20,
+            "PokeMMO"
+          ],
+          [
+            55.9,
+            1,
+            18,
+            "PokeMMO"
+          ],
+          [
+            57.9,
+            1,
+            20,
+            "PokeMMO"
+          ],
+          [
+            58.1,
+            1,
+            19,
+            "PokeMMO"
+          ],
+          [
+            60.1,
+            1,
+            20,
+            "PokeMMO"
+          ],
+          [
+            62.1,
+            1,
+            19,
+            "PokeMMO"
+          ],
+          [
+            64.1,
+            1,
+            17,
+            "PokeMMO"
+          ],
+          [
+            66.2,
+            1,
+            17,
+            "PokeMMO"
+          ],
+          [
+            68.2,
+            1,
+            17,
+            "PokeMMO"
+          ],
+          [
+            70.2,
+            1,
+            17,
+            "PokeMMO"
+          ],
+          [
+            72.2,
+            1,
+            17,
+            "PokeMMO"
+          ],
+          [
+            74.2,
+            1,
+            17,
+            "PokeMMO"
+          ],
+          [
+            76.2,
+            1,
+            17,
+            "PokeMMO"
+          ],
+          [
+            78.2,
+            1,
+            16,
+            "PokeMMO"
+          ],
+          [
+            80.2,
+            1,
+            16,
+            "PokeMMO"
+          ],
+          [
+            82.2,
+            1,
+            17,
+            "PokeMMO"
+          ],
+          [
+            84.2,
+            1,
+            17,
+            "PokeMMO"
+          ],
+          [
+            86.2,
+            1,
+            16,
+            "PokeMMO"
+          ],
+          [
+            88.2,
+            7,
+            81,
+            "Brawlhalla"
+          ],
+          [
+            90.3,
+            7,
+            75,
+            "Brawlhalla"
+          ],
+          [
+            92.3,
+            10,
+            78,
+            "Brawlhalla"
+          ],
+          [
+            94.3,
+            8,
+            74,
+            "Brawlhalla"
+          ],
+          [
+            96.3,
+            7,
+            75,
+            "Brawlhalla"
+          ],
+          [
+            98.3,
+            13,
+            78,
+            "Brawlhalla"
+          ],
+          [
+            100.3,
+            15,
+            81,
+            "Brawlhalla"
+          ],
+          [
+            102.3,
+            13,
+            76,
+            "Brawlhalla"
+          ],
+          [
+            104.3,
+            11,
+            79,
+            "Brawlhalla"
+          ],
+          [
+            106.3,
+            11,
+            74,
+            "Brawlhalla"
+          ],
+          [
+            106.6,
+            12,
+            81,
+            "Brawlhalla"
+          ],
+          [
+            108.6,
+            10,
+            78,
+            "Brawlhalla"
+          ],
+          [
+            110.6,
+            11,
+            79,
+            "Brawlhalla"
+          ],
+          [
+            112.6,
+            11,
+            79,
+            "Brawlhalla"
+          ],
+          [
+            114.6,
+            12,
+            85,
+            "Brawlhalla"
+          ],
+          [
+            116.7,
+            12,
+            84,
+            "Brawlhalla"
+          ],
+          [
+            118.7,
+            12,
+            80,
+            "Brawlhalla"
+          ],
+          [
+            120.7,
+            12,
+            77,
+            "Brawlhalla"
+          ],
+          [
+            122.7,
+            11,
+            74,
+            "Brawlhalla"
+          ],
+          [
+            124.7,
+            9,
+            72,
+            "Brawlhalla"
+          ],
+          [
+            126.7,
+            9,
+            74,
+            "Brawlhalla"
+          ],
+          [
+            128.7,
+            11,
+            75,
+            "Brawlhalla"
+          ],
+          [
+            130.7,
+            9,
+            73,
+            "Brawlhalla"
+          ],
+          [
+            132.8,
+            11,
+            70,
+            "Brawlhalla"
+          ],
+          [
+            134.8,
+            11,
+            70,
+            "Brawlhalla"
+          ],
+          [
+            136.8,
+            10,
+            67,
+            "Brawlhalla"
+          ],
+          [
+            138.8,
+            11,
+            74,
+            "Brawlhalla"
+          ],
+          [
+            140.8,
+            11,
+            65,
+            "Brawlhalla"
+          ],
+          [
+            142.8,
+            13,
+            73,
+            "Brawlhalla"
+          ],
+          [
+            144.8,
+            13,
+            71,
+            "Brawlhalla"
+          ],
+          [
+            146.8,
+            10,
+            72,
+            "Brawlhalla"
+          ],
+          [
+            148.9,
+            10,
+            71,
+            "Brawlhalla"
+          ],
+          [
+            150.9,
+            11,
+            72,
+            "Brawlhalla"
+          ],
+          [
+            152.9,
+            14,
+            75,
+            "Brawlhalla"
+          ],
+          [
+            154.9,
+            14,
+            71,
+            "Brawlhalla"
+          ],
+          [
+            155.2,
+            14,
+            74,
+            "Brawlhalla"
+          ],
+          [
+            157.2,
+            15,
+            70,
+            "Brawlhalla"
+          ],
+          [
+            159.2,
+            13,
+            68,
+            "Brawlhalla"
+          ],
+          [
+            161.2,
+            14,
+            70,
+            "Brawlhalla"
+          ],
+          [
+            163.2,
+            11,
+            68,
+            "Brawlhalla"
+          ],
+          [
+            165.2,
+            13,
+            70,
+            "Brawlhalla"
+          ],
+          [
+            167.2,
+            13,
+            74,
+            "Brawlhalla"
+          ],
+          [
+            169.2,
+            11,
+            67,
+            "Brawlhalla"
+          ],
+          [
+            171.2,
+            11,
+            70,
+            "Brawlhalla"
+          ],
+          [
+            173.2,
+            11,
+            69,
+            "Brawlhalla"
+          ],
+          [
+            175.2,
+            11,
+            69,
+            "Brawlhalla"
+          ],
+          [
+            177.2,
+            11,
+            72,
+            "Brawlhalla"
+          ],
+          [
+            179.2,
+            11,
+            76,
+            "Brawlhalla"
+          ],
+          [
+            181.2,
+            10,
+            73,
+            "Brawlhalla"
+          ],
+          [
+            183.2,
+            11,
+            70,
+            "Brawlhalla"
+          ],
+          [
+            185.2,
+            12,
+            82,
+            "Brawlhalla"
+          ],
+          [
+            187.3,
+            11,
+            80,
+            "Brawlhalla"
+          ]
+        ]
       }
     },
     "retention": [
@@ -258,52 +1267,69 @@
         "id": "2934630921",
         "date": "2026-11-20T04:50:33Z",
         "new": 8,
-        "came_back": 5,
-        "rate": 62.5
+        "came_back": 6,
+        "rate": 75.0
       },
       {
         "id": "2938044275",
         "date": "2026-11-23T03:09:54Z",
         "new": 9,
-        "came_back": 2,
-        "rate": 22.2
+        "came_back": 3,
+        "rate": 33.3
       },
       {
         "id": "2940922425",
         "date": "2026-11-26T01:32:46Z",
         "new": 5,
+        "came_back": 1,
+        "rate": 20.0
+      },
+      {
+        "id": "2941856838",
+        "date": "2026-11-27T01:26:29Z",
+        "new": 6,
         "came_back": 0,
         "rate": 0.0
+      },
+      {
+        "id": "2960000588",
+        "date": "2026-12-16T01:57:17Z",
+        "new": 2,
+        "came_back": 1,
+        "rate": 50.0
       }
     ],
     "advice": {
-      "tips": [],
-      "locked": [
+      "tips": [
         {
           "tag": "Growth",
-          "title": "Is your audience growing?",
-          "have": 2,
-          "need": 3,
-          "unit": "streams with viewer data"
-        },
+          "weight": 90,
+          "basis": "your last stream vs your earlier average",
+          "title": "Average viewers are up 24%",
+          "detail": "12.3 recently vs 9.9 before.",
+          "tip": "Whatever changed recently is working: keep the same games, times and length while it lasts.",
+          "tab": "trends"
+        }
+      ],
+      "locked": [
         {
           "tag": "Length",
           "title": "When viewers arrive and leave",
-          "have": 0,
+          "have": 1,
           "need": 3,
           "unit": "streams recorded live"
         },
         {
           "tag": "Timing",
           "title": "Your best start time",
-          "have": 2,
+          "have": 3,
           "need": 4,
           "unit": "streams with viewer data"
         },
         {
           "tag": "Games",
           "title": "Which game draws the biggest audience",
-          "have": 0,
+          "have": 1,
           "need": 2,
           "unit": "streams in a 2nd game"
         },
@@ -316,58 +1342,129 @@
         }
       ]
     },
-    "regulars_30d": 5,
+    "regulars_30d": 9,
     "category": [
       {
+        "game": "Brawlhalla",
+        "samples": 52,
+        "avg_viewers": 10.7,
+        "top_pct": 15.0,
+        "rank": 11.0,
+        "channels": 74.0,
+        "category_viewers": 776.5,
+        "typical_channel": 2.0,
+        "viewers_per_channel": 10.5
+      },
+      {
         "game": "PokeMMO",
-        "samples": 1,
-        "avg_viewers": 10,
-        "top_pct": 19.0,
-        "rank": 4,
-        "channels": 21,
-        "category_viewers": 99,
-        "typical_channel": 3,
-        "viewers_per_channel": 4.7
+        "samples": 41,
+        "avg_viewers": 14.0,
+        "top_pct": 5.9,
+        "rank": 1,
+        "channels": 18,
+        "category_viewers": 78,
+        "typical_channel": 2.0,
+        "viewers_per_channel": 4.3
       }
     ],
     "peers": [
       {
-        "login": "sooychetoo",
+        "login": "atalex_",
         "streams": 1,
-        "samples": 1,
-        "avg_viewers": 9.0
+        "samples": 43,
+        "avg_viewers": 10.8
       },
       {
-        "login": "aliisons",
+        "login": "uvx_24h",
         "streams": 1,
-        "samples": 1,
+        "samples": 43,
+        "avg_viewers": 8.1
+      },
+      {
+        "login": "brawlhallatournaments365",
+        "streams": 1,
+        "samples": 41,
+        "avg_viewers": 8.7
+      },
+      {
+        "login": "bulyrose",
+        "streams": 1,
+        "samples": 40,
+        "avg_viewers": 9.3
+      },
+      {
+        "login": "shenmace",
+        "streams": 1,
+        "samples": 33,
+        "avg_viewers": 15.0
+      },
+      {
+        "login": "leezie404",
+        "streams": 1,
+        "samples": 32,
+        "avg_viewers": 15.4
+      },
+      {
+        "login": "tankx1004",
+        "streams": 1,
+        "samples": 32,
+        "avg_viewers": 7.3
+      },
+      {
+        "login": "random_bh",
+        "streams": 1,
+        "samples": 30,
+        "avg_viewers": 9.8
+      },
+      {
+        "login": "mauroessence",
+        "streams": 1,
+        "samples": 28,
+        "avg_viewers": 11.9
+      },
+      {
+        "login": "ninjagirl19991",
+        "streams": 1,
+        "samples": 24,
+        "avg_viewers": 7.5
+      },
+      {
+        "login": "starrgrazer",
+        "streams": 1,
+        "samples": 20,
+        "avg_viewers": 7.2
+      },
+      {
+        "login": "itstess12",
+        "streams": 1,
+        "samples": 17,
+        "avg_viewers": 11.8
+      },
+      {
+        "login": "phantoyoutuber",
+        "streams": 1,
+        "samples": 17,
         "avg_viewers": 12.0
       },
       {
-        "login": "justrayaa",
+        "login": "chyy__",
         "streams": 1,
-        "samples": 1,
-        "avg_viewers": 8.0
+        "samples": 16,
+        "avg_viewers": 10.0
       },
       {
-        "login": "nickoflondor",
+        "login": "raulstg7",
         "streams": 1,
-        "samples": 1,
-        "avg_viewers": 13.0
-      },
-      {
-        "login": "rvvelle",
-        "streams": 1,
-        "samples": 1,
-        "avg_viewers": 13.0
+        "samples": 15,
+        "avg_viewers": 6.1
       }
     ],
     "landscape": [
       {
         "gid": "457975278",
         "game": "PokeMMO",
-        "slots_sampled": 55,
-        "samples": 70,
+        "slots_sampled": 70,
+        "samples": 90,
         "cells": [
           [
             0,
@@ -832,11 +1929,11 @@
             0
           ],
           [
-            1,
+            2,
             10.0,
-            146,
-            14.6,
-            3.0
+            121,
+            12.1,
+            5.8
           ],
           [
             0,
@@ -874,11 +1971,11 @@
             0
           ],
           [
-            1,
-            13.0,
-            51,
-            3.92,
-            3.0
+            2,
+            9.5,
+            55,
+            5.79,
+            4.2
           ],
           [
             0,
@@ -909,11 +2006,11 @@
             2.5
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            9.0,
+            50,
+            5.56,
+            3.0
           ],
           [
             0,
@@ -958,11 +2055,11 @@
             2.5
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            10.0,
+            47,
+            4.7,
+            2.0
           ],
           [
             0,
@@ -1000,11 +2097,11 @@
             0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            13.0,
+            92,
+            7.08,
+            5.0
           ],
           [
             0,
@@ -1021,11 +2118,11 @@
             0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            18.0,
+            113,
+            6.28,
+            3.0
           ],
           [
             0,
@@ -1049,11 +2146,11 @@
             0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            15.0,
+            82,
+            5.47,
+            3.0
           ],
           [
             0,
@@ -1084,11 +2181,11 @@
             0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            14.0,
+            94,
+            6.71,
+            4.5
           ],
           [
             2,
@@ -1133,11 +2230,11 @@
             3.0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            6.0,
+            46,
+            7.67,
+            3.0
           ],
           [
             1,
@@ -1168,11 +2265,11 @@
             0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            10.0,
+            265,
+            26.5,
+            9.5
           ],
           [
             0,
@@ -1196,11 +2293,11 @@
             3.0
           ],
           [
-            1,
-            11.0,
-            55,
-            5.0,
-            2.0
+            2,
+            15.5,
+            104,
+            6.71,
+            2.5
           ],
           [
             1,
@@ -1217,10 +2314,10 @@
             0
           ],
           [
-            2,
-            14.5,
-            79,
-            5.45,
+            3,
+            14.0,
+            88,
+            6.29,
             2.8
           ],
           [
@@ -1252,11 +2349,11 @@
             0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            13.0,
+            71,
+            5.46,
+            3.0
           ],
           [
             0,
@@ -1294,11 +2391,11 @@
             0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            7.0,
+            44,
+            6.29,
+            2.0
           ],
           [
             2,
@@ -1329,11 +2426,11 @@
             2.5
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            8.0,
+            69,
+            8.62,
+            2.0
           ],
           [
             0,
@@ -1350,11 +2447,11 @@
             2.0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            11.0,
+            135,
+            12.27,
+            2.0
           ],
           [
             3,
@@ -1371,11 +2468,11 @@
             0
           ],
           [
-            1,
-            18.0,
-            107,
-            5.94,
-            3.5
+            2,
+            15.5,
+            92,
+            5.9,
+            3.2
           ],
           [
             0,
@@ -1406,11 +2503,11 @@
             0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            13.0,
+            83,
+            6.38,
+            2.0
           ],
           [
             0,
@@ -1427,11 +2524,11 @@
             0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            7.0,
+            36,
+            5.14,
+            2.0
           ],
           [
             0,
@@ -1469,11 +2566,11 @@
             0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            15.0,
+            101,
+            6.73,
+            3.0
           ],
           [
             0,
@@ -1537,6 +2634,1190 @@
             83,
             4.61,
             2.0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "gid": "460316",
+        "game": "Brawlhalla",
+        "slots_sampled": 3,
+        "samples": 3,
+        "cells": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            70.0,
+            753,
+            10.76,
+            1.0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            54.0,
+            683,
+            12.65,
+            1.0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            34.0,
+            491,
+            14.44,
+            3.0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
           ],
           [
             0,
@@ -1774,6 +4055,15 @@
     },
     "weekly": {
       "this": {
+        "streams": 2,
+        "hours": 5.6,
+        "avg_viewers": 12.3,
+        "peak_viewers": 22,
+        "chatters": 24,
+        "new_chatters": 11,
+        "messages": 427
+      },
+      "last": {
         "streams": 0,
         "hours": 0.0,
         "avg_viewers": null,
@@ -1782,28 +4072,19 @@
         "new_chatters": 0,
         "messages": 0
       },
-      "last": {
-        "streams": 3,
-        "hours": 7.8,
-        "avg_viewers": 10.0,
-        "peak_viewers": 10,
-        "chatters": 33,
-        "new_chatters": 20,
-        "messages": 866
-      },
-      "followers": -1,
+      "followers": 0,
       "subs": 0,
       "best": null,
-      "from": "2026-11-29",
-      "to": "2026-12-06"
+      "from": "2026-12-13",
+      "to": "2026-12-20"
     }
   },
   "overview": {
-    "streams": 5,
-    "hours": 13.1,
-    "messages": 1563,
-    "chatters": 46,
-    "mpm": 2.0
+    "streams": 7,
+    "hours": 18.7,
+    "messages": 1990,
+    "chatters": 57,
+    "mpm": 1.78
   },
   "streams": [
     {
@@ -1886,49 +4167,106 @@
       "returning": 7,
       "hours": 3.05,
       "return_rate": 53.8
+    },
+    {
+      "id": "2960000588",
+      "title": "🍔 never give up hunters 猎人们绝不放弃 fortune god works mysterious ways 财神以神秘的方式运作 patience today rewarded tomorrow 今日的耐心明日有回报 🍔",
+      "date": "2026-12-16T01:57:17Z",
+      "duration": 8930,
+      "messages": 217,
+      "mpm": 1.46,
+      "chatters": 10,
+      "new": 2,
+      "returning": 8,
+      "hours": 2.48,
+      "return_rate": 80.0
+    },
+    {
+      "id": "2963619985",
+      "title": " 🍔 would you love me if i was a burger? 🍔",
+      "date": "2026-12-20T01:48:29Z",
+      "duration": 11280,
+      "messages": 210,
+      "mpm": 1.12,
+      "chatters": 20,
+      "new": 9,
+      "returning": 11,
+      "hours": 3.13,
+      "return_rate": 55.0,
+      "avg_viewers": 12.3,
+      "peak_viewers": 22,
+      "viewer_hours": 38.5,
+      "cat_top_pct": 14.6,
+      "cat_rank": 9.0,
+      "cat_channels": 69.0,
+      "engagement": 1.63
     }
   ],
   "games": [
     {
       "game": "PokeMMO",
-      "hours": 13.1,
-      "messages": 1563,
-      "streams": 5,
-      "mpm": 2.0
+      "hours": 16.7,
+      "messages": 1928,
+      "streams": 7,
+      "mpm": 1.92
+    },
+    {
+      "game": "VALORANT",
+      "hours": 0.3,
+      "messages": 13,
+      "streams": 1,
+      "mpm": 0.84
+    },
+    {
+      "game": "Brawlhalla",
+      "hours": 1.7,
+      "messages": 49,
+      "streams": 1,
+      "mpm": 0.48
     }
   ],
   "by_hour": [
     {
       "hour": 0,
-      "mpm": 2.1,
-      "streams": 5
+      "mpm": 2.08,
+      "streams": 7
     },
     {
       "hour": 1,
-      "mpm": 1.89,
-      "streams": 5
+      "mpm": 1.68,
+      "streams": 7
     },
     {
       "hour": 2,
-      "mpm": 1.8,
-      "streams": 3
+      "mpm": 1.21,
+      "streams": 5
     }
   ],
   "top_chatters": [
     {
       "name": "nightwind02",
-      "messages": 301,
-      "streams": 4
+      "messages": 373,
+      "streams": 6
     },
     {
       "name": "piinguh",
-      "messages": 218,
-      "streams": 4
+      "messages": 220,
+      "streams": 5
     },
     {
       "name": "ewyoustink",
-      "messages": 172,
-      "streams": 5
+      "messages": 206,
+      "streams": 7
+    },
+    {
+      "name": "drexsteina",
+      "messages": 89,
+      "streams": 4
+    },
+    {
+      "name": "apparentlyaustin",
+      "messages": 79,
+      "streams": 4
     },
     {
       "name": "rdaniii",
@@ -1946,8 +4284,13 @@
       "streams": 1
     },
     {
-      "name": "drexsteina",
-      "messages": 41,
+      "name": "zdammers03",
+      "messages": 44,
+      "streams": 4
+    },
+    {
+      "name": "mystoline",
+      "messages": 36,
       "streams": 2
     },
     {
@@ -1959,11 +4302,6 @@
       "name": "levyticus215",
       "messages": 35,
       "streams": 3
-    },
-    {
-      "name": "mystoline",
-      "messages": 34,
-      "streams": 1
     },
     {
       "name": "rafetaga",
@@ -1981,14 +4319,19 @@
       "streams": 1
     },
     {
+      "name": "smokemmo",
+      "messages": 27,
+      "streams": 3
+    },
+    {
       "name": "yime____",
       "messages": 27,
       "streams": 1
     },
     {
-      "name": "smokemmo",
-      "messages": 26,
-      "streams": 2
+      "name": "oohsoo_",
+      "messages": 24,
+      "streams": 1
     },
     {
       "name": "cokeknife",
@@ -1999,21 +4342,6 @@
       "name": "lunalost1",
       "messages": 23,
       "streams": 1
-    },
-    {
-      "name": "deeb_777",
-      "messages": 21,
-      "streams": 2
-    },
-    {
-      "name": "jeshi626",
-      "messages": 19,
-      "streams": 1
-    },
-    {
-      "name": "zdammers03",
-      "messages": 18,
-      "streams": 2
     }
   ],
   "lapsed": [],
@@ -2022,7 +4350,13 @@
       "src": "7",
       "id": "01HMBMJPV0000D32KQCYBK4S1D",
       "name": "aga",
-      "count": 22
+      "count": 26
+    },
+    {
+      "src": "7",
+      "id": "01FP8VKKG8000EJT2EVEY3JR0Q",
+      "name": "burger",
+      "count": 24
     },
     {
       "src": "7",
@@ -2032,74 +4366,98 @@
     },
     {
       "src": "7",
-      "id": "01FP8VKKG8000EJT2EVEY3JR0Q",
-      "name": "burger",
-      "count": 16
-    },
-    {
-      "src": "7",
       "id": "01F5PCRCE0000BAN36SW3MYWMV",
       "name": "lol",
-      "count": 14
+      "count": 16
     },
     {
       "src": "7",
       "id": "01FZ975PV8000B4AWRZNMVNEXN",
       "name": "LOL",
+      "count": 15
+    },
+    {
+      "src": "t",
+      "id": "425618",
+      "name": "LUL",
+      "count": 14
+    },
+    {
+      "src": "7",
+      "id": "01FS5ZCFG0000500DPPCXJWCP8",
+      "name": "o7",
+      "count": 14
+    },
+    {
+      "src": "7",
+      "id": "01GQFT1WF80002Q9KS8SKQMHHY",
+      "name": "buh",
+      "count": 12
+    },
+    {
+      "src": "7",
+      "id": "01F61B1440000991F7SWQNMVX7",
+      "name": "KEKW",
       "count": 12
     },
     {
       "src": "7",
       "id": "01KZZ0P5200816262RQ6FTKMAA",
       "name": "hihihi",
-      "count": 10
+      "count": 12
     },
     {
       "src": "7",
-      "id": "01JV61YVT3SWGS7JVR08YVN4TJ",
-      "name": "work",
-      "count": 9
-    },
-    {
-      "src": "7",
-      "id": "01GQFT1WF80002Q9KS8SKQMHHY",
-      "name": "buh",
-      "count": 8
-    },
-    {
-      "src": "7",
-      "id": "01G1N8W84800087QC0373CF714",
-      "name": "wtf",
-      "count": 8
+      "id": "01HQ5S4MW80008FKJ26EWGDFW9",
+      "name": "oh",
+      "count": 11
     },
     {
       "src": "7",
       "id": "01H4R91D18000DJFJ3EESSP8NT",
       "name": "motch",
-      "count": 8
+      "count": 11
+    },
+    {
+      "src": "7",
+      "id": "01JV61YVT3SWGS7JVR08YVN4TJ",
+      "name": "work",
+      "count": 11
+    },
+    {
+      "src": "7",
+      "id": "01G1N8W84800087QC0373CF714",
+      "name": "wtf",
+      "count": 9
+    },
+    {
+      "src": "7",
+      "id": "01GX9P3ZT0000F30TNHG4JCVDY",
+      "name": "fire",
+      "count": 9
+    },
+    {
+      "src": "7",
+      "id": "01G66JT3C8000DDC9V23YM6H0H",
+      "name": "yo",
+      "count": 9
     },
     {
       "src": "7",
       "id": "01J96N7ERG0009MAMR2DZMJX8W",
       "name": "KeepYourselfSafe",
-      "count": 7
+      "count": 8
     },
     {
-      "src": "t",
-      "id": "425618",
-      "name": "LUL",
-      "count": 7
+      "src": "7",
+      "id": "01GBPSCGR00007Q17796BDN5AJ",
+      "name": "classic",
+      "count": 8
     },
     {
       "src": "7",
       "id": "01G1M77D4R0004YN3NKDRR9YKJ",
       "name": "ok",
-      "count": 7
-    },
-    {
-      "src": "7",
-      "id": "01F61B1440000991F7SWQNMVX7",
-      "name": "KEKW",
       "count": 7
     },
     {
@@ -2110,57 +4468,27 @@
     },
     {
       "src": "7",
-      "id": "01GBPSCGR00007Q17796BDN5AJ",
-      "name": "classic",
+      "id": "01GKATT77R0002XZ8QVNF6S24T",
+      "name": "lmao",
       "count": 7
     },
     {
       "src": "7",
-      "id": "01G66JT3C8000DDC9V23YM6H0H",
-      "name": "yo",
-      "count": 7
-    },
-    {
-      "src": "7",
-      "id": "01GX9P3ZT0000F30TNHG4JCVDY",
-      "name": "fire",
+      "id": "01FF3R5C30000FF5VVCKV49G6J",
+      "name": "xdd",
       "count": 6
-    },
-    {
-      "src": "7",
-      "id": "01FS5ZCFG0000500DPPCXJWCP8",
-      "name": "o7",
-      "count": 6
-    },
-    {
-      "src": "7",
-      "id": "01FWS83HG0000ASC1GQNZR38QV",
-      "name": "ong",
-      "count": 5
     },
     {
       "src": "7",
       "id": "01JJ0D0C2XWZ640NP4WJKB8MYX",
       "name": "cooked",
-      "count": 5
+      "count": 6
     },
     {
       "src": "7",
       "id": "01GHHFG6WG0006HPS76SG8TT7S",
       "name": "interesting",
-      "count": 5
-    },
-    {
-      "src": "7",
-      "id": "01KBRTYG51TZFSJEG1YQNHBYTA",
-      "name": "peak",
-      "count": 4
-    },
-    {
-      "src": "7",
-      "id": "01M01EGMB443VRN2SN9HQ3AGZY",
-      "name": "catlick",
-      "count": 4
+      "count": 6
     }
   ],
   "unused_7tv": [
@@ -2221,10 +4549,6 @@
       "id": "01GTPEZZRR000E0XCKB736GR9V"
     },
     {
-      "name": "AAAA",
-      "id": "01FC4W70J80005D6HG0ANTP023"
-    },
-    {
       "name": "AINTNOWAY",
       "id": "01GDDQVMH000038Q48APH8VE3Q"
     },
@@ -2261,10 +4585,6 @@
       "id": "01F6MS0Y00000C9EC1TDKWT093"
     },
     {
-      "name": "AshTwerk",
-      "id": "01FVTGQVNR0008TTS3W3849JBR"
-    },
-    {
       "name": "Aura",
       "id": "01JZ22WK9TY38QHGBKQ1T50F0G"
     },
@@ -2283,10 +4603,6 @@
     {
       "name": "BEG",
       "id": "01GN02EAVR0007CMJMDDZVZEZ5"
-    },
-    {
-      "name": "BERRYinteresting",
-      "id": "01KZ7WVRMHRZ2W0MN2J74KKRX9"
     },
     {
       "name": "BLANKIES",
@@ -2311,10 +4627,6 @@
     {
       "name": "Bedge",
       "id": "01F6MXJD8R000F76KNAAV5HDGD"
-    },
-    {
-      "name": "Boris",
-      "id": "01GGHKMPYG0002QHZS7EWR6AF7"
     },
     {
       "name": "BreakMyMonitor",
@@ -2377,10 +4689,6 @@
       "id": "01G55AX00R000B2BBGEQH5KW8K"
     },
     {
-      "name": "D:",
-      "id": "01GM78BAGR0001WBT5AMQY9YG3"
-    },
-    {
       "name": "DEPRESSED",
       "id": "01F6NSZ0F0000BEKN8ZXWJBYB0"
     },
@@ -2403,6 +4711,26 @@
     {
       "name": "DonkTrio",
       "id": "01JYC3T1HWTTHCWR6XK4TZ7TPB"
+    },
+    {
+      "name": "Drake",
+      "id": "01F5PFXKP80004R630K8ESP57S"
+    },
+    {
+      "name": "EDM",
+      "id": "01F6W1T7XR0002M7WQ84WYZ5HF"
+    },
+    {
+      "name": "EZ",
+      "id": "01GB9W6V0000098BZVD7GKTW0F"
+    },
+    {
+      "name": "Erm",
+      "id": "01GNG5CGM000043VNACR8SMB6D"
+    },
+    {
+      "name": "ErmIDontThinkSo",
+      "id": "01J12550600001G047ZN4C5D8T"
     }
   ],
   "moments": {
@@ -2430,49 +4758,71 @@
     ],
     "2938044275": [],
     "2940922425": [],
-    "2941856838": []
+    "2941856838": [],
+    "2960000588": [],
+    "2963619985": []
   },
   "greet": {
-    "title": "🍔 shouldnt let a white boy get a lil motion 🍔 found my voice and i got a LOT to say, quite literally ama 🍔",
-    "date": "2026-11-27T01:26:29Z",
+    "title": " 🍔 would you love me if i was a burger? 🍔",
+    "date": "2026-12-20T01:48:29Z",
     "first_stream": false,
     "first_time": [
       {
-        "name": "Rafetaga",
-        "color": "#B22222",
-        "messages": 33
+        "name": "rogerrips",
+        "color": "#4FC3F7",
+        "messages": 21
       },
       {
-        "name": "yime____",
-        "color": "#2E8B57",
-        "messages": 27
+        "name": "KingCorbsy",
+        "color": "#FFFF00",
+        "messages": 20
       },
       {
-        "name": "jeshi626",
-        "color": "#C5FFE3",
-        "messages": 19
+        "name": "awdovah",
+        "color": "#0000FF",
+        "messages": 12
       },
       {
-        "name": "Q8altaria",
-        "color": "#008000",
-        "messages": 2
+        "name": "TheDuckEnjoyer",
+        "color": "#00FF7F",
+        "messages": 11
       },
       {
-        "name": "jera_mmo",
-        "color": "#FF69B4",
-        "messages": 2
+        "name": "akhimdfk",
+        "color": "",
+        "messages": 10
       },
       {
-        "name": "owlsiee",
+        "name": "TorrentGam1ng",
         "color": "#8A2BE2",
+        "messages": 7
+      },
+      {
+        "name": "xlejesse",
+        "color": "#00FEBA",
+        "messages": 4
+      },
+      {
+        "name": "Ashuri99",
+        "color": "#DAA520",
+        "messages": 1
+      },
+      {
+        "name": "Amberkatz04",
+        "color": "#FF69B4",
         "messages": 1
       }
     ],
     "back": [
       {
-        "name": "cokeknife",
-        "color": "#FF0000",
-        "messages": 1
+        "name": "Austin_Cliff306",
+        "color": "#0000FF",
+        "messages": 6
+      },
+      {
+        "name": "HuntressClairice",
+        "color": "#FF69B4",
+        "messages": 3
       }
     ]
   }
