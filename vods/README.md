@@ -3,6 +3,8 @@
 A free website for your Twitch VODs: a YouTube player with the Twitch chat replayed next to it, in sync, with Twitch and 7TV emotes.
 It runs on GitHub Pages and GitHub Actions, so there's no server to pay for or look after.
 
+![The homepage of vods.itsmotch.com](screenshot.png)
+
 What you get:
 - A homepage of every stream, with clips, chat highscores, your schedule and a recap of the last stream
 - A page for every VOD, with chat replay, chat search and key moments
