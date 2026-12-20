@@ -436,19 +436,24 @@ header nav.site-nav { margin-left: auto; display: flex; align-items: center; gap
 .soldiers video { position: absolute; left: 0; animation: soldier-walk linear infinite; }
 @keyframes soldier-walk { from { left: -300px; } to { left: 100vw; } }
 
-/* Now playing on Spotify (presence.js + nowplaying.js) */
-.now-playing { margin: 0 0 22px; }
-.np { display: flex; align-items: center; gap: 14px; padding: 12px 14px; background: var(--panel); border: 1px solid var(--line);
-  border-radius: var(--radius); max-width: 520px; transition: box-shadow .3s, border-color .3s; }
-.np:hover { border-color: #1ed76088; box-shadow: 0 0 16px #1ed76022; }
-.np-art { width: 64px; height: 64px; border-radius: 6px; flex: none; object-fit: cover; }
-.np-text { display: flex; flex-direction: column; min-width: 0; flex: 1; gap: 1px; }
-.np-label { display: flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #1ed760; }
-.np-song, .np-artist { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.np-artist { color: var(--muted); font-size: 13px; }
-.np-time { display: flex; align-items: center; gap: 8px; margin-top: 6px; font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; }
-.np-bar { flex: 1; height: 4px; border-radius: 999px; background: var(--panel-2); overflow: hidden; }
-.np-bar i { display: block; height: 100%; width: 0; background: #1ed760; transition: width 1s linear; }
+/* Now playing on Spotify (presence.js + nowplaying.js): centred card with a blurred album-art glow */
+.now-playing { display: flex; justify-content: center; margin: 0 0 24px; }
+.np { position: relative; isolation: isolate; overflow: hidden; display: flex; align-items: center; gap: 16px;
+  width: min(560px, 100%); padding: 14px 18px 14px 14px; border-radius: 16px; background: var(--panel);
+  border: 1px solid #1ed76033; box-shadow: 0 8px 30px #0006; transition: transform .25s, box-shadow .3s, border-color .3s; }
+.np::before { content: ""; position: absolute; inset: -30px; z-index: -1; background: var(--np-art) center / cover;
+  filter: blur(36px) saturate(1.5); opacity: .32; }
+.np::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, #110e11cc, #110e1166); }
+.np:hover { transform: translateY(-2px); border-color: #1ed76088; box-shadow: 0 10px 34px #0008, 0 0 18px #1ed76033; }
+.np-art { width: 76px; height: 76px; border-radius: 10px; flex: none; object-fit: cover; box-shadow: 0 6px 18px #000a; }
+.np-text { display: flex; flex-direction: column; min-width: 0; flex: 1; gap: 2px; }
+.np-label { display: flex; align-items: center; gap: 7px; font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #1ed760; }
+.np-song { font-size: 17px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.np-artist { color: var(--muted); font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.np-time { display: flex; align-items: center; gap: 10px; margin-top: 8px; font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.np-bar { flex: 1; height: 4px; border-radius: 999px; background: #ffffff1f; overflow: hidden; }
+.np-bar i { display: block; height: 100%; width: 0; border-radius: 999px; background: #1ed760; box-shadow: 0 0 8px #1ed76088; transition: width 1s linear; }
+@media (max-width: 520px) { .np-art { width: 60px; height: 60px; } .np-song { font-size: 15px; } }
 .np-bars { display: inline-flex; align-items: flex-end; gap: 2px; height: 10px; }
 .np-bars i { width: 2px; background: currentColor; animation: np-eq 1s ease-in-out infinite; }
 .np-bars i:nth-child(2) { animation-delay: -.4s; } .np-bars i:nth-child(3) { animation-delay: -.7s; }
