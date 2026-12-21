@@ -25,7 +25,7 @@
   const nameStyle = c => `color:${esc(c ? readable(c) : "var(--text)")}`;
   // Profile picture, falling back to a coloured initial if there isn't one (or it fails to load)
   const avatar = (key, u, size, cls) => {
-    const dot = `<span class="${cls} prof-dot" style="background:${esc(u.c ? readable(u.c) : "var(--accent)")}">${esc((u.n[0] || "?").toUpperCase())}</span>`;
+    const dot = `<span class="${cls} prof-dot" style="background:${esc(u.c ? readable(u.c) : "var(--accent)")}">${esc((u.n[0] || "?").toLowerCase())}</span>`;
     const src = pic(key, size);
     return src ? `<img class="${cls} prof-pic" src="${esc(src)}" alt="" loading="lazy" onerror="this.outerHTML=this.dataset.fb" data-fb="${esc(dot)}">` : dot;
   };
