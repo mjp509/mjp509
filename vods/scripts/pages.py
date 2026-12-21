@@ -137,7 +137,7 @@ def add_tracking():
         print("GSC_VERIFY doesn't look like a Search Console token; skipped")
     if not head:
         return
-    pages = ([SITE / n for n in ("index.html", "vod.html", "stats.html", "privacy.html", "404.html", "profile.html", "shinies.html", "osrs.html")]
+    pages = ([SITE / n for n in ("index.html", "vod.html", "stats.html", "privacy.html", "404.html", "profile.html", "shinies.html", "osrs.html", "aga.html")]
              + list((SITE / "v").glob("*/index.html")) + list((SITE / "game").glob("*/index.html")))
     for f in pages:
         if f.exists():
@@ -178,6 +178,7 @@ def page_meta(site, image):
     e = lambda t: html.escape(str(t), quote=True)
     pages = {"shinies.html": ("Shiny log · itsmotch", "Every PokeMMO shiny itsmotch has caught: encounters, method, route, nature and IVs, linked to the stream VOD."),
              "osrs.html": ("OSRS stats · itsmotch", "itsmotch's Old School RuneScape account: skills, boss kill counts, raids, clues, pets and collection log progress."),
+             "aga.html": ("Wall of Aga · itsmotch", "777 aga emotes from 7TV on a wall that never ends. Keep scrolling."),
              "privacy.html": ("Privacy · itsmotch VODs", "What itsmotch VODs collects (Google Analytics visit counts) and what stays in your browser.")}
     for name, (title, desc) in pages.items():
         f = SITE / name
@@ -200,7 +201,7 @@ def bake_site_avatar():
     if not pick:
         return
     tag = '<img class="avatar" id="avatar" alt="">'
-    for name in ("index.html", "vod.html", "stats.html", "privacy.html", "game.html", "profile.html", "shinies.html", "osrs.html", "404.html"):
+    for name in ("index.html", "vod.html", "stats.html", "privacy.html", "game.html", "profile.html", "shinies.html", "osrs.html", "aga.html", "404.html"):
         f = SITE / name
         s = f.read_text(encoding="utf-8")
         src = "/" + pick if name == "404.html" else pick  # 404 is served at any path
@@ -209,7 +210,7 @@ def bake_site_avatar():
 
 def bake_avatar(avatar):
     fav = round_favicon(avatar)
-    for name in ("index.html", "vod.html", "stats.html", "privacy.html", "game.html", "profile.html", "shinies.html", "osrs.html"):
+    for name in ("index.html", "vod.html", "stats.html", "privacy.html", "game.html", "profile.html", "shinies.html", "osrs.html", "aga.html"):
         f = SITE / name
         s = f.read_text(encoding="utf-8")
         s = s.replace('id="favicon" href="https://unavatar.io/twitch/itsmotch"', f'id="favicon" href="{fav}"')
@@ -306,7 +307,7 @@ def main():
         (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">\n'
             f"  <url><loc>{site}/</loc>{home_mod}</url>\n"
-            + "".join(f"  <url><loc>{site}/{p}</loc></url>\n" for p, d in (("shinies.html", "shinies.json"), ("osrs.html", "osrs.json")) if (vodlib.DATA / d).exists())
+            + "".join(f"  <url><loc>{site}/{p}</loc></url>\n" for p, d in (("shinies.html", "shinies.json"), ("osrs.html", "osrs.json"), ("aga.html", None)) if not d or (vodlib.DATA / d).exists())
             + "".join(f"  <url><loc>{html.escape(site + '/game/' + slug(g) + '/')}</loc></url>\n" for g in games)
             + "".join(entry(v) for v in vods) + "</urlset>\n", encoding="utf-8")
         (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {site}/sitemap.xml\n", encoding="utf-8")
