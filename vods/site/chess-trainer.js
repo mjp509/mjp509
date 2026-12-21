@@ -2,7 +2,7 @@
 "use strict";
 const { Chess } = window.ChessLib, REP = window.CHESS_REP;
 const $ = id => document.getElementById(id);
-const KEY = "chess-trainer-v1", FILES = "abcdefgh";
+const KEY = "chess-trainer-v1", FILES = "abcdefgh", OPP = "Patty";
 const escH = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
 let S = {};
@@ -278,8 +278,8 @@ function finish() {
   else msg = "Finished with some help. Run it again clean.";
   status("done", "Line complete", msg);
   actions(mode === "learn"
-    ? [["Practice this line", () => { setMode("practice"); startLine(line); }, 1], ["Next line", next], ["Play on vs bot", playOn]]
-    : [["Next line", next, 1], ["Retry", () => startLine(line)], ["Play on vs bot", playOn]]);
+    ? [["Practice this line", () => { setMode("practice"); startLine(line); }, 1], ["Next line", next], [`Play on vs ${OPP}`, playOn]]
+    : [["Next line", next, 1], ["Retry", () => startLine(line)], [`Play on vs ${OPP}`, playOn]]);
   try { typeof track === "function" && track("chess_line", { rep: rep.id, line: line.id, mode, clean }); } catch (e) {}
 }
 
@@ -367,12 +367,12 @@ function think(g) {
 
 function playOn() {
   phase = "bot"; actions([]); bookArrow = null; tip = null; badge(null); players();
-  status("bot", "Out of book", "Play it out against the bot. It won't hang pieces for free.");
+  status("bot", "Out of book", `Play it out against ${OPP}, who won't hang pieces for free.`);
   coach(); paint();
   if (game.turn() !== rep.side) botMove();
 }
 function botMove() {
-  busy = true; status("bot", "Bot is thinking…", "");
+  busy = true; status("bot", `${OPP} is thinking…`, "");
   setTimeout(() => {
     const g = new Chess(game.fen()), m = game.move(think(g));
     busy = false; after(m, true);
@@ -383,7 +383,7 @@ function over() {
   if (!game.isGameOver()) return false;
   phase = "over"; busy = false;
   const mine = game.turn() !== rep.side;
-  if (game.isCheckmate()) { status(mine ? "done" : "bad", mine ? "Checkmate. You win!" : "Checkmate. The bot wins.", ""); sfx(mine ? "done" : "lose"); }
+  if (game.isCheckmate()) { status(mine ? "done" : "bad", mine ? "Checkmate. You win!" : `Checkmate. ${OPP} wins.`, ""); sfx(mine ? "done" : "lose"); }
   else status("turn", "Draw", game.isStalemate() ? "Stalemate." : game.isThreefoldRepetition() ? "Threefold repetition." : game.isInsufficientMaterial() ? "Insufficient material." : "50-move rule.");
   actions([["Next line", next, 1], ["Retry line", () => startLine(line)]]);
   return true;
@@ -392,7 +392,7 @@ function over() {
 // ---------- panel
 let stat = { k: "turn", t: "", s: "" };
 function status(k, t, s) { stat = { k, t, s }; coach(); }
-const ICON = { turn: "♟", ok: "✓", bad: "✗", learn: "👉", hint: "💡", done: "🏁", bot: "🤖" };
+const ICON = { turn: "♟", ok: "✓", bad: "✗", learn: "👉", hint: "💡", done: "🏁", bot: "🍔" };
 function coach() {
   $("coach-ic").textContent = ICON[stat.k] || "♟";
   $("coach").className = "cx-coach k-" + stat.k;
@@ -430,10 +430,8 @@ function caps() {
 }
 function players() {
   const opp = rep.side === "w" ? "b" : "w";
-  $("p-top-ic").className = "cx-av " + opp + "k";
   $("p-bot-ic").className = "cx-av " + rep.side + "k";
-  $("p-top-name").textContent = phase === "bot" ? "Bot" : "Book";
-  $("p-top-sub").textContent = phase === "bot" ? "plays it out" : line ? line.name : "";
+  $("p-top-sub").textContent = (opp === "w" ? "White" : "Black") + " · " + (phase === "bot" ? "out of book" : line ? line.name : "");
   $("p-bot-sub").textContent = rep.side === "w" ? "White" : "Black";
   $("cx-board").classList.toggle("flipped", orient !== rep.side);
 }
