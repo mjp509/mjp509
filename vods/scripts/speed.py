@@ -15,7 +15,7 @@ import vodlib
 
 SITE = vodlib.ROOT / "site"
 DATA = vodlib.DATA
-NOT_BUNDLED = {"stats.json", "chatters.json", "avatars.json", "bundle.json"}  # big, and only one page needs each
+NOT_BUNDLED = {"stats.json", "chess.json", "chatters.json", "avatars.json", "bundle.json"}  # big, and only one page needs each
 
 SPECULATION = ('<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},'
                '{"not":{"selector_matches":"[target=_blank], [download]"}}]},"eagerness":"moderate"}]}</script>')

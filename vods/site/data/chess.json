@@ -1,0 +1,849 @@
+{
+  "user": "itsmotch",
+  "url": "https://www.chess.com/member/itsmotch",
+  "joined": 1583007169,
+  "followers": 3,
+  "league": "Stone",
+  "updated": 1797851937,
+  "ratings": {
+    "rapid": {
+      "now": 237,
+      "best": 349,
+      "best_t": 1677390248,
+      "best_url": "https://www.chess.com/game/live/71188428123",
+      "win": 9,
+      "draw": 6,
+      "loss": 11
+    },
+    "blitz": {
+      "now": 200,
+      "best": 592,
+      "best_t": 1583007902,
+      "best_url": "https://www.chess.com/game/live/71196949097",
+      "win": 17,
+      "draw": 1,
+      "loss": 29
+    },
+    "puzzles": {
+      "best": 1297
+    },
+    "rush": {
+      "best": 7
+    }
+  },
+  "history": {
+    "rapid": [
+      [
+        1677390248,
+        161
+      ],
+      [
+        1677391442,
+        100
+      ],
+      [
+        1677438293,
+        100
+      ],
+      [
+        1677439333,
+        103
+      ],
+      [
+        1677439978,
+        100
+      ],
+      [
+        1677440825,
+        100
+      ],
+      [
+        1677441939,
+        151
+      ],
+      [
+        1677442850,
+        111
+      ],
+      [
+        1677442969,
+        148
+      ],
+      [
+        1677443170,
+        181
+      ],
+      [
+        1677443985,
+        179
+      ],
+      [
+        1677445256,
+        180
+      ],
+      [
+        1677445778,
+        160
+      ],
+      [
+        1677446558,
+        168
+      ],
+      [
+        1677450505,
+        199
+      ],
+      [
+        1677451562,
+        199
+      ],
+      [
+        1677452470,
+        193
+      ],
+      [
+        1677454725,
+        216
+      ],
+      [
+        1677456078,
+        216
+      ],
+      [
+        1677456474,
+        233
+      ],
+      [
+        1677456511,
+        247
+      ],
+      [
+        1677457227,
+        235
+      ],
+      [
+        1677464218,
+        247
+      ],
+      [
+        1677465351,
+        241
+      ],
+      [
+        1677466644,
+        221
+      ],
+      [
+        1677557036,
+        237
+      ]
+    ],
+    "blitz": [
+      [
+        1583007902,
+        592
+      ],
+      [
+        1583008361,
+        522
+      ],
+      [
+        1677389254,
+        331
+      ],
+      [
+        1677390871,
+        230
+      ],
+      [
+        1677391816,
+        296
+      ],
+      [
+        1677392435,
+        382
+      ],
+      [
+        1677457901,
+        377
+      ],
+      [
+        1677458567,
+        437
+      ],
+      [
+        1677459228,
+        395
+      ],
+      [
+        1677459821,
+        345
+      ],
+      [
+        1677539482,
+        317
+      ],
+      [
+        1677540022,
+        275
+      ],
+      [
+        1677540735,
+        308
+      ],
+      [
+        1677545526,
+        330
+      ],
+      [
+        1677546123,
+        299
+      ],
+      [
+        1677546824,
+        272
+      ],
+      [
+        1677549724,
+        252
+      ],
+      [
+        1677550382,
+        273
+      ],
+      [
+        1677555260,
+        255
+      ],
+      [
+        1677555780,
+        232
+      ],
+      [
+        1677633522,
+        214
+      ],
+      [
+        1677633927,
+        199
+      ],
+      [
+        1677634061,
+        180
+      ],
+      [
+        1677634421,
+        166
+      ],
+      [
+        1677784166,
+        180
+      ],
+      [
+        1677798076,
+        165
+      ],
+      [
+        1677799191,
+        183
+      ],
+      [
+        1677800669,
+        173
+      ],
+      [
+        1677901522,
+        160
+      ],
+      [
+        1797046785,
+        100
+      ],
+      [
+        1797046973,
+        100
+      ],
+      [
+        1797047114,
+        166
+      ],
+      [
+        1797047755,
+        225
+      ],
+      [
+        1797048276,
+        175
+      ],
+      [
+        1797048739,
+        213
+      ],
+      [
+        1797090038,
+        170
+      ],
+      [
+        1797090625,
+        134
+      ],
+      [
+        1797091074,
+        166
+      ],
+      [
+        1797287440,
+        197
+      ],
+      [
+        1797368821,
+        172
+      ],
+      [
+        1797369478,
+        197
+      ],
+      [
+        1797370117,
+        222
+      ],
+      [
+        1797428487,
+        245
+      ],
+      [
+        1797454615,
+        223
+      ],
+      [
+        1797651817,
+        201
+      ],
+      [
+        1797652080,
+        181
+      ],
+      [
+        1797652391,
+        200
+      ]
+    ]
+  },
+  "total": {
+    "g": 73,
+    "win": 26,
+    "draw": 7,
+    "loss": 40,
+    "w": {
+      "win": 13,
+      "draw": 3,
+      "loss": 19
+    },
+    "b": {
+      "win": 13,
+      "draw": 4,
+      "loss": 21
+    }
+  },
+  "reps": [
+    {
+      "id": "london",
+      "name": "London System",
+      "side": "w",
+      "g": 6,
+      "win": 2,
+      "draw": 2,
+      "loss": 2,
+      "last": 1797652080
+    },
+    {
+      "id": "staunton",
+      "name": "Staunton Gambit",
+      "side": "w",
+      "g": 0,
+      "win": 0,
+      "draw": 0,
+      "loss": 0,
+      "last": 0
+    },
+    {
+      "id": "bird",
+      "name": "Bird's Opening",
+      "side": "w",
+      "g": 0,
+      "win": 0,
+      "draw": 0,
+      "loss": 0,
+      "last": 0
+    },
+    {
+      "id": "caro",
+      "name": "Caro-Kann",
+      "side": "b",
+      "g": 5,
+      "win": 3,
+      "draw": 0,
+      "loss": 2,
+      "last": 1797652391
+    },
+    {
+      "id": "kid",
+      "name": "King's Indian",
+      "side": "b",
+      "g": 0,
+      "win": 0,
+      "draw": 0,
+      "loss": 0,
+      "last": 0
+    }
+  ],
+  "top": {
+    "w": [
+      {
+        "name": "Queen's Pawn Opening",
+        "g": 8,
+        "win": 5,
+        "draw": 0,
+        "loss": 3
+      },
+      {
+        "name": "London System",
+        "g": 6,
+        "win": 2,
+        "draw": 2,
+        "loss": 2
+      },
+      {
+        "name": "King's Pawn Opening",
+        "g": 5,
+        "win": 1,
+        "draw": 0,
+        "loss": 4
+      },
+      {
+        "name": "Vienna Game",
+        "g": 3,
+        "win": 0,
+        "draw": 0,
+        "loss": 3
+      },
+      {
+        "name": "Nimzowitsch Defense",
+        "g": 3,
+        "win": 2,
+        "draw": 1,
+        "loss": 0
+      },
+      {
+        "name": "Caro-Kann Defense",
+        "g": 2,
+        "win": 2,
+        "draw": 0,
+        "loss": 0
+      },
+      {
+        "name": "Petrov's Defense",
+        "g": 2,
+        "win": 1,
+        "draw": 0,
+        "loss": 1
+      },
+      {
+        "name": "Van't Kruijs Opening",
+        "g": 1,
+        "win": 0,
+        "draw": 0,
+        "loss": 1
+      }
+    ],
+    "b": [
+      {
+        "name": "King's Pawn Opening",
+        "g": 12,
+        "win": 5,
+        "draw": 1,
+        "loss": 6
+      },
+      {
+        "name": "Caro-Kann Defense",
+        "g": 5,
+        "win": 3,
+        "draw": 0,
+        "loss": 2
+      },
+      {
+        "name": "Queen's Pawn Opening",
+        "g": 4,
+        "win": 1,
+        "draw": 1,
+        "loss": 2
+      },
+      {
+        "name": "Petrov's Defense",
+        "g": 4,
+        "win": 1,
+        "draw": 0,
+        "loss": 3
+      },
+      {
+        "name": "Bishop's Opening",
+        "g": 3,
+        "win": 1,
+        "draw": 0,
+        "loss": 2
+      },
+      {
+        "name": "Vienna Game",
+        "g": 3,
+        "win": 0,
+        "draw": 1,
+        "loss": 2
+      },
+      {
+        "name": "English Opening",
+        "g": 1,
+        "win": 0,
+        "draw": 0,
+        "loss": 1
+      },
+      {
+        "name": "Nimzowitsch Defense",
+        "g": 1,
+        "win": 0,
+        "draw": 1,
+        "loss": 0
+      }
+    ]
+  },
+  "ends": {
+    "win": {
+      "resigned": 10,
+      "timeout": 10,
+      "abandoned": 3,
+      "checkmated": 3
+    },
+    "loss": {
+      "checkmated": 13,
+      "timeout": 15,
+      "resigned": 12
+    },
+    "draw": {
+      "stalemate": 5,
+      "timevsinsufficient": 2
+    }
+  },
+  "streak": {
+    "best": 3,
+    "now": 1
+  },
+  "best_win": {
+    "t": 1677458567,
+    "url": "https://www.chess.com/game/live/71196949097",
+    "tc": "blitz",
+    "opp": "XNotSosaX",
+    "or": 432,
+    "r": 437
+  },
+  "recent": [
+    {
+      "t": 1797652391,
+      "url": "https://www.chess.com/game/live/190098902118",
+      "tc": "blitz",
+      "me": "b",
+      "r": 200,
+      "opp": "SparedLime79",
+      "or": 192,
+      "res": "win",
+      "how": "resigned",
+      "op": "Caro-Kann Defense",
+      "acc": 51.55,
+      "rep": "caro",
+      "clk": "3|2"
+    },
+    {
+      "t": 1797652080,
+      "url": "https://www.chess.com/game/live/190098680714",
+      "tc": "blitz",
+      "me": "w",
+      "r": 181,
+      "opp": "DogDribble",
+      "or": 198,
+      "res": "loss",
+      "how": "resigned",
+      "op": "Queen's Pawn Opening Horwitz Defense",
+      "acc": 63.42,
+      "rep": "london",
+      "clk": "3|2"
+    },
+    {
+      "t": 1797651817,
+      "url": "https://www.chess.com/game/live/190098581538",
+      "tc": "blitz",
+      "me": "b",
+      "r": 201,
+      "opp": "GoDofThENooB_0",
+      "or": 199,
+      "res": "loss",
+      "how": "checkmated",
+      "op": "Caro-Kann Defense Main Line",
+      "acc": 56.52,
+      "rep": "caro",
+      "clk": "3|2"
+    },
+    {
+      "t": 1797454615,
+      "url": "https://www.chess.com/game/live/189867559694",
+      "tc": "blitz",
+      "me": "w",
+      "r": 223,
+      "opp": "amaratm",
+      "or": 251,
+      "res": "loss",
+      "how": "resigned",
+      "op": "Queen's Pawn Opening Mikenas Defense",
+      "acc": 57.17,
+      "rep": "",
+      "clk": "3|2"
+    },
+    {
+      "t": 1797428487,
+      "url": "https://www.chess.com/game/live/189824521766",
+      "tc": "blitz",
+      "me": "b",
+      "r": 245,
+      "opp": "Calvin_korosensei",
+      "or": 223,
+      "res": "win",
+      "how": "timeout",
+      "op": "Caro-Kann Defense",
+      "acc": 61.34,
+      "rep": "caro",
+      "clk": "3|2"
+    },
+    {
+      "t": 1797370117,
+      "url": "https://www.chess.com/game/live/189764966908",
+      "tc": "blitz",
+      "me": "w",
+      "r": 222,
+      "opp": "Jllk_nikolamoioups",
+      "or": 202,
+      "res": "win",
+      "how": "checkmated",
+      "op": "Queen's Pawn Opening Accelerated London System",
+      "acc": 78.79,
+      "rep": "london",
+      "clk": "5 min"
+    },
+    {
+      "t": 1797369478,
+      "url": "https://www.chess.com/game/live/189764547362",
+      "tc": "blitz",
+      "me": "b",
+      "r": 197,
+      "opp": "Rastanura12",
+      "or": 151,
+      "res": "win",
+      "how": "resigned",
+      "op": "Queen's Pawn Opening",
+      "acc": 70.83,
+      "rep": "",
+      "clk": "5 min"
+    },
+    {
+      "t": 1797368821,
+      "url": "https://www.chess.com/game/live/189763326398",
+      "tc": "blitz",
+      "me": "b",
+      "r": 172,
+      "opp": "ChessStarterTheFirst",
+      "or": 253,
+      "res": "loss",
+      "how": "timeout",
+      "op": "Queen's Pawn Opening Accelerated London System",
+      "acc": 79.76,
+      "rep": "",
+      "clk": "5 min"
+    },
+    {
+      "t": 1797287440,
+      "url": "https://www.chess.com/game/live/189665682994",
+      "tc": "blitz",
+      "me": "w",
+      "r": 197,
+      "opp": "FourthPerformer7",
+      "or": 165,
+      "res": "win",
+      "how": "timeout",
+      "op": "King's Pawn Opening Leonardis Variation",
+      "acc": 58.16,
+      "rep": "",
+      "clk": "5 min"
+    },
+    {
+      "t": 1797091074,
+      "url": "https://www.chess.com/game/live/189437939480",
+      "tc": "blitz",
+      "me": "w",
+      "r": 166,
+      "opp": "theboys32",
+      "or": 119,
+      "res": "win",
+      "how": "abandoned",
+      "op": "Petrov's Defense",
+      "acc": 64.97,
+      "rep": "",
+      "clk": "5 min"
+    },
+    {
+      "t": 1797090625,
+      "url": "https://www.chess.com/game/live/189437043974",
+      "tc": "blitz",
+      "me": "w",
+      "r": 134,
+      "opp": "mouhssinlamine",
+      "or": 187,
+      "res": "loss",
+      "how": "timeout",
+      "op": "King's Pawn Opening King's Knight Variation",
+      "acc": 50.74,
+      "rep": "",
+      "clk": "5 min"
+    },
+    {
+      "t": 1797090038,
+      "url": "https://www.chess.com/game/live/189436412054",
+      "tc": "blitz",
+      "me": "b",
+      "r": 170,
+      "opp": "omdeppp",
+      "or": 206,
+      "res": "loss",
+      "how": "checkmated",
+      "op": "Vienna Game",
+      "acc": 31.59,
+      "rep": "",
+      "clk": "5 min"
+    },
+    {
+      "t": 1797048739,
+      "url": "https://www.chess.com/game/live/189391364478",
+      "tc": "blitz",
+      "me": "w",
+      "r": 213,
+      "opp": "cinzyyy",
+      "or": 100,
+      "res": "win",
+      "how": "checkmated",
+      "op": "Nimzowitsch Defense",
+      "acc": 75.69,
+      "rep": "",
+      "clk": "5 min"
+    },
+    {
+      "t": 1797048276,
+      "url": "https://www.chess.com/game/live/189391003474",
+      "tc": "blitz",
+      "me": "b",
+      "r": 175,
+      "opp": "darkhorse575",
+      "or": 235,
+      "res": "loss",
+      "how": "resigned",
+      "op": "Bishop's Opening",
+      "acc": 57.11,
+      "rep": "",
+      "clk": "5 min"
+    },
+    {
+      "t": 1797047755,
+      "url": "https://www.chess.com/game/live/189390437294",
+      "tc": "blitz",
+      "me": "w",
+      "r": 225,
+      "opp": "ZestySurrealism",
+      "or": 157,
+      "res": "win",
+      "how": "timeout",
+      "op": "Caro-Kann Defense",
+      "acc": 72.65,
+      "rep": "",
+      "clk": "5 min"
+    },
+    {
+      "t": 1797047114,
+      "url": "https://www.chess.com/game/live/189390327740",
+      "tc": "blitz",
+      "me": "b",
+      "r": 166,
+      "opp": "N3k0d44",
+      "or": 100,
+      "res": "win",
+      "how": "resigned",
+      "op": "Bishop's Opening",
+      "acc": 78.28,
+      "rep": "",
+      "clk": "5 min"
+    },
+    {
+      "t": 1797046973,
+      "url": "https://www.chess.com/game/live/189390167414",
+      "tc": "blitz",
+      "me": "b",
+      "r": 100,
+      "opp": "kiel_champion",
+      "or": 137,
+      "res": "loss",
+      "how": "resigned",
+      "op": "Petrov's Defense Classical Variation",
+      "acc": 45.32,
+      "rep": "",
+      "clk": "5 min"
+    },
+    {
+      "t": 1797046785,
+      "url": "https://www.chess.com/game/live/189389820220",
+      "tc": "blitz",
+      "me": "w",
+      "r": 100,
+      "opp": "quinchasoz",
+      "or": 284,
+      "res": "loss",
+      "how": "resigned",
+      "op": "King's Pawn Opening Leonardis Variation",
+      "acc": 74.4,
+      "rep": "",
+      "clk": "5 min"
+    },
+    {
+      "t": 1677901522,
+      "url": "https://www.chess.com/game/live/71640103031",
+      "tc": "blitz",
+      "me": "w",
+      "r": 160,
+      "opp": "b-manboogie",
+      "or": 242,
+      "res": "loss",
+      "how": "timeout",
+      "op": "Queen's Pawn Opening Zukertort Chigorin Variation",
+      "acc": 65.87,
+      "rep": "",
+      "clk": "5 min"
+    },
+    {
+      "t": 1677800669,
+      "url": "https://www.chess.com/game/live/71538930227",
+      "tc": "blitz",
+      "me": "w",
+      "r": 173,
+      "opp": "estellerjorg",
+      "or": 303,
+      "res": "loss",
+      "how": "timeout",
+      "op": "Queen's Pawn Opening Mikenas Defense",
+      "acc": 31.35,
+      "rep": "",
+      "clk": "5 min"
+    }
+  ]
+}

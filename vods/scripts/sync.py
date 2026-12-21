@@ -86,6 +86,14 @@ def save_osrs():
         print(f"::warning::OSRS overview skipped: {e}")
 
 
+def save_chess():
+    try:
+        import chesscom
+        chesscom.build()
+    except Exception as e:
+        print(f"::warning::chess.com stats skipped: {e}")
+
+
 def save_weekly():
     """Usual stream days from config.json, shown when the Twitch schedule is empty."""
     from zoneinfo import ZoneInfo
@@ -308,5 +316,6 @@ if __name__ == "__main__":
     save_weekly()
     save_shinies()
     save_osrs()
+    save_chess()
     match_youtube()
     update_youtube_views()

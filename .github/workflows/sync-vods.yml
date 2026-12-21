@@ -57,6 +57,7 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           SHINYBOARD_USER: ${{ vars.SHINYBOARD_USER }}
           OSRS_RSN: ${{ vars.OSRS_RSN }}
+          CHESS_USER: ${{ vars.CHESS_USER }}
         run: python3 vods/scripts/sync.py && python3 vods/scripts/stats.py
 
       - name: Commit
@@ -66,7 +67,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add vods/site/data; [ -f vods/pending.json ] && git add vods/pending.json; [ -d vods/insights ] && git add vods/insights; git add -u vods
+          git add vods/site/data; [ -f vods/pending.json ] && git add vods/pending.json; [ -f vods/chess-games.json ] && git add vods/chess-games.json; [ -d vods/insights ] && git add vods/insights; git add -u vods
           git commit -m "Sync VODs" || exit 0
           git remote set-url origin "https://x-access-token:${PUSH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           git push
