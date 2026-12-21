@@ -178,7 +178,7 @@ def page_meta(site, image):
     e = lambda t: html.escape(str(t), quote=True)
     pages = {"shinies.html": ("Shiny log · itsmotch", "Every PokeMMO shiny itsmotch has caught: encounters, method, route, nature and IVs, linked to the stream VOD."),
              "osrs.html": ("OSRS stats · itsmotch", "itsmotch's Old School RuneScape account: skills, boss kill counts, raids, clues, pets and collection log progress."),
-             "aga.html": ("Wall of Aga · itsmotch", "1111 aga emotes from 7TV on a wall that never ends. Keep scrolling."),
+             "aga.html": ("Wall of Aga · itsmotch", "1337 aga emotes from 7TV on a wall that never ends. Keep scrolling."),
              "privacy.html": ("Privacy · itsmotch VODs", "What itsmotch VODs collects (Google Analytics visit counts) and what stays in your browser.")}
     for name, (title, desc) in pages.items():
         f = SITE / name
