@@ -4,7 +4,7 @@
   "joined": 1583007169,
   "followers": 3,
   "league": "Stone",
-  "updated": 1797852778,
+  "updated": 1797853089,
   "ratings": {
     "rapid": {
       "now": 237,
@@ -367,6 +367,11 @@
       "last": 0,
       "miss": 1,
       "tip": "They played the Dutch (1...f5), so 2.e4 is the Staunton Gambit.",
+      "miss_wdl": {
+        "win": 1,
+        "draw": 0,
+        "loss": 0
+      },
       "missed": [
         {
           "t": 1677464218,
@@ -393,7 +398,31 @@
       "win": 3,
       "draw": 0,
       "loss": 2,
-      "last": 1797652391
+      "last": 1797652391,
+      "miss": 23,
+      "tip": "They opened 1.e4, so 1...c6 is the Caro-Kann.",
+      "miss_wdl": {
+        "win": 8,
+        "draw": 2,
+        "loss": 13
+      },
+      "missed": [
+        {
+          "t": 1797090038,
+          "url": "https://www.chess.com/game/live/189436412054",
+          "mv": "1.e4 e5"
+        },
+        {
+          "t": 1797048276,
+          "url": "https://www.chess.com/game/live/189391003474",
+          "mv": "1.e4 e5"
+        },
+        {
+          "t": 1797047114,
+          "url": "https://www.chess.com/game/live/189390327740",
+          "mv": "1.e4 e5"
+        }
+      ]
     },
     {
       "id": "kid",

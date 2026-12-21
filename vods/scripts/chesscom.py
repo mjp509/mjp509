@@ -19,9 +19,11 @@ REP = [("london", "London System", "w", "London System"), ("staunton", "Staunton
        ("bird", "Bird's Opening", "w", "Bird's Opening"), ("caro", "Caro-Kann", "b", "Caro-Kann Defense"),
        ("kid", "King's Indian", "b", "King's Indian Defense")]
 
-# Games where the opponent allowed a repertoire and it wasn't played: id -> (test(me, moves), tip)
+# Games where the opponent allowed a repertoire and it wasn't played: id -> (test(me, moves), tip, plies to show)
 MISSED = {"staunton": (lambda me, m: me == "w" and m[:2] == ["d4", "f5"] and len(m) > 2 and m[2] != "e4",
-                       "They played the Dutch (1...f5), so 2.e4 is the Staunton Gambit.")}
+                       "They played the Dutch (1...f5), so 2.e4 is the Staunton Gambit.", 3),
+          "caro": (lambda me, m: me == "b" and m[:1] == ["e4"] and len(m) > 1 and m[1] != "c6",
+                   "They opened 1.e4, so 1...c6 is the Caro-Kann.", 2)}
 
 
 def numbered(m):
@@ -147,10 +149,11 @@ def build():
         rs = [r for r in rows if r["rep"] == rid]
         reps.append({"id": rid, "name": name, "side": side, "g": len(rs), **wdl(rs), "last": rs[-1]["t"] if rs else 0})
         if rid in MISSED:
-            test, tip = MISSED[rid]
+            test, tip, n = MISSED[rid]
             miss = [r for r in rows if test(r["me"], r["mv"].split())]
             if miss:
-                reps[-1].update(miss=len(miss), tip=tip, missed=[{"t": r["t"], "url": r["url"], "mv": numbered(r["mv"].split()[:3])} for r in miss[::-1][:3]])
+                reps[-1].update(miss=len(miss), tip=tip, miss_wdl=wdl(miss),
+                                missed=[{"t": r["t"], "url": r["url"], "mv": numbered(r["mv"].split()[:n])} for r in miss[::-1][:3]])
     fams = {"w": {}, "b": {}}
     for r in rows:
         if r["op"]:
