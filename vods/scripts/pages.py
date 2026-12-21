@@ -13,7 +13,7 @@ SITE = vodlib.ROOT / "site"
 # The hand-written pages. Each gets the shared nav and footer below at build time.
 PAGES = ("index.html", "vod.html", "game.html", "shinies.html", "osrs.html", "profile.html", "chess.html",
          "chess-stats.html", "aga.html", "stats.html", "privacy.html", "404.html")
-NEEDS = {"shinies.html": "shinies.json", "osrs.html": "osrs.json", "chess-stats.html": "chess.json"}  # removed when that data isn't set up
+NEEDS = {"shinies.html": "shinies.json", "osrs.html": "osrs.json", "chess-stats.html": "chess.json", "aga.html": "agas.json"}  # removed when that data isn't set up
 # Link previews and the sitemap: page -> (title, description)
 META = {"shinies.html": ("Shiny log · itsmotch", "Every PokeMMO shiny itsmotch has caught: encounters, method, route, nature and IVs, linked to the stream VOD."),
         "osrs.html": ("OSRS stats · itsmotch", "itsmotch's Old School RuneScape account: skills, boss kill counts, raids, clues, pets and collection log progress."),
@@ -227,6 +227,14 @@ def drop_unused():
                 f.write_text(link.sub("", s), encoding="utf-8")
 
 
+def aga_count():
+    """The wall's "1337 agas" becomes however many data/agas.json has now."""
+    n = len(vodlib.load(vodlib.DATA / "agas.json", {}).get("agas", []))
+    if n:
+        META["aga.html"] = tuple(t.replace("1337", str(n)) for t in META["aga.html"])
+        rewrite(["aga.html"], lambda _, s: s.replace("1337 aga", f"{n} aga"))
+
+
 def lowercase():
     """Lowercase everything but abbreviations: lower.js runs on every page, titles and link previews are done here."""
     js = SITE / "lower.js"
@@ -292,6 +300,7 @@ def bake_avatar(avatar):
 def main():
     drop_unused()  # first, so nothing below links to a page that's gone
     chrome()
+    aga_count()
     # Settings the pages read in the browser (live status, Spotify via Discord)
     vodlib.save(vodlib.DATA / "site.json", {"channel": vodlib.cfg("channel", "TWITCH_CHANNEL", "itsmotch").lower(),
                                            "discord_id": vodlib.cfg("discord_id")})

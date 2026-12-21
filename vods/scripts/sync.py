@@ -94,6 +94,14 @@ def save_chess():
         print(f"::warning::chess.com stats skipped: {e}")
 
 
+def save_agas():
+    try:
+        import agas
+        agas.update()
+    except Exception as e:
+        print(f"::warning::new agas skipped: {e}")
+
+
 def save_weekly():
     """Usual stream days from config.json, shown when the Twitch schedule is empty."""
     from zoneinfo import ZoneInfo
@@ -317,5 +325,6 @@ if __name__ == "__main__":
     save_shinies()
     save_osrs()
     save_chess()
+    save_agas()
     match_youtube()
     update_youtube_views()
