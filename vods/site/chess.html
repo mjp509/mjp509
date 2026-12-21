@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Opening Trainer · itsmotch</title>
+  <meta name="description" content="Drill chess openings move by move: London System, Staunton Gambit, Bird's Opening, Caro-Kann and King's Indian.">
+  <link rel="icon" id="favicon" href="https://unavatar.io/twitch/itsmotch">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="chess.css">
+</head>
+<body class="chess-page">
+  <header>
+    <div class="logo"><a class="logo-ch" href="https://twitch.tv/itsmotch" target="_blank" rel="noopener" title="itsmotch on Twitch"><img class="avatar" id="avatar" alt=""><b>itsmotch</b></a> <a class="logo-home" href="./"><b><span>VODs</span></b></a></div>
+    <nav class="site-nav"><a href="./" title="VODs" aria-label="VODs"><span class="ni" aria-hidden="true">📺</span><span class="nt">VODs</span></a><a href="shinies.html" title="Shinies" aria-label="Shinies"><span class="ni" aria-hidden="true">✨</span><span class="nt">Shinies</span></a><a href="osrs.html" title="OSRS" aria-label="OSRS"><span class="ni" aria-hidden="true">⚔️</span><span class="nt">OSRS</span></a><a href="profile.html" title="Chatters" aria-label="Chatters"><span class="ni" aria-hidden="true">💬</span><span class="nt">Chatters</span></a><a href="aga.html" title="Wall of Aga" aria-label="Wall of Aga"><span class="ni" aria-hidden="true"><img src="img/aga.webp" alt=""></span><span class="nt">Agas</span></a><a href="https://open.spotify.com/user/mpetras14" class="nav-spotify" target="_blank" rel="noopener" title="itsmotch on Spotify" aria-label="Spotify"><span class="ni" aria-hidden="true">🎵</span><span class="nt">Spotify</span></a></nav>
+  </header>
+  <main class="cx">
+    <section class="cx-board" id="cx-board" aria-label="Chess board">
+      <div class="cx-player" id="p-top"><i class="cx-av" id="p-top-ic"></i><div class="cx-pi"><b id="p-top-name">Book</b><small id="p-top-sub"></small></div><div class="cx-cap" id="cap-top"></div></div>
+      <div class="cb" id="cb">
+        <div class="cb-co" id="cb-co" aria-hidden="true"></div>
+        <div class="cb-hl" id="cb-hl"></div>
+        <i class="cb-hover" id="cb-hover" hidden></i>
+        <div class="cb-dots" id="cb-dots"></div>
+        <div class="cb-pcs" id="cb-pcs"></div>
+        <svg class="cb-arrows" id="cb-arrows" viewBox="0 0 8 8" aria-hidden="true"><defs><marker id="ah-bk" markerWidth="2" markerHeight="2.4" refX=".05" refY="1.2" orient="auto"><path d="M0,0L2,1.2L0,2.4z"/></marker><marker id="ah-us" markerWidth="2" markerHeight="2.4" refX=".05" refY="1.2" orient="auto"><path d="M0,0L2,1.2L0,2.4z"/></marker></defs><g></g></svg>
+        <div class="cb-fx" id="cb-fx"></div>
+      </div>
+      <div class="cx-player" id="p-bot"><i class="cx-av" id="p-bot-ic"></i><div class="cx-pi"><b>You</b><small id="p-bot-sub"></small></div><div class="cx-cap" id="cap-bot"></div></div>
+    </section>
+    <aside class="cx-panel">
+      <h1 class="cx-title">Opening Trainer</h1>
+      <div class="cx-reps" id="reps" role="tablist" aria-label="Opening"></div>
+      <p class="cx-blurb" id="rep-blurb"></p>
+      <div class="cx-mode" id="mode" role="group" aria-label="Mode"><button type="button" data-m="learn" title="Arrows show every move">Learn</button><button type="button" data-m="practice" title="No arrows. Play it from memory">Practice</button></div>
+      <div class="cx-coach" id="coach" aria-live="polite">
+        <div class="cx-coach-h"><span class="cx-coach-ic" id="coach-ic" aria-hidden="true">♟</span><div><b id="coach-t"></b><small id="coach-s"></small></div></div>
+        <ul class="cx-feed" id="coach-feed" hidden></ul>
+        <div class="cx-act" id="coach-act" hidden></div>
+      </div>
+      <div class="cx-prog"><div class="cx-bar"><i id="bar"></i></div><span id="bar-t"></span></div>
+      <ol class="cx-moves" id="moves"></ol>
+      <div class="cx-tools">
+        <button type="button" id="hint" title="Hint (H)">💡 Hint</button>
+        <button type="button" id="retry" title="Retry line (R)">↺ Retry</button>
+        <button type="button" id="next" title="Next line (N)">Next ➜</button>
+        <button type="button" id="flip" class="ic" title="Flip board (F)" aria-label="Flip board">⇅</button>
+        <button type="button" id="snd" class="ic" aria-label="Sound">🔊</button>
+      </div>
+      <details class="cx-lines" open><summary>Lines <small>● = clean run · 3 to master</small></summary><ul id="lines"></ul></details>
+      <p class="cx-credit">Drag or click to move. Right-click to draw arrows. Progress saves in this browser. Pieces: cburnett by Colin M.L. Burnett (GPLv2+). Rules: chess.js (BSD-2). · <a href="privacy.html">Privacy</a></p>
+    </aside>
+  </main>
+  <script src="common.js"></script>
+  <script src="presence.js"></script>
+  <script src="chess-lib.js"></script>
+  <script src="chess-lines.js"></script>
+  <script src="chess-trainer.js"></script>
+</body>
+</html>
