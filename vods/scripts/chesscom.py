@@ -19,6 +19,14 @@ REP = [("london", "London System", "w", "London System"), ("staunton", "Staunton
        ("bird", "Bird's Opening", "w", "Bird's Opening"), ("caro", "Caro-Kann", "b", "Caro-Kann Defense"),
        ("kid", "King's Indian", "b", "King's Indian Defense")]
 
+# Games where the opponent allowed a repertoire and it wasn't played: id -> (test(me, moves), tip)
+MISSED = {"staunton": (lambda me, m: me == "w" and m[:2] == ["d4", "f5"] and len(m) > 2 and m[2] != "e4",
+                       "They played the Dutch (1...f5), so 2.e4 is the Staunton Gambit.")}
+
+
+def numbered(m):
+    return " ".join(f"{i // 2 + 1}.{x}" if i % 2 == 0 else x for i, x in enumerate(m))
+
 
 def opening(eco):
     words = [w for w in eco.rstrip("/").rsplit("/", 1)[-1].split("-") if w]
@@ -138,6 +146,11 @@ def build():
     for rid, name, side, _ in REP:
         rs = [r for r in rows if r["rep"] == rid]
         reps.append({"id": rid, "name": name, "side": side, "g": len(rs), **wdl(rs), "last": rs[-1]["t"] if rs else 0})
+        if rid in MISSED:
+            test, tip = MISSED[rid]
+            miss = [r for r in rows if test(r["me"], r["mv"].split())]
+            if miss:
+                reps[-1].update(miss=len(miss), tip=tip, missed=[{"t": r["t"], "url": r["url"], "mv": numbered(r["mv"].split()[:3])} for r in miss[::-1][:3]])
     fams = {"w": {}, "b": {}}
     for r in rows:
         if r["op"]:

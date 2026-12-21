@@ -33,7 +33,9 @@
     <a class="cs-rep" href="chess.html#${esc(r.id)}" title="Drill the ${esc(r.name)} in the trainer">
       <i class="cs-pc" style="background-image:url(img/chess/${r.side}K.svg)"></i>
       <span class="cs-rn"><b>${esc(r.name)}</b><small>${r.side === "w" ? "White" : "Black"} · ${r.g ? `${num(r.g)} game${r.g === 1 ? "" : "s"} · last ${ago(r.last)}` : "not played yet"}</small></span>
-      ${r.g ? `${wdl(r)}<span class="cs-pct">${score(r)}<small>won</small></span>` : `<span class="cs-pct dim">–</span>`}<span class="cs-go">Train ›</span></a>`).join("");
+      ${r.g ? `${wdl(r)}<span class="cs-pct">${score(r)}<small>won</small></span>` : `<span class="cs-pct dim">–</span>`}<span class="cs-go">Train ›</span></a>
+    ${r.miss ? `<div class="cs-miss"><b>⚠️ ${num(r.miss)} missed ${esc(r.name)} chance${r.miss === 1 ? "" : "s"}</b><span>${esc(r.tip)}</span>
+      ${r.missed.map(g => `<a href="${esc(g.url)}" ${ext}>${day(g.t)} · ${esc(g.mv)} ↗</a>`).join("")}</div>` : ""}`).join("");
 
   // Record
   const T = d.total, tw = T.w, tb = T.b;

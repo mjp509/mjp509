@@ -4,7 +4,7 @@
   "joined": 1583007169,
   "followers": 3,
   "league": "Stone",
-  "updated": 1797851937,
+  "updated": 1797852778,
   "ratings": {
     "rapid": {
       "now": 237,
@@ -364,7 +364,16 @@
       "win": 0,
       "draw": 0,
       "loss": 0,
-      "last": 0
+      "last": 0,
+      "miss": 1,
+      "tip": "They played the Dutch (1...f5), so 2.e4 is the Staunton Gambit.",
+      "missed": [
+        {
+          "t": 1677464218,
+          "url": "https://www.chess.com/game/live/71203384904",
+          "mv": "1.d4 f5 2.Nf3"
+        }
+      ]
     },
     {
       "id": "bird",

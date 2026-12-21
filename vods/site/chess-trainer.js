@@ -2,7 +2,7 @@
 "use strict";
 const { Chess } = window.ChessLib, REP = window.CHESS_REP;
 const $ = id => document.getElementById(id);
-const KEY = "chess-trainer-v1", FILES = "abcdefgh", OPP = "Patty";
+const KEY = "chess-trainer-v1", FILES = "abcdefgh", OPP = "Witty Alien";
 const escH = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
 let S = {};
@@ -392,7 +392,7 @@ function over() {
 // ---------- panel
 let stat = { k: "turn", t: "", s: "" };
 function status(k, t, s) { stat = { k, t, s }; coach(); }
-const ICON = { turn: "♟", ok: "✓", bad: "✗", learn: "👉", hint: "💡", done: "🏁", bot: "🍔" };
+const ICON = { turn: "♟", ok: "✓", bad: "✗", learn: "👉", hint: "💡", done: "🏁", bot: "👽" };
 function coach() {
   $("coach-ic").textContent = ICON[stat.k] || "♟";
   $("coach").className = "cx-coach k-" + stat.k;
