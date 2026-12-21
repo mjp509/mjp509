@@ -1,5 +1,5 @@
 /* Opening trainer */
-.cx { --sz: clamp(280px, min(calc(100vh - 190px), calc(100vw - 470px)), 760px); --lt: #eeeed2; --dk: #769656; --go: #81b64c;
+.cx { --sz: clamp(280px, min(calc(100vh - 190px), calc(100vw - 470px)), 760px); --lt: #eaeae7; --dk: #31684a; --go: #81b64c;
   max-width: 1240px; display: grid; grid-template-columns: var(--sz) minmax(300px, 390px); gap: 22px; justify-content: center; align-items: start; padding: 16px 20px 28px; }
 .cx-board { display: flex; flex-direction: column; gap: 6px; }
 .cx-board.flipped { flex-direction: column-reverse; }
@@ -26,10 +26,10 @@
 :is(.pc, .cp, .cx-av).bq { background-image: url(img/chess/bQ.svg); }
 :is(.pc, .cp, .cx-av).bk { background-image: url(img/chess/bK.svg); }
 
-/* Board: classic green and white */
+/* Board: paper and green */
 .cb { position: relative; width: var(--sz); height: var(--sz); border-radius: 4px; isolation: isolate; touch-action: none;
   user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
-  background: repeating-conic-gradient(var(--dk) 0 25%, var(--lt) 0 50%) 0 0 / 25% 25%; box-shadow: 0 8px 28px #0009; }
+  background: repeating-conic-gradient(var(--dk) 0 25%, #0000 0 50%) 0 0 / 25% 25%, url(img/chess/paper.webp) 0 0 / 33.333% var(--lt); box-shadow: 0 8px 28px #0009; }
 .cb-co, .cb-hl, .cb-dots, .cb-pcs, .cb-fx, .cb-arrows { position: absolute; inset: 0; pointer-events: none; }
 .cb-hl > i, .cb-dots > i, .cb-pcs > i, .cb-fx > i, .cb-hover { position: absolute; left: 0; top: 0; width: 12.5%; height: 12.5%;
   transform: translate(calc(var(--x) * 100%), calc(var(--y) * 100%)); }
@@ -43,7 +43,7 @@
 .cb-dots { z-index: 5; }
 .cb-arrows { z-index: 6; width: 100%; height: 100%; }
 .cb-fx { z-index: 7; }
-.hl-last, .hl-sel { background: #ffff3380; }
+.hl-last, .hl-sel { background: #98b33f; }
 .hl-check { background: radial-gradient(circle, #ff0000 0%, #e70000c0 28%, #a9000000 72%); }
 .hl-mark { background: #eb6150d0; }
 .hl-hint { box-shadow: inset 0 0 0 calc(var(--sz) * .009) #3ab0ff; animation: cx-pulse 1s ease-in-out infinite alternate; }
