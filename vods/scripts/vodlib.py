@@ -53,20 +53,32 @@ def youtube_id(value):
     sys.exit(f"Could not find a YouTube video ID in: {value!r}")
 
 
+SEVENTV_SETS = """query($id: String!, $glob: Boolean!, $user: Boolean!) {
+  emoteSets @include(if: $glob) { global { emotes { items { alias emote { id } } } } }
+  users @include(if: $user) { userByConnection(platform: TWITCH, platformId: $id) {
+    style { activeEmoteSet { emotes { items { alias emote { id } } } } } } }
+}"""
+
+
+def seventv(query, **variables):
+    """7TV's v4 GraphQL API."""
+    d = get_json("https://7tv.io/v4/gql", {"Content-Type": "application/json"},
+                 json.dumps({"query": query, "variables": variables}).encode())
+    if d.get("errors"):
+        raise RuntimeError(d["errors"][0].get("message"))
+    return d["data"]
+
+
 def seventv_emotes(twitch_user_id, include_global=True):
-    emotes = {}
-    sources = ["https://7tv.io/v3/emote-sets/global"] if include_global else []
-    if twitch_user_id:
-        sources.append(f"https://7tv.io/v3/users/twitch/{twitch_user_id}")
-    for url in sources:
-        try:
-            d = get_json(url)
-        except Exception as e:
-            print(f"7TV fetch failed ({url}): {e}")
-            continue
-        for e in (d.get("emote_set") or d).get("emotes") or []:
-            if e.get("name") and e.get("id"):
-                emotes[e["name"]] = e["id"]
+    """Emote name -> 7TV id, from the channel's active 7TV set (and the global set)."""
+    try:
+        d = seventv(SEVENTV_SETS, id=str(twitch_user_id or ""), glob=include_global, user=bool(twitch_user_id))
+    except Exception as e:
+        print(f"7TV fetch failed: {e}")
+        return {}
+    channel = (((d.get("users") or {}).get("userByConnection") or {}).get("style") or {}).get("activeEmoteSet")
+    emotes = {e["alias"]: e["emote"]["id"] for s in ((d.get("emoteSets") or {}).get("global"), channel) if s
+              for e in s["emotes"]["items"] if e.get("alias") and e.get("emote")}
     print(f"7TV: {len(emotes)} emotes")
     return emotes
 
