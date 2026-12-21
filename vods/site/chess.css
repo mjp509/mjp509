@@ -135,7 +135,6 @@
   .cx { --sz: min(calc(100vw - 16px), 640px); grid-template-columns: 1fr; justify-items: center; padding: 8px 8px 24px; gap: 12px; }
   .cx-board, .cx-panel { width: var(--sz); }
   .cx-panel { max-height: none; overflow: visible; padding: 12px; }
-  .cx-reps { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
   .cx-coach { order: 1; } .cx-prog { order: 2; } .cx-tools { order: 3; } .cx-mode { order: 4; } .cx-moves { order: 5; }
   .cx-title { order: 6; margin-top: 6px; } .cx-reps { order: 7; } .cx-blurb { order: 8; } .cx-lines { order: 9; } .cx-credit { order: 10; }
 }

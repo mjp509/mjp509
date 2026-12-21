@@ -3,10 +3,67 @@
 import html
 import json
 import os
+import re
+import time
 
 import vodlib
 
 SITE = vodlib.ROOT / "site"
+
+# The hand-written pages. Each gets the shared nav and footer below at build time.
+PAGES = ("index.html", "vod.html", "game.html", "shinies.html", "osrs.html", "profile.html", "chess.html",
+         "aga.html", "stats.html", "privacy.html", "404.html")
+NEEDS = {"shinies.html": "shinies.json", "osrs.html": "osrs.json"}  # removed when that data isn't set up
+# Link previews and the sitemap: page -> (title, description)
+META = {"shinies.html": ("Shiny log · itsmotch", "Every PokeMMO shiny itsmotch has caught: encounters, method, route, nature and IVs, linked to the stream VOD."),
+        "osrs.html": ("OSRS stats · itsmotch", "itsmotch's Old School RuneScape account: skills, boss kill counts, raids, clues, pets and collection log progress."),
+        "chess.html": ("Opening Trainer · itsmotch", "Drill chess openings move by move: London System, Staunton Gambit, Bird's Opening, Caro-Kann and King's Indian."),
+        "aga.html": ("Wall of Aga · itsmotch", "1337 aga emotes from 7TV on a wall that never ends. Keep scrolling."),
+        "privacy.html": ("Privacy · itsmotch VODs", "What itsmotch VODs collects (Google Analytics visit counts) and what stays in your browser.")}
+UNLISTED = {"privacy.html"}  # not in the sitemap
+# Header nav: (link, icon, label)
+NAV = [("./", "📺", "VODs"), ("shinies.html", "✨", "Shinies"), ("osrs.html", "⚔️", "OSRS"), ("profile.html", "💬", "Chatters"),
+       ("chess.html", "♟️", "Chess"), ("aga.html", '<img src="img/aga.webp" alt="">', "Agas")]
+TIPS = {"chess.html": "Chess opening trainer", "aga.html": "Wall of Aga"}  # tooltip when it isn't the label
+HOME = ("index.html", "vod.html", "game.html")  # pages that highlight "VODs"
+MUSIC = "♪ Music is removed from VODs for copyright reasons&nbsp;♪"
+FOOT_NOTE = {"index.html": MUSIC, "game.html": MUSIC,
+             "osrs.html": 'Stats from <a href="https://templeosrs.com" target="_blank" rel="noopener">TempleOSRS</a>, updated every 2 hours'}
+FOOT = ('<a class="oss" href="https://github.com/mjp509/mjp509/tree/main/vods" target="_blank" rel="noopener" title="The source code for this site on GitHub">'
+        '<span class="oss-f" aria-hidden="true">💐</span><span class="oss-t">take it, use it, just make it your own</span>'
+        '<span class="oss-f oss-f2" aria-hidden="true">💐</span></a><br>{note}'
+        '<a href="https://twitch.tv/itsmotch" target="_blank" rel="noopener">Follow on Twitch</a> · <a href="privacy.html">Privacy</a><br>'
+        '<span class="homage">heavily inspired by <a href="https://poke.gg/" target="_blank" rel="noopener">poke.gg</a> 💚 long live Bogg Dann</span>')
+
+
+def rewrite(names, fn):
+    """Run fn(name, html) -> html over each of these pages that exists."""
+    for name in names:
+        f = SITE / name
+        if f.exists():
+            f.write_text(fn(name, f.read_text(encoding="utf-8")), encoding="utf-8")
+
+
+def chrome():
+    """Fill in the shared header nav and footer (pages without a footer slot, like the watch page and the aga wall, get none)."""
+    spotify = vodlib.cfg("spotify_url")
+
+    def fill(name, s):
+        nav = ""
+        for href, icon, label in NAV:
+            if (SITE / href).exists():
+                on = ' class="on" aria-current="page"' if name in (HOME if href == "./" else (href,)) else ""
+                tip = TIPS.get(href, label)
+                nav += (f'<a href="{href}"{on} title="{tip}" aria-label="{tip}"><span class="ni" aria-hidden="true">{icon}</span>'
+                        f'<span class="nt">{label}</span></a>')
+        if spotify:
+            nav += (f'<a href="{html.escape(spotify, quote=True)}" class="nav-spotify" target="_blank" rel="noopener" title="itsmotch on Spotify" '
+                    'aria-label="Spotify"><span class="ni" aria-hidden="true">🎵</span><span class="nt">Spotify</span></a>')
+        note = FOOT_NOTE.get(name)
+        foot = FOOT.format(note=note + "<br>" if note else "")
+        s = re.sub(r'<nav class="site-nav">.*?</nav>', lambda m: f'<nav class="site-nav">{nav}</nav>', s, count=1, flags=re.S)
+        return re.sub(r'<footer class="site-foot">.*?</footer>', lambda m: f'<footer class="site-foot">{foot}</footer>', s, count=1, flags=re.S)
+    rewrite(PAGES, fill)
 
 
 def fmt_dur(s):
@@ -15,7 +72,6 @@ def fmt_dur(s):
 
 
 def slug(name):
-    import re
     return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-") or "game"
 
 
@@ -55,7 +111,7 @@ def game_pages(vods, site):
         out = SITE / "game" / slug(g)
         out.mkdir(parents=True, exist_ok=True)
         (out / "index.html").write_text(page, encoding="utf-8")
-    return sorted(games, key=lambda g: -len(games[g]))
+    return {g: max(v.get("date", "")[:10] for v in games[g]) for g in sorted(games, key=lambda g: -len(games[g]))}  # game -> last streamed
 
 
 def fmt_time(s):
@@ -111,7 +167,6 @@ def round_favicon(url):
 
 def add_tracking():
     """Google Analytics (repo variable GA_ID) and Search Console verification (GSC_VERIFY), when set."""
-    import re
     ga = os.environ.get("GA_ID", "").strip()
     gsc = os.environ.get("GSC_VERIFY", "").strip()
     gsc = re.sub(r'.*content="([^"]+)".*', r"\1", gsc)  # accept the whole <meta> tag too
@@ -137,7 +192,7 @@ def add_tracking():
         print("GSC_VERIFY doesn't look like a Search Console token; skipped")
     if not head:
         return
-    pages = ([SITE / n for n in ("index.html", "vod.html", "stats.html", "privacy.html", "404.html", "profile.html", "shinies.html", "osrs.html", "aga.html", "chess.html")]
+    pages = ([SITE / n for n in PAGES]
              + list((SITE / "v").glob("*/index.html")) + list((SITE / "game").glob("*/index.html")))
     for f in pages:
         if f.exists():
@@ -158,13 +213,12 @@ def rebrand(channel):
 
 
 def drop_unused():
-    """No shiny log / OSRS data (not set in config.json): remove those pages and their nav links."""
-    import re
-    for data, page in (("shinies.json", "shinies.html"), ("osrs.json", "osrs.html")):
+    """No shiny log / OSRS data (not set in config.json): remove those pages and every link to them."""
+    for page, data in NEEDS.items():
         if (vodlib.DATA / data).exists():
             continue
         (SITE / page).unlink(missing_ok=True)
-        link = re.compile(r'<a href="[./]*' + re.escape(page) + r'"[^>]*>.*?</a>')
+        link = re.compile(r'<a [^>]*?href="[./]*' + re.escape(page) + r'"[^>]*>.*?</a>')
         for f in SITE.rglob("*.html"):
             s = f.read_text(encoding="utf-8")
             if page in s:
@@ -176,24 +230,20 @@ def page_meta(site, image):
     if not site:
         return
     e = lambda t: html.escape(str(t), quote=True)
-    pages = {"shinies.html": ("Shiny log · itsmotch", "Every PokeMMO shiny itsmotch has caught: encounters, method, route, nature and IVs, linked to the stream VOD."),
-             "osrs.html": ("OSRS stats · itsmotch", "itsmotch's Old School RuneScape account: skills, boss kill counts, raids, clues, pets and collection log progress."),
-             "aga.html": ("Wall of Aga · itsmotch", "1337 aga emotes from 7TV on a wall that never ends. Keep scrolling."),
-             "chess.html": ("Opening Trainer · itsmotch", "Drill chess openings move by move: London System, Staunton Gambit, Bird's Opening, Caro-Kann and King's Indian."),
-             "privacy.html": ("Privacy · itsmotch VODs", "What itsmotch VODs collects (Google Analytics visit counts) and what stays in your browser.")}
-    for name, (title, desc) in pages.items():
-        f = SITE / name
-        s = f.read_text(encoding="utf-8")
+
+    def tags(name, s):
         if 'rel="canonical"' in s:
-            continue
+            return s
+        title, desc = META[name]
         url = f"{site}/{name}"
-        tags = (f'\n  <link rel="canonical" href="{e(url)}">\n  <meta property="og:type" content="website">'
-                f'\n  <meta property="og:url" content="{e(url)}">\n  <meta property="og:title" content="{e(title)}">'
-                f'\n  <meta property="og:description" content="{e(desc)}">\n  <meta property="og:image" content="{e(image)}">'
-                f'\n  <meta name="twitter:card" content="summary">')
+        t = (f'\n  <link rel="canonical" href="{e(url)}">\n  <meta property="og:type" content="website">'
+             f'\n  <meta property="og:url" content="{e(url)}">\n  <meta property="og:title" content="{e(title)}">'
+             f'\n  <meta property="og:description" content="{e(desc)}">\n  <meta property="og:image" content="{e(image)}">'
+             f'\n  <meta name="twitter:card" content="summary">')
         if '<meta name="description"' not in s:
-            tags = f'\n  <meta name="description" content="{e(desc)}">' + tags
-        f.write_text(s.replace("</title>", "</title>" + tags, 1), encoding="utf-8")
+            t = f'\n  <meta name="description" content="{e(desc)}">' + t
+        return s.replace("</title>", "</title>" + t, 1)
+    rewrite(META, tags)
 
 
 def bake_site_avatar():
@@ -202,23 +252,18 @@ def bake_site_avatar():
     if not pick:
         return
     tag = '<img class="avatar" id="avatar" alt="">'
-    for name in ("index.html", "vod.html", "stats.html", "privacy.html", "game.html", "profile.html", "shinies.html", "osrs.html", "aga.html", "chess.html", "404.html"):
-        f = SITE / name
-        s = f.read_text(encoding="utf-8")
-        src = "/" + pick if name == "404.html" else pick  # 404 is served at any path
-        f.write_text(s.replace(tag, f'<img class="avatar" id="avatar" alt="itsmotch" src="{src}" data-fixed>', 1), encoding="utf-8")
+    rewrite(PAGES, lambda name, s: s.replace(tag, f'<img class="avatar" id="avatar" alt="itsmotch" src="{pick}" data-fixed>', 1))
 
 
 def bake_avatar(avatar):
     fav = round_favicon(avatar)
-    for name in ("index.html", "vod.html", "stats.html", "privacy.html", "game.html", "profile.html", "shinies.html", "osrs.html", "aga.html", "chess.html"):
-        f = SITE / name
-        s = f.read_text(encoding="utf-8")
-        s = s.replace('id="favicon" href="https://unavatar.io/twitch/itsmotch"', f'id="favicon" href="{fav}"')
-        f.write_text(s.replace("https://unavatar.io/twitch/itsmotch", avatar), encoding="utf-8")
+    rewrite(PAGES, lambda name, s: s.replace('id="favicon" href="https://unavatar.io/twitch/itsmotch"', f'id="favicon" href="{fav}"')
+            .replace("https://unavatar.io/twitch/itsmotch", avatar))
 
 
 def main():
+    drop_unused()  # first, so nothing below links to a page that's gone
+    chrome()
     # Settings the pages read in the browser (live status, Spotify via Discord)
     vodlib.save(vodlib.DATA / "site.json", {"channel": vodlib.cfg("channel", "TWITCH_CHANNEL", "itsmotch").lower(),
                                            "discord_id": vodlib.cfg("discord_id")})
@@ -293,23 +338,28 @@ def main():
 
     games = game_pages(vods, site)
     if site:
+        mod = lambda d: f"<lastmod>{d}</lastmod>" if d else ""
+
         def entry(v):
             x = html.escape
             dur, day, date = int(v.get("duration", 0)), v.get("date", "")[:10], v.get("date", "")
             about = " ".join(w for w in ["itsmotch", v.get("game", ""), "stream with Twitch chat replay"] if w)
             video = (f"<video:thumbnail_loc>https://i.ytimg.com/vi/{v['youtube']}/hqdefault.jpg</video:thumbnail_loc>"
-                     f"<video:title>{x(v['title'])}</video:title><video:description>{x(about)}</video:description>"
+                     f"<video:title>{x(v['title'].strip())}</video:title><video:description>{x(about)}</video:description>"
                      f"<video:player_loc>https://www.youtube.com/embed/{v['youtube']}</video:player_loc>"
                      + (f"<video:duration>{min(dur, 28800)}</video:duration>" if dur else "")
                      + (f"<video:publication_date>{date}</video:publication_date>" if date else ""))
-            lastmod = f"<lastmod>{day}</lastmod>" if day else ""
-            return f"  <url><loc>{x(site + '/v/' + v['id'] + '/')}</loc>{lastmod}\n    <video:video>{video}</video:video></url>\n"
-        home_mod = f"<lastmod>{vods[0].get('date', '')[:10]}</lastmod>" if vods and vods[0].get("date") else ""
+            return f"  <url><loc>{x(site + '/v/' + v['id'] + '/')}</loc>{mod(day)}\n    <video:video>{video}</video:video></url>\n"
+        osrs = vodlib.load(vodlib.DATA / "osrs.json", {})
+        shinies = vodlib.load(vodlib.DATA / "shinies.json", {}).get("shinies", [])
+        last = {"shinies.html": max((x.get("date", "") for x in shinies), default=""),
+                "osrs.html": time.strftime("%Y-%m-%d", time.gmtime(osrs["updated"])) if osrs.get("updated") else ""}
+        pages = [p for p in META if p not in UNLISTED and (SITE / p).exists()]
         (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">\n'
-            f"  <url><loc>{site}/</loc>{home_mod}</url>\n"
-            + "".join(f"  <url><loc>{site}/{p}</loc></url>\n" for p, d in (("shinies.html", "shinies.json"), ("osrs.html", "osrs.json"), ("aga.html", None), ("chess.html", None)) if not d or (vodlib.DATA / d).exists())
-            + "".join(f"  <url><loc>{html.escape(site + '/game/' + slug(g) + '/')}</loc></url>\n" for g in games)
+            f"  <url><loc>{site}/</loc>{mod(vods[0].get('date', '')[:10] if vods else '')}</url>\n"
+            + "".join(f"  <url><loc>{site}/{p}</loc>{mod(last.get(p))}</url>\n" for p in pages)
+            + "".join(f"  <url><loc>{html.escape(site + '/game/' + slug(g) + '/')}</loc>{mod(d)}</url>\n" for g, d in games.items())
             + "".join(entry(v) for v in vods) + "</urlset>\n", encoding="utf-8")
         (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {site}/sitemap.xml\n", encoding="utf-8")
 
@@ -339,7 +389,6 @@ def main():
         idx.write_text(s, encoding="utf-8")
     add_tracking()
     rebrand(vodlib.cfg("channel", "TWITCH_CHANNEL", "itsmotch"))
-    drop_unused()
     print(f"pages: {len(vods)} VOD pages")
 
 
