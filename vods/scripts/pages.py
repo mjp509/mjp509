@@ -23,8 +23,8 @@ META = {"shinies.html": ("Shiny log · itsmotch", "Every PokeMMO shiny itsmotch 
         "privacy.html": ("Privacy · itsmotch VODs", "What itsmotch VODs collects (Google Analytics visit counts) and what stays in your browser.")}
 UNLISTED = {"privacy.html"}  # not in the sitemap
 # Header nav: (link, icon, label)
-NAV = [("./", "📺", "VODs"), ("shinies.html", "✨", "Shinies"), ("osrs.html", "⚔️", "OSRS"), ("profile.html", "💬", "Chatters"),
-       ("chess.html", "♟️", "Chess"), ("aga.html", '<img src="img/aga.webp" alt="">', "agas")]
+NAV = [("./", "📺", "VODs"), ("shinies.html", "✨", "shinies"), ("osrs.html", "⚔️", "OSRS"), ("profile.html", "💬", "chatters"),
+       ("chess.html", "♟️", "chess"), ("aga.html", '<img src="img/aga.webp" alt="">', "agas")]
 TIPS = {"chess.html": "Chess opening trainer", "aga.html": "Wall of Aga"}  # tooltip when it isn't the label
 ALSO = {"./": ("index.html", "vod.html", "game.html"), "chess.html": ("chess.html", "chess-stats.html")}  # nav item -> pages that highlight it
 MUSIC = "♪ Music is removed from VODs for copyright reasons&nbsp;♪"
@@ -60,7 +60,7 @@ def chrome():
                         f'<span class="nt">{label}</span></a>')
         if spotify:
             nav += (f'<a href="{html.escape(spotify, quote=True)}" class="nav-spotify" target="_blank" rel="noopener" title="itsmotch on Spotify" '
-                    'aria-label="Spotify"><span class="ni" aria-hidden="true">🎵</span><span class="nt">Spotify</span></a>')
+                    'aria-label="Spotify"><span class="ni" aria-hidden="true">🎵</span><span class="nt">spotify</span></a>')
         note = FOOT_NOTE.get(name)
         foot = FOOT.format(note=note + "<br>" if note else "")
         s = re.sub(r'<nav class="site-nav">.*?</nav>', lambda m: f'<nav class="site-nav">{nav}</nav>', s, count=1, flags=re.S)
