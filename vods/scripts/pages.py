@@ -12,12 +12,13 @@ SITE = vodlib.ROOT / "site"
 
 # The hand-written pages. Each gets the shared nav and footer below at build time.
 PAGES = ("index.html", "vod.html", "game.html", "shinies.html", "osrs.html", "profile.html", "chess.html",
-         "aga.html", "stats.html", "privacy.html", "404.html")
-NEEDS = {"shinies.html": "shinies.json", "osrs.html": "osrs.json"}  # removed when that data isn't set up
+         "chess-stats.html", "aga.html", "stats.html", "privacy.html", "404.html")
+NEEDS = {"shinies.html": "shinies.json", "osrs.html": "osrs.json", "chess-stats.html": "chess.json"}  # removed when that data isn't set up
 # Link previews and the sitemap: page -> (title, description)
 META = {"shinies.html": ("Shiny log · itsmotch", "Every PokeMMO shiny itsmotch has caught: encounters, method, route, nature and IVs, linked to the stream VOD."),
         "osrs.html": ("OSRS stats · itsmotch", "itsmotch's Old School RuneScape account: skills, boss kill counts, raids, clues, pets and collection log progress."),
         "chess.html": ("Opening Trainer · itsmotch", "Drill chess openings move by move: London System, Staunton Gambit, Bird's Opening, Caro-Kann and King's Indian."),
+        "chess-stats.html": ("Chess stats · itsmotch", "itsmotch on chess.com: ratings, rating history, recent games and how the London, Caro-Kann and the rest are scoring."),
         "aga.html": ("Wall of Aga · itsmotch", "1337 aga emotes from 7TV on a wall that never ends. Keep scrolling."),
         "privacy.html": ("Privacy · itsmotch VODs", "What itsmotch VODs collects (Google Analytics visit counts) and what stays in your browser.")}
 UNLISTED = {"privacy.html"}  # not in the sitemap
@@ -25,9 +26,10 @@ UNLISTED = {"privacy.html"}  # not in the sitemap
 NAV = [("./", "📺", "VODs"), ("shinies.html", "✨", "Shinies"), ("osrs.html", "⚔️", "OSRS"), ("profile.html", "💬", "Chatters"),
        ("chess.html", "♟️", "Chess"), ("aga.html", '<img src="img/aga.webp" alt="">', "Agas")]
 TIPS = {"chess.html": "Chess opening trainer", "aga.html": "Wall of Aga"}  # tooltip when it isn't the label
-HOME = ("index.html", "vod.html", "game.html")  # pages that highlight "VODs"
+ALSO = {"./": ("index.html", "vod.html", "game.html"), "chess.html": ("chess.html", "chess-stats.html")}  # nav item -> pages that highlight it
 MUSIC = "♪ Music is removed from VODs for copyright reasons&nbsp;♪"
 FOOT_NOTE = {"index.html": MUSIC, "game.html": MUSIC,
+             "chess-stats.html": 'Stats from <a href="https://www.chess.com" target="_blank" rel="noopener">chess.com</a>, updated every 2 hours',
              "osrs.html": 'Stats from <a href="https://templeosrs.com" target="_blank" rel="noopener">TempleOSRS</a>, updated every 2 hours'}
 FOOT = ('<a class="oss" href="https://github.com/mjp509/mjp509/tree/main/vods" target="_blank" rel="noopener" title="The source code for this site on GitHub">'
         '<span class="oss-f" aria-hidden="true">💐</span><span class="oss-t">take it, use it, just make it your own</span>'
@@ -52,7 +54,7 @@ def chrome():
         nav = ""
         for href, icon, label in NAV:
             if (SITE / href).exists():
-                on = ' class="on" aria-current="page"' if name in (HOME if href == "./" else (href,)) else ""
+                on = ' class="on" aria-current="page"' if name in ALSO.get(href, (href,)) else ""
                 tip = TIPS.get(href, label)
                 nav += (f'<a href="{href}"{on} title="{tip}" aria-label="{tip}"><span class="ni" aria-hidden="true">{icon}</span>'
                         f'<span class="nt">{label}</span></a>')
@@ -351,9 +353,11 @@ def main():
                      + (f"<video:publication_date>{date}</video:publication_date>" if date else ""))
             return f"  <url><loc>{x(site + '/v/' + v['id'] + '/')}</loc>{mod(day)}\n    <video:video>{video}</video:video></url>\n"
         osrs = vodlib.load(vodlib.DATA / "osrs.json", {})
+        chess = vodlib.load(vodlib.DATA / "chess.json", {})
         shinies = vodlib.load(vodlib.DATA / "shinies.json", {}).get("shinies", [])
         last = {"shinies.html": max((x.get("date", "") for x in shinies), default=""),
-                "osrs.html": time.strftime("%Y-%m-%d", time.gmtime(osrs["updated"])) if osrs.get("updated") else ""}
+                "osrs.html": time.strftime("%Y-%m-%d", time.gmtime(osrs["updated"])) if osrs.get("updated") else "",
+                "chess-stats.html": time.strftime("%Y-%m-%d", time.gmtime(chess["recent"][0]["t"])) if chess.get("recent") else ""}
         pages = [p for p in META if p not in UNLISTED and (SITE / p).exists()]
         (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">\n'

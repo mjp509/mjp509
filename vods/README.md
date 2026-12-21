@@ -32,6 +32,7 @@ Everything specific to a channel lives in this one file.
 | `schedule` | Your usual stream days and start time, shown when your Twitch schedule is empty. Delete it to hide this. |
 | `shinyboard_user` | Your shinyboard.net name, for the shiny log. Leave it empty to turn off the shiny log. |
 | `osrs_rsn` | Your OSRS name, for the OSRS page. Leave it empty to turn off the OSRS page. Sync your collection log with the TempleOSRS RuneLite plugin. |
+| `chess_user` | Your chess.com username, for the chess stats page. Leave it empty to turn it off. |
 | `spotify_url` | Link for the Spotify button in the header. Leave it empty to hide the button. |
 | `auto_upload` | `true` to upload each stream to YouTube by itself (see Automatic YouTube uploads). |
 
