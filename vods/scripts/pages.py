@@ -227,6 +227,32 @@ def drop_unused():
                 f.write_text(link.sub("", s), encoding="utf-8")
 
 
+def lowercase():
+    """Lowercase everything but abbreviations: lower.js runs on every page, titles and link previews are done here."""
+    js = SITE / "lower.js"
+    if not js.exists():
+        return
+    script = "  <script>" + js.read_text(encoding="utf-8").split("\n", 1)[1].strip() + "</script>\n"
+    js.unlink()
+    san = re.compile(r"(\d+\.+|\.\.\.)?(O-O(-O)?|[KQRBN][a-h1-8]?x?[a-h][1-8](=[QRBN])?|[a-h](x[a-h])?[1-8]=[QRBN])[+#!?]*\.?")
+
+    def word(m):
+        w = m.group(0)
+        c = re.sub(r"[\W_]", "", w)
+        keep = any(a.isupper() and b.isupper() for a, b in zip(c, c[1:])) or (c == c.upper() and c not in ("A", "I")) or san.fullmatch(w)
+        return w if keep else w.lower()
+    low = lambda m: m.group(1) + re.sub(r"[\w.'’+#=-]+", word, m.group(2)) + m.group(3)
+    tags = (re.compile(r"(<title>)([^<]*)(</title>)"),
+            re.compile(r'(<meta (?:name="description"|property="og:(?:title|description)") content=")([^"]*)(")'))
+    for f in SITE.rglob("*.html"):
+        if "data" in f.relative_to(SITE).parts:
+            continue
+        s = f.read_text(encoding="utf-8")
+        for t in tags:
+            s = t.sub(low, s)
+        f.write_text(s.replace("</head>", script + "</head>", 1), encoding="utf-8")
+
+
 def page_meta(site, image):
     """Canonical link and link-preview tags for the hand-written pages that are in the sitemap."""
     if not site:
@@ -392,6 +418,7 @@ def main():
                           '  <link rel="stylesheet" href="style.css">', 1)
         idx.write_text(s, encoding="utf-8")
     add_tracking()
+    lowercase()
     rebrand(vodlib.cfg("channel", "TWITCH_CHANNEL", "itsmotch"))
     print(f"pages: {len(vods)} VOD pages")
 

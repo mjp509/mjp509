@@ -1,7 +1,7 @@
 // Shared shiny card + full shiny log page (only runs the page part when #shiny-grid exists).
 const IV_LABELS = ["HP", "Atk", "Def", "SpA", "SpD", "Spe"];
 const METHOD = { single: "Single", horde: "Horde", fishing: "Fishing", egg: "Egg", safari: "Safari", fossil: "Fossil", gift: "Gift", honey: "Honey", headbutt: "Headbutt", rocksmash: "Rock Smash" };
-const methodName = m => METHOD[m] || (m ? m[0].toUpperCase() + m.slice(1) : "Unknown");
+const methodName = m => METHOD[m] || m || "unknown";
 const localDay = iso => { const d = new Date(iso); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
 
 function shinyCard(s, vodByDay, compact) {

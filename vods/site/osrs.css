@@ -1,7 +1,7 @@
 .o-hero { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; margin-bottom: 22px;
   background-image: radial-gradient(circle at 0 0, #e84bd033, transparent 55%), radial-gradient(circle at 100% 100%, #f5c8421a, transparent 50%); }
 .o-hero-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 18px; }
-.o-kicker { font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+.o-kicker { font-size: 11px; font-weight: 800; letter-spacing: .1em; color: var(--accent); }
 .o-name { font-family: var(--font-display); font-size: 34px; margin: 2px 0 8px; line-height: 1.1; }
 .o-name a:hover { text-decoration: underline; text-underline-offset: 4px; }
 .o-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; color: var(--muted); font-size: 13px; }
@@ -46,7 +46,7 @@
 .o-tab b small { color: var(--muted); font-size: 12px; font-weight: 500; }
 .o-log-facts { display: flex; gap: 18px; color: var(--muted); font-size: 13px; margin: 12px 0 0; }
 .o-log-facts b { color: var(--text); }
-.o-sub { margin: 16px 0 8px; font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.o-sub { margin: 16px 0 8px; font-size: 12px; font-weight: 800; letter-spacing: .06em; color: var(--muted); }
 .o-sub span { color: var(--text); margin-left: 4px; }
 .o-pets { display: flex; flex-wrap: wrap; gap: 6px; }
 .o-pets a { width: 52px; height: 48px; background: var(--panel-2); border-radius: 8px; display: grid; place-items: center; box-shadow: inset 0 0 0 1px #f5c84255; }
@@ -79,6 +79,6 @@
 .home-osrs { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 10px; margin-bottom: 12px; }
 .home-osrs .o-tile b { font-size: 18px; }
 .home-bosses { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 8px; margin-top: 12px; }
-.home-sub { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 14px 0 8px; }
+.home-sub { font-size: 12px; font-weight: 800; letter-spacing: .06em; color: var(--muted); margin: 14px 0 8px; }
 .o-recent { grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); max-height: 330px; overflow-y: auto; padding: 2px; }
 @media (max-width: 520px) { .o-bosses { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; } .o-boss { padding: 8px 4px; } .o-boss b { font-size: 16px; } }
