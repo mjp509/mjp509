@@ -1,4 +1,4 @@
-"""Wall of Aga: add agas uploaded to 7TV after the wall was made to data/agas.json (oldest first, at the end)."""
+"""Wall of Aga: add every aga on 7TV that isn't on the wall yet to the end of data/agas.json (oldest first)."""
 import json
 import re
 
@@ -31,12 +31,12 @@ def update():
         r = vodlib.seventv(SEARCH, page=page)["emotes"]["search"]
         pages, page = r["pageCount"], page + 1
         for e in r["items"]:
-            if not e["deleted"] and e["id"] not in have and uploaded(e["id"]) > d["since"] and is_aga(e["defaultName"]):
+            if not e["deleted"] and e["id"] not in have and is_aga(e["defaultName"]):
                 new[e["id"]] = e["defaultName"]
     if new:
         d["agas"] += sorted(new.items(), key=lambda a: uploaded(a[0]))
         rows = ",\n".join(json.dumps(list(a), ensure_ascii=False) for a in d["agas"])
-        PATH.write_text(f'{{"since": {d["since"]}, "agas": [\n{rows}\n]}}\n', encoding="utf-8")
+        PATH.write_text(f'{{"agas": [\n{rows}\n]}}\n', encoding="utf-8")
     print(f"agas: {len(d['agas'])} ({len(new)} new)")
 
 
