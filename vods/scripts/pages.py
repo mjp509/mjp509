@@ -24,7 +24,7 @@ META = {"shinies.html": ("Shiny log · itsmotch", "Every PokeMMO shiny itsmotch 
 UNLISTED = {"privacy.html"}  # not in the sitemap
 # Header nav: (link, icon, label)
 NAV = [("./", "📺", "VODs"), ("shinies.html", "✨", "Shinies"), ("osrs.html", "⚔️", "OSRS"), ("profile.html", "💬", "Chatters"),
-       ("chess.html", "♟️", "Chess"), ("aga.html", '<img src="img/aga.webp" alt="">', "Agas")]
+       ("chess.html", "♟️", "Chess"), ("aga.html", '<img src="img/aga.webp" alt="">', "agas")]
 TIPS = {"chess.html": "Chess opening trainer", "aga.html": "Wall of Aga"}  # tooltip when it isn't the label
 ALSO = {"./": ("index.html", "vod.html", "game.html"), "chess.html": ("chess.html", "chess-stats.html")}  # nav item -> pages that highlight it
 MUSIC = "♪ Music is removed from VODs for copyright reasons&nbsp;♪"
