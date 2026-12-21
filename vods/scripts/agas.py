@@ -7,8 +7,9 @@ import vodlib
 PATH = vodlib.DATA / "agas.json"
 SEARCH = """query($page: Int) { emotes { search(query: "aga", sort: {sortBy: UPLOAD_DATE, order: DESCENDING}, page: $page, perPage: 250) {
   pageCount items { id defaultName deleted } } } }"""
-NOT_AGA = re.compile(r"^(again|agamemnon|agamotto|agatha|agata|agatka|agave|agartha|agarra|agalia|agate|agahnim|agario|agalloch"
-                     r"|agatsuki|agape$|agarar|agaragar|agarthshan|agalmata)", re.I)
+# names with "aga" in them that are other words, not agas (againg, agatard and agaTearsOfJoy are agas)
+NOT_AGA = re.compile(r"(?<!ag)again(?!g)|agamemnon|agatha|agarth|agarr|agatka|agata(?![tr])|agahnim|agalloch|agalmata"
+                     r"|agape|agario|agar ?agar|agarar|agate(arrive|lazy|l$)|^agave$|agavendick", re.I)
 ULID = "0123456789ABCDEFGHJKMNPQRSTVWXYZ"
 
 
@@ -18,7 +19,7 @@ def uploaded(emote_id):
 
 
 def is_aga(name):
-    return re.sub(r"[^a-z]", "", name.lower()) == "aga" or (name.lower().startswith("aga") and not NOT_AGA.match(name))
+    return "aga" in re.sub(r"[^a-z]", "", name.lower()) and not NOT_AGA.search(name)
 
 
 def update():
