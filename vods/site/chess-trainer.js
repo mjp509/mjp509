@@ -25,6 +25,11 @@ for (const r of REP) for (const l of r.lines) {
 // ---------- state
 let rep = REP.find(r => r.id === location.hash.slice(1)) || REP.find(r => r.id === S.rep) || REP[0];
 let mode = S.mode === "practice" ? "practice" : "learn", sound = S.sound !== false;
+// Witty Alien's strength: how far it looks ahead, how messy its choices are, and how often it just plays anything
+const LEVELS = { 500: { depth: 0, q: 1, noise: 300, blunder: .3, blurb: "who drops pieces now and then" },
+  1000: { depth: 1, q: 2, noise: 90, blunder: .08, blurb: "who plays okay but slips up" },
+  1500: { depth: 2, q: 4, noise: 18, blunder: 0, blurb: "who won't hang pieces for free" } };
+let elo = LEVELS[S.elo] ? S.elo : 500;
 let line = null, game = new Chess(), ply = 0, phase = "idle", busy = false, timer = 0;
 let misses = 0, hints = 0, clean = true, done = 0, orient = rep.side;
 let sel = null, targets = new Map(), hintSq = null, bookArrow = null, userArrows = [], marks = new Set(), feed = [], tip = null;
@@ -347,7 +352,7 @@ function quiesce(g, a, b, d) {
 function search(g, d, a, b, depth) {
   const ms = gen(g);
   if (!ms.length) return g.inCheck() ? -99999 + depth : 0;
-  if (!d) return quiesce(g, a, b, 4);
+  if (!d) return quiesce(g, a, b, LEVELS[elo].q);
   for (const m of order(ms)) {
     mk(g, m); const s = -search(g, d - 1, -b, -a, depth + 1); un(g);
     if (s >= b) return b; if (s > a) a = s;
@@ -356,10 +361,10 @@ function search(g, d, a, b, depth) {
 }
 function think(g) {
   nodes = 0;
-  const ms = order(gen(g)), sq = i => FILES[i & 7] + (8 - (i >> 4));
-  let best = null, bs = -Infinity;
-  for (const m of ms) {
-    mk(g, m); const s = -search(g, 2, -Infinity, -(bs - 25), 1) + Math.random() * 18; un(g);
+  const L = LEVELS[elo], ms = order(gen(g)), sq = i => FILES[i & 7] + (8 - (i >> 4));
+  let best = Math.random() < L.blunder ? ms[Math.floor(Math.random() * ms.length)] : null, bs = -Infinity;
+  if (!best) for (const m of ms) {
+    mk(g, m); const s = -search(g, L.depth, -Infinity, -(bs - L.noise - 7), 1) + Math.random() * L.noise; un(g);
     if (s > bs) { bs = s; best = m; }
   }
   return fast ? { from: sq(best.from), to: sq(best.to), promotion: best.promotion } : best;
@@ -367,7 +372,7 @@ function think(g) {
 
 function playOn() {
   phase = "bot"; actions([]); bookArrow = null; tip = null; badge(null); players();
-  status("bot", "Out of book", `Play it out against ${OPP}, who won't hang pieces for free.`);
+  status("bot", "Out of book", `Play it out against ${OPP}, ${LEVELS[elo].blurb}.`);
   coach(); paint();
   if (game.turn() !== rep.side) botMove();
 }
@@ -471,6 +476,9 @@ $("next").onclick = next;
 $("flip").onclick = () => { orient = orient === "w" ? "b" : "w"; coords(); pcs.classList.remove("anim"); for (const o of els) place(o.el, o.sq); badge(null); paint(); players(); };
 const snd = $("snd");
 const sndUI = () => { snd.textContent = sound ? "🔊" : "🔇"; snd.setAttribute("aria-pressed", sound); snd.title = sound ? "Sound on" : "Sound off"; };
+const lvlUI = () => { for (const b of $("lvl").children) b.setAttribute("aria-pressed", +b.dataset.elo === elo); };
+$("lvl").onclick = e => { const b = e.target.closest("button"); if (b) { elo = +b.dataset.elo; S.elo = elo; save(); lvlUI(); } };
+lvlUI();
 snd.onclick = () => { sound = !sound; S.sound = sound; save(); sndUI(); if (sound) { audio(); sfx("move"); } };
 addEventListener("keydown", e => {
   if ((e.target instanceof Element && e.target.closest("input,textarea,select,button")) || e.ctrlKey || e.metaKey || e.altKey) return;
