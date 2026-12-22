@@ -47,7 +47,7 @@ a.chatter:hover { text-decoration: underline; text-underline-offset: 3px; }
 .shiny .sprite img { max-width: 88px; max-height: 88px; image-rendering: pixelated; }
 .stags { position: absolute; top: 4px; left: 4px; display: flex; gap: 3px; flex-wrap: wrap; }
 .stag { background: #0009; color: #fff; font-size: 10px; font-weight: 800; border-radius: 4px; padding: 1px 5px; }
-.stag.fav { color: #f5c842; }
+.stag.fav { color: #5dfc8d; }
 .sinfo { min-width: 0; flex: 1; }
 .sinfo h3 { margin: 0; font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .nick { color: var(--accent); font-size: 13px; font-weight: 700; }
