@@ -66,7 +66,7 @@ function clogItems(items) {
     <section class="o-hero">
       <div class="o-hero-top">
         <div><div class="o-kicker">Old School RuneScape</div><h1 class="o-name"><a href="${L.overview}" ${ext}>${esc(o.rsn)}</a></h1>
-          <div class="o-meta"><span class="o-badge">${esc(o.mode)}</span>${n99 ? `<span class="o-badge gold">${n99}× 99</span>` : ""}${o.updated ? `<span>Updated ${ago(o.updated)}</span>` : ""}</div></div>
+          <div class="o-meta"><span class="o-badge">${esc(o.mode)}</span>${n99 ? `<span class="o-badge max">${n99}× 99</span>` : ""}${o.updated ? `<span>Updated ${ago(o.updated)}</span>` : ""}</div></div>
         <a class="btn" href="${L.overview}" ${ext}>View on TempleOSRS ↗</a>
       </div>
       <div class="o-tiles">
