@@ -8,7 +8,8 @@ function shinyCard(s, vodByDay, compact) {
   const v = vodByDay && vodByDay[s.date];
   const ivs = (s.ivs || []).length === 6 ? `<div class="ivs" title="IVs ${s.ivs.join("/")}">${s.ivs.map((n, i) =>
     `<span class="iv${n === 31 ? " max" : ""}" title="${IV_LABELS[i]} ${n}"><i style="--h:${Math.round(n / 31 * 100)}%"></i><b>${IV_LABELS[i]}</b><small>${n}</small></span>`).join("")}</div>` : "";
-  const tags = [s.fav && `<span class="stag fav" title="Favourite">★</span>`, s.alpha && `<span class="stag">Alpha</span>`, s.secret && `<span class="stag">Secret</span>`].filter(Boolean).join("");
+  const tags = [s.fav && `<span class="stag fav" title="Favourite">★</span>`, s.alpha && `<span class="stag">Alpha</span>`, s.secret && `<span class="stag">Secret</span>`,
+    s.charm && `<span class="stag" title="Shiny charm">Charm</span>`, s.status && s.status !== "owned" && `<span class="stag">${esc(s.status)}</span>`].filter(Boolean).join("");
   if (compact) return `<a class="shiny mini" href="shinies.html" title="${esc(s.name)}${s.nick ? ` “${esc(s.nick)}”` : ""} · ${s.enc.toLocaleString()} encounters">
     ${s.sprite ? `<img loading="lazy" src="${esc(s.sprite)}" alt="${esc(s.name)}">` : ""}<b>${esc(s.species || s.name)}</b><small>${s.enc.toLocaleString()} enc</small></a>`;
   return `<div class="shiny">
@@ -17,7 +18,7 @@ function shinyCard(s, vodByDay, compact) {
       <h3>${esc(s.name)}</h3>${s.nick ? `<div class="nick">“${esc(s.nick)}”</div>` : ""}
       <div class="enc"><b>${s.enc ? s.enc.toLocaleString() : "?"}</b> encounters · ${esc(methodName(s.method))}</div>
       <div class="smeta">${esc(s.loc || "")}${s.nature ? ` · ${esc(s.nature)}` : ""}</div>
-      <div class="smeta">${s.date ? fmtDate(s.date + "T12:00:00") : ""}</div>
+      <div class="smeta">${s.date ? fmtDate(s.date + "T12:00:00") : ""}${s.ball ? ` · ${esc(s.ball)}` : ""}</div>
       ${ivs}
       <div class="slinks">${v ? `<a href="v/${encodeURIComponent(v.id)}/">▷ Watch the stream</a>` : ""}${s.yt ? `<a href="${esc(s.yt)}" target="_blank" rel="noopener">Reaction ↗</a>` : ""}</div>
     </div></div>`;

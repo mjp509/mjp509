@@ -47,6 +47,7 @@ Go to **Settings → Secrets and variables → Actions → New repository secret
 - `TWITCH_CLIENT_ID` and `TWITCH_CLIENT_SECRET`: register an app at [dev.twitch.tv/console](https://dev.twitch.tv/console). Use redirect URL `http://localhost` and category Website Integration.
 - `YOUTUBE_API_KEY`: in [Google Cloud](https://console.cloud.google.com), create a project, enable "YouTube Data API v3", then go to Credentials and make an API key.
 - `YOUTUBE_CHANNEL_ID`: starts with `UC`; it's shown at [youtube.com/account_advanced](https://www.youtube.com/account_advanced).
+- `SHINYBOARD_TOKEN` (optional): a personal API key from your shinyboard.net account with permission to read shinies. Without it the shiny log reads your public profile page.
 
 Keys only ever go in secrets, never in the code.
 
