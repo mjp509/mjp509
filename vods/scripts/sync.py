@@ -41,16 +41,57 @@ def save_clips(helix, uid):
     vodlib.save(vodlib.DATA / "clips.json", {"period": period, "clips": [{k: c.get(k) for k in keep} for c in clips]})
 
 
+def shinyboard_api(token):
+    """Your shinies from shinyboard's API, with a personal key that can read shinies (secret SHINYBOARD_TOKEN)."""
+    api, h = "https://shinyboard.net/api/v1", {"Authorization": f"Bearer {token}", "Accept": "application/json"}
+    rows, page, last = [], 1, 1
+    while page <= last:
+        d = vodlib.get_json(f"{api}/me/shinies?per_page=100&page={page}", h)
+        rows += d["data"]
+        page, last = page + 1, d["pagination"]["last_page"]
+    old = vodlib.load(vodlib.DATA / "shinies.json", {}).get("shinies", [])
+    sprites = {s["pid"]: s["sprite"].replace("-f.gif", ".gif") for s in old if s.get("pid") and s.get("sprite")}
+    out = []
+    for s in rows:
+        pid = s["pokemon_id"]
+        if pid not in sprites:
+            sprites[pid] = vodlib.get_json(f"{api}/pokemon/{pid}").get("sprite_url") or ""
+        female = (s.get("variant") or "").lower() == "female"
+        caught = s.get("date_caught") or ""
+        day, when = caught[:10], caught and datetime.fromisoformat(caught.replace("Z", "+00:00"))
+        out.append({
+            "name": s["pokemon"] + (" (Female)" if female else ""), "species": s["pokemon"], "nick": s.get("nickname") or "",
+            "sprite": sprites[pid].replace(".gif", "-f.gif") if female and sprites[pid] else sprites[pid],
+            "date": day, "ts": int((when if when.tzinfo else when.replace(tzinfo=timezone.utc)).timestamp()) if when else 0,
+            "enc": s.get("encounter_count") or 0, "method": s.get("encounter_method") or "", "loc": s.get("location") or "",
+            "ivs": [int(n) for n in s["ivs"].split("/")] if s.get("ivs") else [], "nature": s.get("nature") or "",
+            "alpha": bool(s.get("is_alpha")), "secret": bool(s.get("secret_shiny")), "fav": False,
+            "yt": s.get("reaction_youtube_url") or "", "ball": s.get("pokeball") or "", "charm": bool(s.get("shiny_charm_used")),
+            "status": s.get("status") or "", "pid": pid,
+        })
+    return out
+
+
 def save_shinies():
-    """Shiny showcase from shinyboard.net (public profile), for the shiny log."""
+    """Shiny log from shinyboard.net: the API when SHINYBOARD_TOKEN is set, else the public profile page."""
     user = vodlib.cfg("shinyboard_user", "SHINYBOARD_USER")
     if not user:
         (vodlib.DATA / "shinies.json").unlink(missing_ok=True)
         return
     import html as htmllib
     import urllib.request
+    url = f"https://shinyboard.net/users/{urllib.parse.quote(user)}?tab=showcase"
+    token = os.environ.get("SHINYBOARD_TOKEN", "").strip()
+    if token:
+        try:
+            keep = sorted(shinyboard_api(token), key=lambda s: -s["ts"])
+            vodlib.save(vodlib.DATA / "shinies.json", {"user": user, "url": url, "shinies": keep})
+            print(f"Shinies: {len(keep)} from the shinyboard API")
+            return
+        except Exception as e:
+            print(f"::warning::shinyboard API failed, reading the profile page instead: {e}")
     try:
-        req = urllib.request.Request(f"https://shinyboard.net/users/{urllib.parse.quote(user)}?tab=showcase",
+        req = urllib.request.Request(url,
                                      headers={"User-Agent": "Mozilla/5.0 (vod-site shiny log)"})
         with urllib.request.urlopen(req, timeout=30) as r:
             page = r.read().decode("utf-8", "replace")
@@ -74,7 +115,7 @@ def save_shinies():
             "fav": bool(s.get("isFavourite")), "yt": s.get("reactionYoutubeUrl") or "",
         })
     keep.sort(key=lambda s: -(s["ts"] or 0))
-    vodlib.save(vodlib.DATA / "shinies.json", {"user": user, "url": f"https://shinyboard.net/users/{urllib.parse.quote(user)}?tab=showcase", "shinies": keep})
+    vodlib.save(vodlib.DATA / "shinies.json", {"user": user, "url": url, "shinies": keep})
     print(f"Shinies: {len(keep)} from shinyboard")
 
 

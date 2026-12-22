@@ -56,6 +56,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           SHINYBOARD_USER: ${{ vars.SHINYBOARD_USER }}
+          SHINYBOARD_TOKEN: ${{ secrets.SHINYBOARD_TOKEN }}
           OSRS_RSN: ${{ vars.OSRS_RSN }}
           CHESS_USER: ${{ vars.CHESS_USER }}
         run: python3 vods/scripts/sync.py && python3 vods/scripts/stats.py
