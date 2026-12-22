@@ -10,6 +10,8 @@
   css.textContent = ".s525{position:fixed;inset:0;pointer-events:none;z-index:60;overflow:hidden}"
     + ".s525 i,.s525 b{position:absolute;left:0;top:0;font-style:normal;line-height:1;white-space:nowrap;will-change:transform}"
     + ".s525 b{filter:drop-shadow(0 0 2px #ffffff70)}.s525 b svg{display:block;width:100%;fill:#000;animation:s525flap var(--f) ease-in-out infinite alternate}"
+    + ".s525 b u{position:absolute;left:50%;top:62%;transform:translate(-50%,-50%);text-decoration:none;font:700 var(--fs)/1.15 system-ui,sans-serif;"
+    + "color:#fff;background:#000;border-radius:4px;padding:0 3px;letter-spacing:.5px}"
     + "@keyframes s525flap{to{transform:scaleY(-.55)}}";
   const box = document.createElement("div");
   box.className = "s525"; box.setAttribute("aria-hidden", "true"); box.dataset.case = "";
@@ -36,9 +38,11 @@
 
   // 30 black birds, each one loops back in after it crosses
   const BIRD = '<svg viewBox="0 0 100 50"><path d="M0 14Q24 2 45 24Q50 19 55 24Q76 2 100 14Q76 10 56 31Q50 37 44 31Q24 10 0 14Z"/></svg>';
-  function bird(x, y) {
-    const el = document.createElement("b"), w = Math.round(rnd(26, 70));
-    el.innerHTML = BIRD; el.style.width = w + "px"; el.style.setProperty("--f", rnd(.16, .3).toFixed(2) + "s");
+  const roman = n => [[10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]].reduce((s, [v, r]) => { while (n >= v) { s += r; n -= v; } return s; }, "");
+  function bird(x, y, n) {
+    const el = document.createElement("b"), w = Math.round(rnd(54, 96));
+    el.innerHTML = BIRD + `<u>${roman(n)}</u>`; el.style.width = w + "px";
+    el.style.setProperty("--f", rnd(.16, .3).toFixed(2) + "s"); el.style.setProperty("--fs", Math.round(w / 7.5) + "px");
     box.append(el);
     if (still) { el.style.transform = `translate(${x}px, ${y}px)`; return; }
     const W = innerWidth, H = innerHeight, ltr = Math.random() < .5, y0 = rnd(0, H * .85), steps = 6;
@@ -47,16 +51,16 @@
       return { transform: `translate(${x}px, ${y0 + Math.sin(t * Math.PI * 2 + y0) * 40 - t * 60}px)` };
     });
     el.animate(frames, { duration: rnd(5000, 10000), delay: x === 0 ? rnd(0, 6000) : 0, easing: "linear", fill: "backwards" })
-      .onfinish = () => { el.remove(); if (Date.now() < END) bird(); };
+      .onfinish = () => { el.remove(); if (Date.now() < END) bird(undefined, 0, n); };
   }
 
   let live = 0;
   if (still) {
     for (let i = 0; i < 14; i++) one(rnd(0, innerWidth - 120), rnd(0, innerHeight - 60));
-    for (let i = 0; i < 30; i++) bird(rnd(0, innerWidth - 70), rnd(0, innerHeight - 40));
+    for (let i = 0; i < 30; i++) bird(rnd(0, innerWidth - 100), rnd(0, innerHeight - 50), i + 1);
   } else {
     for (let i = 0; i < 6; i++) setTimeout(one, i * 250);
-    for (let i = 0; i < 30; i++) bird(0);
+    for (let i = 0; i < 30; i++) bird(0, 0, i + 1);
     const spawn = setInterval(() => { if (!document.hidden && live < 24) one(); }, 330);
     setTimeout(() => clearInterval(spawn), END - Date.now());
   }
