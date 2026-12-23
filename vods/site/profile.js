@@ -11,7 +11,40 @@
   if (!data) { box.innerHTML = `<div class="empty-state"><div class="empty-icon">📡</div><h2>Couldn't load profiles</h2><a class="btn" href="profile.html">Try again</a></div>`; return; }
 
   const users = data.users, keys = Object.keys(users).sort((a, b) => users[b].m - users[a].m);
-  document.getElementById("find-list").innerHTML = keys.map(k => `<option value="${esc(users[k].n)}">`).join("");
+  // Chatter picker: our own list so it always opens right under the box (a <datalist> popup goes wherever the browser puts it)
+  const q = document.getElementById("find-q"), list = document.getElementById("find-list");
+  let hits = [], active = -1;
+  const show = open => { list.hidden = !open; q.setAttribute("aria-expanded", open); };
+  const mark = i => {
+    active = i;
+    [...list.children].forEach((el, j) => el.classList.toggle("on", j === i));
+    if (i >= 0) { list.children[i].scrollIntoView({ block: "nearest" }); q.setAttribute("aria-activedescendant", list.children[i].id); }
+    else q.removeAttribute("aria-activedescendant");
+  };
+  const fill = () => {
+    const t = q.value.trim().toLowerCase();
+    hits = (t ? [...keys.filter(k => k.startsWith(t)), ...keys.filter(k => !k.startsWith(t) && k.includes(t))] : keys).slice(0, 60);
+    list.innerHTML = hits.map((k, i) => `<a class="find-item" id="find-${i}" role="option" href="profile.html?u=${encodeURIComponent(k)}">
+      ${pic(k, 70) ? `<img src="${esc(pic(k, 70))}" alt="" loading="lazy" onerror="this.outerHTML='<span class=find-dot></span>'">` : `<span class="find-dot"></span>`}
+      <b>${esc(users[k].n)}</b><small>${users[k].m.toLocaleString()} msg${users[k].m === 1 ? "" : "s"}</small></a>`).join("")
+      || `<div class="find-none">No chatter by that name</div>`;
+    mark(t && hits.length ? 0 : -1);
+    show(true);
+  };
+  q.addEventListener("input", fill);
+  q.addEventListener("focus", fill);
+  q.addEventListener("blur", () => setTimeout(() => show(false), 150));
+  list.addEventListener("mousedown", e => e.preventDefault());  // keep focus so the click lands
+  q.addEventListener("keydown", e => {
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+      e.preventDefault();
+      if (list.hidden) return fill();
+      if (hits.length) mark((active + (e.key === "ArrowDown" ? 1 : hits.length - 1 + (active < 0 ? 1 : 0))) % hits.length);
+    } else if (e.key === "Enter" && !list.hidden && active >= 0) {
+      e.preventDefault();
+      location.search = "?u=" + encodeURIComponent(hits[active]);
+    } else if (e.key === "Escape") show(false);
+  });
   document.getElementById("find").addEventListener("submit", e => {
     e.preventDefault();
     const q = document.getElementById("find-q").value.trim().toLowerCase();
