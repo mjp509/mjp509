@@ -1,5 +1,5 @@
 const grid = document.getElementById("grid");
-grid.innerHTML = Array.from({ length: 8 }, () => `
+if (!grid.children.length) grid.innerHTML = Array.from({ length: 8 }, () => `
   <div class="card skeleton">
     <div class="thumb shimmer"></div>
     <div class="info"><div class="sk-line shimmer"></div><div class="sk-line short shimmer"></div></div>

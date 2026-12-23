@@ -167,6 +167,122 @@ def round_favicon(url):
         return url
 
 
+def local_day(iso):
+    from datetime import datetime
+    try:
+        from zoneinfo import ZoneInfo
+        return datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(ZoneInfo(vodlib.cfg("time_zone", default="UTC"))).strftime("%Y-%m-%d")
+    except ValueError:
+        return ""
+
+
+def compact(n):
+    for div, unit in ((1e6, "M"), (1e3, "K")):
+        if n >= div:
+            x = n / div
+            return (f"{x:.1f}".rstrip("0").rstrip(".") if x < 10 else f"{x:.0f}") + unit
+    return str(n)
+
+
+def prerender(vods):
+    """Write the VOD lists, related VODs and shiny log into the HTML, so search engines see them without running the page's JS.
+    The JS re-renders the same markup over them once it has loaded."""
+    e = lambda t: html.escape(str(t), quote=True)
+    recent = sorted(vods, key=lambda v: v.get("date", ""), reverse=True)
+    views = lambda v: (v.get("yt_views") or 0) + (v.get("twitch_views") or 0)
+    thumb = lambda v: (f'<img loading="lazy" src="https://i.ytimg.com/vi_webp/{e(v["youtube"])}/hqdefault.webp" decoding="async" alt=""\n'
+                       """        onload="this.classList.add('loaded');this.parentNode.classList.remove('shimmer')" """
+                       """onerror="if(!thumbFallback(this))this.parentNode.classList.remove('shimmer')">""")
+
+    def card(v, meta):
+        return (f'\n      <a class="card" href="v/{e(v["id"])}/">\n        <div class="thumb shimmer">{thumb(v)}\n'
+                f'        <span class="badge">{fmt_time(v.get("duration", 0))}</span></div>\n'
+                f'        <div class="info"><h3>{e(v["title"])}</h3><div class="meta">{" · ".join(e(x) for x in meta if x)}</div></div>\n      </a>')
+
+    def fill(f, pairs):
+        if not f.exists():
+            return
+        t = f.read_text(encoding="utf-8")
+        for old, new in pairs:
+            t = t.replace(old, new, 1)
+        f.write_text(t, encoding="utf-8")
+
+    n = len(vods)
+    fill(SITE / "index.html", [('<div class="grid" id="grid"></div>', '<div class="grid" id="grid">' + "".join(
+        card(v, [fmt_date(v.get("date", "")), f"{compact(views(v))} views" if views(v) else "", v.get("game", "")]) for v in recent[:12]) + "</div>"),
+        ('<span class="count" id="count"></span>', f'<span class="count" id="count">{n} VOD{"" if n == 1 else "s"}</span>')])
+
+    shinies = vodlib.load(vodlib.DATA / "shinies.json", {}).get("shinies", [])
+    plays = lambda v, g: v.get("game") == g or any(c.get("game") == g for c in v.get("chapters", []))
+    by_day = {local_day(v.get("date", "")): v for v in sorted(vods, key=lambda v: v.get("date", "")) if plays(v, "PokeMMO")}
+
+    for g in {x for v in vods for x in [v.get("game")] + [c.get("game") for c in v.get("chapters", [])] if x}:
+        vs = [v for v in recent if plays(v, g)]
+        hours = sum(v.get("duration", 0) for v in vs) / 3600
+        sub = f'{len(vs)} stream{"" if len(vs) == 1 else "s"} · {hours:.{1 if hours < 10 else 0}f} hours of {g} with chat replay'
+        pairs = [('<div class="grid" id="grid"></div>', '<div class="grid" id="grid">' + "".join(card(v, [fmt_date(v.get("date", ""))]) for v in vs) + "</div>"),
+                 ('<p class="hint" id="game-sub"></p>', f'<p class="hint" id="game-sub">{e(sub)}</p>')]
+        if g == "PokeMMO" and shinies:
+            mini = "".join(f'<a class="shiny mini" href="shinies.html" title="{e(x["name"])}{" “" + e(x["nick"]) + "”" if x.get("nick") else ""} · {x.get("enc") or 0:,} encounters">'
+                           + (f'<img loading="lazy" src="{e(x["sprite"])}" alt="{e(x["name"])}">' if x.get("sprite") else "")
+                           + f'<b>{e(x.get("species") or x["name"])}</b><small>{x.get("enc") or 0:,} enc</small></a>' for x in shinies[:12])
+            pairs += [('<section class="panel-box" id="game-shinies" hidden>', '<section class="panel-box" id="game-shinies">'),
+                      ('<div class="shiny-row" id="game-shiny-row"></div>', f'<div class="shiny-row" id="game-shiny-row">{mini}</div>')]
+        fill(SITE / "game" / slug(g) / "index.html", pairs)
+
+    caught = {}
+    for x in shinies:
+        if by_day.get(x.get("date")):
+            caught.setdefault(by_day[x["date"]]["id"], []).append(x)
+    for v in vods:
+        others = [o for o in recent if o["id"] != v["id"]]
+        pick = sorted(others, key=lambda o: not (v.get("game") and o.get("game") == v.get("game")))[:4]  # stable: same game first, newest first
+        more = "".join(f'\n    <a class="more-card" href="v/{e(o["id"])}/">\n      <div class="thumb"><img loading="lazy" src="https://i.ytimg.com/vi_webp/{e(o["youtube"])}/mqdefault.webp" '
+                       f"""decoding="async" alt="" onload="this.classList.add('loaded')" onerror="thumbFallback(this)"><span class="badge">{fmt_time(o.get("duration", 0))}</span></div>\n"""
+                       f'      <div class="info"><h3>{e(o["title"])}</h3><div class="meta">{" · ".join(e(x) for x in [fmt_date(o.get("date", "")), o.get("game", "")] if x)}</div></div>\n    </a>'
+                       for o in pick)
+        pairs = [('<section class="more-vods" id="more-vods" hidden>', '<section class="more-vods" id="more-vods">'),
+                 ('<div class="more-row" id="more-row"></div>', f'<div class="more-row" id="more-row">{more}</div>')] if pick else []
+        got = caught.get(v["id"], [])
+        if got:
+            names = [f'{e(x.get("species") or x["name"])}' + (f' after {x["enc"]:,} encounters' if x.get("enc") else "") for x in got]
+            line = (f' Shin{"y" if len(got) == 1 else "ies"} caught this stream: '
+                    + (", ".join(names[:-1]) + " and " + names[-1] if len(names) > 1 else names[0])
+                    + ' (<a href="shinies.html">shiny log</a>).')
+            pairs.append(("Chat replays in sync with the video.</p>", "Chat replays in sync with the video." + line + "</p>"))
+        fill(SITE / "v" / v["id"] / "index.html", pairs)
+
+    if shinies:
+        lab = ["HP", "Atk", "Def", "SpA", "SpD", "Spe"]
+        method = {"single": "Single", "horde": "Horde", "fishing": "Fishing", "egg": "Egg", "safari": "Safari", "fossil": "Fossil",
+                  "gift": "Gift", "honey": "Honey", "headbutt": "Headbutt", "rocksmash": "Rock Smash"}
+
+        def full(x):
+            ivs = x.get("ivs") or []
+            iv = ('<div class="ivs" title="IVs ' + "/".join(map(str, ivs)) + '">' + "".join(
+                f'<span class="iv{" max" if n == 31 else ""}" title="{lab[i]} {n}"><i style="--h:{round(n / 31 * 100)}%"></i><b>{lab[i]}</b><small>{n}</small></span>'
+                for i, n in enumerate(ivs)) + "</div>") if len(ivs) == 6 else ""
+            tags = "".join(t for t in [x.get("fav") and '<span class="stag fav" title="Favourite">★</span>', x.get("alpha") and '<span class="stag">Alpha</span>',
+                                       x.get("secret") and '<span class="stag">Secret</span>', x.get("charm") and '<span class="stag" title="Shiny charm">Charm</span>',
+                                       x.get("status") and x["status"] != "owned" and f'<span class="stag">{e(x["status"])}</span>'] if t)
+            v = by_day.get(x.get("date"))
+            when = fmt_date(x["date"] + "T18:00:00Z") if x.get("date") else ""  # noon in Saskatchewan, so it's the same day
+            enc = f"{x['enc']:,}" if x.get("enc") else "?"
+            return (f'<div class="shiny">\n    <div class="sprite">' + (f'<img loading="lazy" src="{e(x["sprite"])}" alt="Shiny {e(x["name"])}">' if x.get("sprite") else "")
+                    + (f'<div class="stags">{tags}</div>' if tags else "") + '</div>\n    <div class="sinfo">\n'
+                    + f'      <h3>{e(x["name"])}</h3>' + (f'<div class="nick">“{e(x["nick"])}”</div>' if x.get("nick") else "")
+                    + f'\n      <div class="enc"><b>{enc}</b> encounters · {e(method.get(x.get("method"), x.get("method") or "unknown"))}</div>'
+                    + f'\n      <div class="smeta">{e(x.get("loc") or "")}{" · " + e(x["nature"]) if x.get("nature") else ""}</div>'
+                    + f'\n      <div class="smeta">{when}{" · " + e(x["ball"]) if x.get("ball") else ""}</div>\n      {iv}'
+                    + '\n      <div class="slinks">' + (f'<a href="v/{e(v["id"])}/">▷ Watch the stream</a>' if v else "")
+                    + (f'<a href="{e(x["yt"])}" target="_blank" rel="noopener">Reaction ↗</a>' if x.get("yt") else "") + "</div>\n    </div></div>")
+        rows = sorted(shinies, key=lambda x: -(x.get("ts") or 0))
+        fill(SITE / "shinies.html", [('<div class="shiny-grid" id="shiny-grid"></div>', '<div class="shiny-grid" id="shiny-grid">' + "".join(map(full, rows)) + "</div>"),
+                                    ('<span class="count" id="scount"></span>', f'<span class="count" id="scount">{len(rows)} shin{"y" if len(rows) == 1 else "ies"}</span>'),
+                                    ('<p class="hint" id="shiny-sub">Every shiny caught in PokeMMO.</p>',
+                                     f'<p class="hint" id="shiny-sub">Every shiny caught in PokeMMO. {len(rows)} and counting.</p>')])
+
+
 def add_tracking():
     """Google Analytics (repo variable GA_ID) and Search Console verification (GSC_VERIFY), when set."""
     ga = os.environ.get("GA_ID", "").strip()
@@ -178,9 +294,10 @@ def add_tracking():
     src = (f"https://www.googletagmanager.com/gtm.js?id={ga}" if re.fullmatch(r"GTM-[A-Z0-9]{4,16}", ga)
            else f"https://www.googletagmanager.com/gtag/js?id={ga}" if re.fullmatch(r"G-[A-Z0-9]{4,16}", ga) else "")
     if src:
-        config = f"gtag('config','{ga}');" if ga.startswith("G-") else ""
+        # gtag.js wants js + config; Tag Manager wants its gtm.js start event, or its Page View triggers never fire
+        boot = f"gtag('js',new Date());gtag('config','{ga}');" if ga.startswith("G-") else "dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});"
         head += ("  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}"
-                 f"gtag('js',new Date());{config}"
+                 f"{boot}"
                  "(function(){function go(){var s=document.createElement('script');s.async=true;"
                  f"s.src='{src}';document.head.appendChild(s)}}"
                  "function idle(){'requestIdleCallback'in window?requestIdleCallback(go,{timeout:2500}):setTimeout(go,1200)}"
@@ -374,6 +491,7 @@ def main():
         (out / "index.html").write_text(page, encoding="utf-8")
 
     games = game_pages(vods, site)
+    prerender(vods)
     if site:
         mod = lambda d: f"<lastmod>{d}</lastmod>" if d else ""
 
