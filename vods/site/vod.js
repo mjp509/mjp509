@@ -168,6 +168,13 @@ function renderMore(vods, vod) {
       <a class="btn" href="./">Browse all VODs</a></div></div>`;
     return;
   }
+  if (!document.body.dataset.vod) {  // old vod.html?id= links: go to the VOD's own page
+    const u = new URL(`v/${encodeURIComponent(vod.id)}/`, location.href);
+    params.forEach((val, k) => { if (k !== "id") u.searchParams.set(k, val); });
+    u.hash = location.hash;
+    location.replace(u);
+    return;
+  }
   renderMore(vods, vod);
   offset = vod.offset || 0;
   if (!document.body.dataset.vod) document.title = `${vod.title} · itsmotch VODs`;
