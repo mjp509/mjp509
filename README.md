@@ -6,6 +6,7 @@ i stream on twitch and build tools for my stream.
 
 <a href="https://twitch.tv/itsmotch"><img src="https://img.shields.io/badge/twitch-itsmotch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="twitch"></a>
 <a href="https://vods.itsmotch.com"><img src="https://img.shields.io/badge/vods-vods.itsmotch.com-f47ee4?style=for-the-badge&logo=youtube&logoColor=white" alt="vods"></a>
+<img src="https://komarev.com/ghpvc/?username=mjp509&label=profile%20views&color=f47ee4&style=for-the-badge" alt="profile views">
 
 <br><br>
 
