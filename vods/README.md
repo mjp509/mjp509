@@ -1,5 +1,23 @@
 # Twitch VOD site
 
+<p>
+<a href="https://github.com/mjp509/mjp509/actions/workflows/sync-vods.yml"><img src="https://img.shields.io/github/actions/workflow/status/mjp509/mjp509/sync-vods.yml?branch=main&style=for-the-badge&label=sync&logo=twitch&logoColor=white&labelColor=1d181d" alt="sync"></a>
+<a href="https://github.com/mjp509/mjp509/actions/workflows/deploy-vods.yml"><img src="https://img.shields.io/github/actions/workflow/status/mjp509/mjp509/deploy-vods.yml?branch=main&style=for-the-badge&label=deploy&logo=githubpages&logoColor=white&labelColor=1d181d" alt="deploy"></a>
+<a href="https://vods.itsmotch.com"><img src="https://img.shields.io/badge/live-vods.itsmotch.com-f47ee4?style=for-the-badge&labelColor=1d181d" alt="live site"></a>
+</p>
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+<img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" alt="CSS">
+<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
+<img src="https://img.shields.io/badge/GitHub%20Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white" alt="GitHub Pages">
+<img src="https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers">
+<img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch">
+<img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
+<img src="https://img.shields.io/badge/7TV-29B6F6?style=for-the-badge" alt="7TV">
+</p>
+
 A free website for your Twitch VODs: a YouTube player with the Twitch chat replayed next to it, in sync, with Twitch and 7TV emotes.
 It runs on GitHub Pages and GitHub Actions, so there's no server to pay for or look after.
 
