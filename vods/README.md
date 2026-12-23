@@ -4,6 +4,8 @@
 <a href="https://github.com/mjp509/mjp509/actions/workflows/sync-vods.yml"><img src="https://img.shields.io/github/actions/workflow/status/mjp509/mjp509/sync-vods.yml?branch=main&style=for-the-badge&label=sync&logo=twitch&logoColor=white&labelColor=1d181d" alt="sync"></a>
 <a href="https://github.com/mjp509/mjp509/actions/workflows/deploy-vods.yml"><img src="https://img.shields.io/github/actions/workflow/status/mjp509/mjp509/deploy-vods.yml?branch=main&style=for-the-badge&label=deploy&logo=githubpages&logoColor=white&labelColor=1d181d" alt="deploy"></a>
 <a href="https://vods.itsmotch.com"><img src="https://img.shields.io/badge/live-vods.itsmotch.com-f47ee4?style=for-the-badge&labelColor=1d181d" alt="live site"></a>
+<img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmjp509%2Fmjp509%2Fmain%2Fprofile%2Fbadges%2Fmjp509-views.json&style=for-the-badge&cacheSeconds=3600" alt="views">
+<img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fmjp509%2Fmjp509%2Fmain%2Fprofile%2Fbadges%2Fmjp509-clones.json&style=for-the-badge&cacheSeconds=3600" alt="clones">
 </p>
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
