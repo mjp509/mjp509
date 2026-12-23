@@ -22,19 +22,23 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Stats
+        continue-on-error: true
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
+          fail_on_error: "true"
           card: stats
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           options: >-
-            {"username": "mjp509", "show_icons": "true", "include_all_commits": "true", "rank_icon": "percentile",
+            {"username": "mjp509", "show_icons": "true", "rank_icon": "percentile",
              "custom_title": "itsmotch's github stats", "hide_border": "true", "border_radius": "10",
              "bg_color": "1d181d", "title_color": "f47ee4", "text_color": "f0ecf0", "icon_color": "ff6ee6", "ring_color": "ff6ee6"}
 
       - name: Top languages
+        continue-on-error: true
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
+          fail_on_error: "true"
           card: top-langs
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
@@ -43,6 +47,7 @@ jobs:
              "hide_border": "true", "border_radius": "10", "bg_color": "1d181d", "title_color": "f47ee4", "text_color": "f0ecf0"}
 
       - name: Streak
+        continue-on-error: true
         uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd # v1
         with:
           path: profile/streak.svg
@@ -53,8 +58,10 @@ jobs:
              "currStreakNum": "f0ecf0", "sideNums": "f0ecf0", "currStreakLabel": "f47ee4", "sideLabels": "f47ee4", "dates": "a79aa7"}
 
       - name: Project cards
+        continue-on-error: true
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
+          fail_on_error: "true"
           card: pin
           path: profile/channel-point-wheel.svg
           token: ${{ secrets.GITHUB_TOKEN }}
@@ -62,8 +69,10 @@ jobs:
             {"username": "mjp509", "repo": "channel-point-wheel", "description_lines_count": "2", "hide_border": "true", "border_radius": "10",
              "bg_color": "1d181d", "title_color": "f47ee4", "text_color": "f0ecf0", "icon_color": "ff6ee6"}
 
-      - uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+      - continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
+          fail_on_error: "true"
           card: pin
           path: profile/showemote-local.svg
           token: ${{ secrets.GITHUB_TOKEN }}
