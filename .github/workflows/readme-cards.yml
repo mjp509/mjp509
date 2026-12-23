@@ -10,13 +10,12 @@ on:
 
 permissions:
   contents: write
-  pull-requests: read
-  issues: read
 
 concurrency:
   group: readme-cards
   cancel-in-progress: true
 
+# CARDS_TOKEN: a fine-grained token with public read-only access, so commits, PRs and streaks count
 jobs:
   cards:
     runs-on: ubuntu-latest
@@ -30,7 +29,7 @@ jobs:
           fail_on_error: "true"
           card: stats
           path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.CARDS_TOKEN || secrets.GITHUB_TOKEN }}
           options: >-
             {"username": "mjp509", "show_icons": "true", "rank_icon": "percentile",
              "custom_title": "itsmotch's github stats", "hide_border": "true", "border_radius": "10",
@@ -43,7 +42,7 @@ jobs:
           fail_on_error: "true"
           card: top-langs
           path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.CARDS_TOKEN || secrets.GITHUB_TOKEN }}
           options: >-
             {"username": "mjp509", "layout": "compact", "langs_count": "8", "custom_title": "most used languages",
              "hide_border": "true", "border_radius": "10", "bg_color": "1d181d", "title_color": "f47ee4", "text_color": "f0ecf0"}
@@ -53,7 +52,7 @@ jobs:
         uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd # v1
         with:
           path: profile/streak.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.CARDS_TOKEN || secrets.GITHUB_TOKEN }}
           options: >-
             {"user": "mjp509", "timezone": "America/Regina", "border_radius": "10", "disable_animations": "true",
              "background": "1d181d", "border": "1d181d", "stroke": "342c34", "ring": "ff6ee6", "fire": "ff6ee6",
@@ -66,7 +65,7 @@ jobs:
           fail_on_error: "true"
           card: pin
           path: profile/channel-point-wheel.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.CARDS_TOKEN || secrets.GITHUB_TOKEN }}
           options: >-
             {"username": "mjp509", "repo": "channel-point-wheel", "description_lines_count": "2", "hide_border": "true", "border_radius": "10",
              "bg_color": "1d181d", "title_color": "f47ee4", "text_color": "f0ecf0", "icon_color": "ff6ee6"}
@@ -77,7 +76,7 @@ jobs:
           fail_on_error: "true"
           card: pin
           path: profile/showemote-local.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.CARDS_TOKEN || secrets.GITHUB_TOKEN }}
           options: >-
             {"username": "mjp509", "repo": "showemote-local", "description_lines_count": "2", "hide_border": "true", "border_radius": "10",
              "bg_color": "1d181d", "title_color": "f47ee4", "text_color": "f0ecf0", "icon_color": "ff6ee6"}
