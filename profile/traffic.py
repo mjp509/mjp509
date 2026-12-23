@@ -1,4 +1,4 @@
-"""Running totals of views and clones for each repo (GitHub only keeps 14 days), written as shields.io badge files."""
+"""Running totals of views and clones for each repo (GitHub only keeps 14 days). Only views get a badge: clones are mostly automation."""
 import json
 import os
 import urllib.error
@@ -45,7 +45,6 @@ def main():
         data[repo] = dict(sorted(days.items()))
         views, clones = (sum(d.get(k, 0) for d in days.values()) for k in ("views", "clones"))
         badge(f"{repo}-views", "views", f"{views:,}")
-        badge(f"{repo}-clones", "clones", f"{clones:,}")
         print(f"{repo}: {views} views, {clones} clones since {min(days, default='-')}")
     DATA.write_text(json.dumps(data, indent=1) + "\n")
 
