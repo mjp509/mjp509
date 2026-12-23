@@ -16,8 +16,10 @@
   </header>
   <main class="narrow">
     <form class="find" id="find" role="search">
-      <input id="find-q" list="find-list" placeholder="Find a chatter…" autocomplete="off" aria-label="Find a chatter">
-      <datalist id="find-list"></datalist>
+      <div class="find-box">
+        <input id="find-q" placeholder="Find a chatter…" autocomplete="off" aria-label="Find a chatter" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="find-list">
+        <div class="find-list" id="find-list" role="listbox" hidden></div>
+      </div>
       <button class="more" type="submit">Go</button>
     </form>
     <div id="profile"><div class="prof-card shimmer" style="height:180px"></div></div>
