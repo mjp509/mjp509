@@ -4,7 +4,7 @@
   "joined": 1583007169,
   "followers": 3,
   "league": "Bronze",
-  "updated": 1797974905,
+  "updated": 1797992465,
   "ratings": {
     "rapid": {
       "now": 237,
@@ -16,13 +16,13 @@
       "loss": 11
     },
     "blitz": {
-      "now": 200,
+      "now": 181,
       "best": 592,
       "best_t": 1583007902,
       "best_url": "https://www.chess.com/game/live/71196949097",
       "win": 17,
       "draw": 1,
-      "loss": 29
+      "loss": 30
     },
     "puzzles": {
       "best": 1297
@@ -326,14 +326,18 @@
       [
         1797652391,
         200
+      ],
+      [
+        1797981721,
+        181
       ]
     ]
   },
   "total": {
-    "g": 73,
+    "g": 74,
     "win": 26,
     "draw": 7,
-    "loss": 40,
+    "loss": 41,
     "w": {
       "win": 13,
       "draw": 3,
@@ -342,7 +346,7 @@
     "b": {
       "win": 13,
       "draw": 4,
-      "loss": 21
+      "loss": 22
     }
   },
   "reps": [
@@ -394,11 +398,11 @@
       "id": "caro",
       "name": "Caro-Kann",
       "side": "b",
-      "g": 5,
+      "g": 6,
       "win": 3,
       "draw": 0,
-      "loss": 2,
-      "last": 1797652391,
+      "loss": 3,
+      "last": 1797981721,
       "miss": 23,
       "tip": "They opened 1.e4, so 1...c6 is the Caro-Kann.",
       "miss_wdl": {
@@ -504,10 +508,10 @@
       },
       {
         "name": "Caro-Kann Defense",
-        "g": 5,
+        "g": 6,
         "win": 3,
         "draw": 0,
-        "loss": 2
+        "loss": 3
       },
       {
         "name": "Queen's Pawn Opening",
@@ -561,7 +565,7 @@
       "checkmated": 3
     },
     "loss": {
-      "checkmated": 13,
+      "checkmated": 14,
       "timeout": 15,
       "resigned": 12
     },
@@ -572,7 +576,7 @@
   },
   "streak": {
     "best": 3,
-    "now": 1
+    "now": 0
   },
   "best_win": {
     "t": 1677458567,
@@ -583,6 +587,21 @@
     "r": 437
   },
   "recent": [
+    {
+      "t": 1797981721,
+      "url": "https://www.chess.com/game/live/190497825658",
+      "tc": "blitz",
+      "me": "b",
+      "r": 181,
+      "opp": "Pawns_Wild",
+      "or": 195,
+      "res": "loss",
+      "how": "checkmated",
+      "op": "Caro-Kann Defense",
+      "acc": 84.81,
+      "rep": "caro",
+      "clk": "3|2"
+    },
     {
       "t": 1797652391,
       "url": "https://www.chess.com/game/live/190098902118",
@@ -865,21 +884,6 @@
       "how": "timeout",
       "op": "Queen's Pawn Opening Zukertort Chigorin Variation",
       "acc": 65.87,
-      "rep": "",
-      "clk": "5 min"
-    },
-    {
-      "t": 1677800669,
-      "url": "https://www.chess.com/game/live/71538930227",
-      "tc": "blitz",
-      "me": "w",
-      "r": 173,
-      "opp": "estellerjorg",
-      "or": 303,
-      "res": "loss",
-      "how": "timeout",
-      "op": "Queen's Pawn Opening Mikenas Defense",
-      "acc": 31.35,
       "rep": "",
       "clk": "5 min"
     }

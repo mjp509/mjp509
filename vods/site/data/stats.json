@@ -4040,28 +4040,28 @@
     },
     "weekly": {
       "this": {
-        "streams": 3,
-        "hours": 6.0,
+        "streams": 2,
+        "hours": 3.5,
         "avg_viewers": 12.3,
         "peak_viewers": 22,
-        "chatters": 24,
-        "new_chatters": 11,
-        "messages": 428
+        "chatters": 20,
+        "new_chatters": 9,
+        "messages": 211
       },
       "last": {
-        "streams": 0,
-        "hours": 0.0,
+        "streams": 1,
+        "hours": 2.5,
         "avg_viewers": null,
         "peak_viewers": null,
-        "chatters": 0,
-        "new_chatters": 0,
-        "messages": 0
+        "chatters": 10,
+        "new_chatters": 2,
+        "messages": 217
       },
       "followers": 0,
       "subs": 0,
       "best": null,
-      "from": "2026-12-15",
-      "to": "2026-12-22"
+      "from": "2026-12-16",
+      "to": "2026-12-23"
     }
   },
   "overview": {
