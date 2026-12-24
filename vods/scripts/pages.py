@@ -17,8 +17,8 @@ NEEDS = {"shinies.html": "shinies.json", "osrs.html": "osrs.json", "chess-stats.
 # Link previews and the sitemap: page -> (title, description)
 META = {"shinies.html": ("Shiny log · itsmotch", "Every PokeMMO shiny itsmotch has caught: encounters, method, route, nature and IVs, linked to the stream VOD."),
         "osrs.html": ("OSRS stats · itsmotch", "itsmotch's Old School RuneScape account: skills, boss kill counts, raids, clues, pets and collection log progress."),
-        "chess.html": ("Opening Trainer · itsmotch", "Drill chess openings move by move: London System, Staunton Gambit, Bird's Opening, Caro-Kann and King's Indian."),
-        "chess-stats.html": ("Chess stats · itsmotch", "itsmotch on chess.com: ratings, rating history, recent games and how the London, Caro-Kann and the rest are scoring."),
+        "chess.html": ("Opening Trainer · itsmotch", "Drill the Caro-Kann and the Staunton Gambit move by move: short lines, traps, speed rounds and daily streaks."),
+        "chess-stats.html": ("Chess stats · itsmotch", "itsmotch on chess.com: ratings, rating history, recent games and how the Caro-Kann and Staunton Gambit are scoring."),
         "aga.html": ("Wall of Aga · itsmotch", "1337 aga emotes from 7TV on a wall that never ends. Keep scrolling."),
         "privacy.html": ("Privacy · itsmotch VODs", "What itsmotch VODs collects (Google Analytics visit counts) and what stays in your browser.")}
 UNLISTED = {"privacy.html"}  # not in the sitemap

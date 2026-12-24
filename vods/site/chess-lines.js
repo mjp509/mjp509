@@ -1,176 +1,339 @@
 // Opening repertoire for the trainer. Moves are SAN; {text} after a move is the coach note shown once it's played.
 window.CHESS_REP = [
   {
-    id: "london", name: "London System", side: "w", blurb: "1.d4 and 2.Bf4: the same solid setup almost every game.",
+    id: "caro", name: "Caro-Kann", side: "b", blurb: "1.e4 c6: build a wall, get your bishop out, punish early queens.",
+    rules: [["🧱", "c6, then d5: build a wall in the middle."], ["🏃", "Bishop OUT (Bf5 or Bg4) before you play e6."],
+      ["👸", "Queen out early? Hit it with a piece, then grab the center."], ["👀", "Every move, ask: what did their last move attack?"]],
     lines: [
-      { id: "l-e6", name: "vs ...d5, ...e6",
-        pgn: `1.d4 {Queen pawn first. The London is a system: you build the same setup almost every game.}
-          d5 2.Bf4 {Bishop out BEFORE e3, otherwise e3 locks it in.}
-          Nf6 3.e3 {Start the pyramid: pawns on c3, d4, e3.}
-          e6 4.Nf3 Bd6 {Black offers to trade bishops.}
-          5.Bg3 {Keep your bishop. If Black takes on g3, recapture hxg3 and your rook gets the open h-file.}
-          O-O 6.Bd3 {Point the bishop at h7, right at Black's king.}
-          c5 7.c3 {Finish the pyramid. c3 backs up d4, so Black's ...c5 pressure goes nowhere.}
-          Nc6 8.Nbd2 {Queen knight to d2, never c3 in the London: c3 is for the pawn, and Nd2 supports a later e4.}` },
-      { id: "l-c5", name: "vs ...d5, ...c5",
-        pgn: `1.d4 d5 2.Bf4 Nf6 3.e3 c5 {Black hits your center right away.}
-          4.c3 {Stay calm. c3 keeps d4 rock solid.}
-          Nc6 5.Nd2 {Develop the queen knight to d2 first. It supports e4 later and keeps your options open.}
-          e6 6.Ngf3 Bd6 7.Bg3 {Same idea as always: meet ...Bd6 with Bg3.}
-          O-O 8.Bd3 {The full London setup. Next: castle, then Ne5 or the e4 break.}` },
-      { id: "l-qb6", name: "vs ...c5 and ...Qb6",
-        pgn: `1.d4 d5 2.Bf4 Nf6 3.e3 c5 4.c3 Qb6 {Black attacks b2, the pawn your bishop left behind.}
-          5.Qb3 {Defend b2 by offering a queen trade. If Black takes, axb3 opens your a-rook.}
-          c4 {Black kicks your queen and grabs space.}
-          6.Qc2 {Back to c2, eyeing f5 and h7.}
-          Bf5 {Black challenges the queen.}
-          7.Qc1 {Tuck the queen on c1: it still guards b2, and Black's pawn on c4 can become a target later with b3.}` },
-      { id: "l-bf5", name: "vs ...Bf5 (the mirror)",
-        pgn: `1.d4 d5 2.Bf4 Bf5 {Black copies you.}
-          3.e3 e6 4.Bd3 {Offer to trade light bishops. After ...Bxd3 Qxd3 your queen comes out for free.}
-          Bxd3 5.Qxd3 Nf6 6.Nf3 {Simple development. Your queen on d3 eyes the b5 and h7 squares.}` },
-      { id: "l-kid", name: "vs ...g6 (King's Indian setup)",
-        pgn: `1.d4 Nf6 {Black stays flexible.}
-          2.Bf4 {Same move order: bishop first.}
-          g6 {Black wants to fianchetto, King's Indian style.}
-          3.e3 Bg7 4.Nf3 O-O 5.Be2 {Modest Be2: on d3 your bishop would just bite on Black's g6 pawn.}
-          d6 6.h3 {Give your bishop a retreat square. Now ...Nh5 can be met with Bh2.}
-          Nbd7 7.O-O {Castle. Watch for ...e5: you can keep the tension with c3.}` },
-      { id: "l-c5early", name: "vs early ...c5",
-        pgn: `1.d4 Nf6 2.Bf4 c5 {Early ...c5 dodges the usual ...d5 lines.}
-          3.e3 {Calm: keep building the pyramid.}
-          Nc6 4.c3 {Same rock-solid c3-d4-e3 chain.}
-          d5 5.Nd2 {Now we're back in a normal London position.}
-          e6 6.Ngf3 Bd6 7.Bg3 O-O 8.Bd3 {Full setup, reached by a different move order. That's the beauty of a system.}` },
-    ],
-  },
-  {
-    id: "staunton", name: "Staunton Gambit", side: "w", blurb: "Against the Dutch (1...f5), hit back with 2.e4 and attack.",
-    lines: [
-      { id: "s-e6", name: "4...e6 main line",
-        pgn: `1.d4 f5 {The Dutch Defence: Black grabs e4 with the f-pawn.}
-          2.e4 {The Staunton Gambit! Give a pawn to rip open the center and Black's kingside.}
-          fxe4 3.Nc3 {Attack e4 straight away.}
-          Nf6 4.Bg5 {Pin the knight that defends e4.}
-          e6 5.Nxe4 {Pawn back, and you're ahead in development.}
-          Be7 6.Bxf6 {Trade so Black can't untangle with ...Nxe4.}
-          Bxf6 7.Nf3 O-O 8.Bd3 {Bishop aims at h7. Plan: Qe2, castle long and attack.}` },
-      { id: "s-nc6", name: "4...Nc6",
-        pgn: `1.d4 f5 2.e4 fxe4 3.Nc3 Nf6 4.Bg5 Nc6 {Black adds pressure on d4.}
-          5.d5 {Kick the knight.}
-          Ne5 6.Qd4 {Centralize: the queen hits the e5 knight and the e4 pawn.}
-          Nf7 7.Bxf6 {Remove the defender.}
-          exf6 8.Nxe4 {Pawn back and Black's pawns are a mess.}` },
-      { id: "s-g6", name: "4...g6",
-        pgn: `1.d4 f5 2.e4 fxe4 3.Nc3 Nf6 4.Bg5 g6 {Black plans to fianchetto and hide the king.}
-          5.f3 {Gambit a second pawn to rip open the f-file.}
-          exf3 6.Nxf3 Bg7 7.Bd3 {Every piece points at Black's king.}
-          O-O 8.O-O d6 9.Qe1 {The queen swings to h4 next for a mating attack.}` },
-    ],
-  },
-  {
-    id: "bird", name: "Bird's Opening", side: "w", blurb: "1.f4: a Dutch Defence with an extra move. Grab e5 and go for the king.",
-    lines: [
-      { id: "b-d5", name: "vs 1...d5",
-        pgn: `1.f4 {Bird's Opening: the f-pawn grabs e5, like a Dutch Defence with an extra move.}
-          d5 2.Nf3 {Knight first. It guards e5 and covers h4 against ...Qh4+ tricks.}
-          Nf6 3.e3 g6 4.b3 {Fianchetto the queen's bishop.}
-          Bg7 5.Bb2 {The b2 bishop rakes the long diagonal toward e5 and Black's king.}
-          O-O 6.Be2 c5 7.O-O Nc6 8.Qe1 {The classic Bird plan: Qe1, then Qh4 and attack.}` },
-      { id: "b-bb5", name: "vs ...c5 and ...Nc6",
-        pgn: `1.f4 d5 2.Nf3 Nf6 3.e3 c5 4.b3 Nc6 5.Bb2 e6
-          6.Bb5 {Pin the knight. It fights for e4, and Bxc6 can wreck Black's pawns.}
-          Bd7 7.O-O {Castle. Next: Qe1 and Ne5, or Bxc6 then Ne5.}` },
-      { id: "b-from", name: "From's Gambit (1...e5)",
-        pgn: `1.f4 e5 {From's Gambit: Black gives a pawn to open lines toward your king.}
-          2.fxe5 {Take it.}
-          d6 3.exd6 Bxd6 {Black threatens ...Qh4+.}
-          4.Nf3 {The one move to remember. Nf3 covers h4. After 4.Nc3?? Qh4+ 5.g3 Bxg3+ 6.hxg3 Qxg3 is mate.}
-          g5 {The point of the gambit: ...g4 kicks your knight.}
-          5.d4 {Grab the center and free your c1 bishop.}
-          g4 6.Ne5 {Centralize the knight. It eyes f7.}
-          Bxe5 7.dxe5 Qxd1+ 8.Kxd1 {Queens are off and you're still a pawn up. The king is safe in the center now.}
-          Nc6 9.Bf4 {Hold on to e5.}` },
-      { id: "b-g6", name: "vs ...g6 (reversed Leningrad)",
-        pgn: `1.f4 Nf6 2.Nf3 g6 3.e3 Bg7 4.Be2 O-O 5.O-O d6
-          6.d3 {Get ready for e4 later.}
-          c5 7.Qe1 {Same plan as always: the queen heads to h4.}` },
-    ],
-  },
-  {
-    id: "caro", name: "Caro-Kann", side: "b", blurb: "1.e4 c6: rock solid, and your light bishop gets out before ...e6.",
-    lines: [
-      { id: "c-classical", name: "Classical (3.Nc3)",
-        pgn: `1.e4 c6 {The Caro-Kann. c6 prepares ...d5 so you can recapture with a pawn.}
-          2.d4 d5 {Strike the center.}
-          3.Nc3 dxe4 4.Nxe4 Bf5 {The whole point of the Caro: bishop OUTSIDE the pawn chain before ...e6.}
-          5.Ng3 Bg6 6.h4 h6 {Make a retreat square on h7 for your bishop.}
-          7.Nf3 Nd7 {Stop Ne5 from hitting your bishop.}
-          8.h5 Bh7 9.Bd3 Bxd3 10.Qxd3 e6 {Solid. Next: ...Ngf6, ...Qc7 and castle.}` },
-      { id: "c-nd2", name: "Classical (3.Nd2)",
-        pgn: `1.e4 c6 2.d4 d5 3.Nd2 dxe4 {Same plan against 3.Nd2.}
-          4.Nxe4 Bf5 5.Ng3 Bg6 6.Nf3 Nd7 {Guard e5 before White plays Ne5.}
-          7.Bd3 Bxd3 8.Qxd3 e6 {Your pieces come out easily. Next: ...Ngf6 and ...Be7.}` },
-      { id: "c-advance", name: "Advance (3.e5)",
-        pgn: `1.e4 c6 2.d4 d5 3.e5 Bf5 {Same rule: bishop out first.}
-          4.Nf3 e6 5.Be2 Nd7 {Get ready for ...c5 and ...Ne7.}
-          6.O-O Ne7 {This knight goes to g6 or c6 later.}
-          7.Nbd2 h6 {Give your bishop the h7 square in case White plays Nh4.}` },
-      { id: "c-bayonet", name: "Advance (4.Nc3 and g4)",
-        pgn: `1.e4 c6 2.d4 d5 3.e5 Bf5 4.Nc3 e6 5.g4 {White chases your bishop.}
-          Bg6 6.Nge2 c5 {When White lunges on the kingside, strike back in the center.}
-          7.h4 h5 {Stop h5 from trapping your bishop.}` },
-      { id: "c-exchange", name: "Exchange (3.exd5)",
-        pgn: `1.e4 c6 2.d4 d5 3.exd5 cxd5 {Recapture with the pawn.}
-          4.Bd3 Nc6 5.c3 Nf6 6.Bf4 Bg4 {Bishop out before ...e6, as always.}
+      { id: "c-classical", ch: "Main line", name: "3.Nc3 dxe4 4.Nxe4 Bf5",
+        pgn: `1.e4 c6 {Caro-Kann! c6 gets d5 ready.}
+          2.d4 d5 {Hit the center. Now e4 is attacked.}
+          3.Nc3 dxe4 {Take it. White takes back, but you win time.}
+          4.Nxe4 Bf5 {Bishop OUT, and it hits the knight.}
+          5.Ng3 Bg6 {Step back. The bishop stays outside the wall.}
+          6.Nf3 Nd7 {Guard e5 so White's knight can't jump there.}
+          7.Bd3 Bxd3 {Trade off White's best attacker.}
+          8.Qxd3 e6 {Now e6 is fine: your bishop is already out.}
+          9.O-O Ngf6 {Develop, then castle. Easy game.}` },
+      { id: "c-h4", ch: "Main line", name: "5.Ng3 Bg6 6.h4",
+        pgn: `1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Bf5 5.Ng3 Bg6
+          6.h4 {White wants h5 to trap your bishop.}
+          h6 {Make an escape square on h7.}
+          7.Nf3 Nd7 {Guard e5.}
+          8.h5 Bh7 {Hide on h7. Still outside the wall.}
+          9.Bd3 Bxd3 {Trade bishops.}
+          10.Qxd3 e6 {Wall done. Next: Ngf6, Be7, castle.}` },
+      { id: "c-nd2", ch: "Main line", name: "3.Nd2 (same plan)",
+        pgn: `1.e4 c6 2.d4 d5 3.Nd2 {Other knight, same idea.}
+          dxe4 4.Nxe4 Bf5 {Same plan: bishop out, hit the knight.}
+          5.Ng3 Bg6 6.Nf3 Nd7
+          7.Bc4 e6 {e6 blocks the bishop's view of f7.}
+          8.O-O Ngf6 9.Re1 Be7 {Castle next. Solid as a rock.}` },
+      { id: "c-nc5", ch: "Main line", name: "5.Nc5",
+        pgn: `1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Bf5
+          5.Nc5 {The knight jumps in and eyes b7.}
+          b6 {Kick it away.}
+          6.Nb3 e6 7.Nf3 Nf6 {Develop. Your bishop is already out.}` },
+      { id: "c-bc4g", ch: "Main line", name: "4.Bc4 gambit",
+        pgn: `1.e4 c6 2.d4 d5 3.Nc3 dxe4
+          4.Bc4 {White gives up a pawn to develop fast.}
+          Nf6 {Develop and guard your extra pawn.}
+          5.f3 exf3 {Take again.}
+          6.Nxf3 Bf5 {Bishop out. You're a pawn up.}` },
+      { id: "c-bd3", ch: "Main line", name: "3.Bd3",
+        pgn: `1.e4 c6 2.d4 d5 3.Bd3 {Odd move. The bishop blocks the d-file.}
+          dxe4 {Take the pawn.}
+          4.Bxe4 Nf6 {Hit the bishop and develop.}
+          5.Bf3 Bf5 {Bishop out!}
+          6.Ne2 e6 {Wall up. Easy development.}` },
+      { id: "c-t-bd3", ch: "Main line", trap: true, name: "5.Bd3? Free pawn",
+        pgn: `1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Bf5
+          5.Bd3 {Mistake! The bishop blocks the queen, so d4 is loose.}
+          Qxd4 {Free pawn! Your queen also hits the knight.}
+          6.Nf3 Qd8 {Queen goes home safe. You're a pawn up.}
+          7.Qe2 Bxe4 {Trade off the knight.}
+          8.Bxe4 Nf6 {Hit the bishop and keep developing.}` },
+      { id: "c-t-ng5", ch: "Main line", trap: true, name: "5.Ng5 e6 6.Bd3?",
+        pgn: `1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Bf5
+          5.Ng5 {Beginners love this jump. Stay calm.}
+          e6 {Guard f7 and open your other bishop.}
+          6.Bd3 {Same mistake: the bishop blocks the d-file.}
+          Qxd4 {Free pawn! Spot the pattern?}` },
+      { id: "c-t-qf3", ch: "Main line", trap: true, name: "5.Qf3 e6 6.Bd3?",
+        pgn: `1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Bf5
+          5.Qf3 {Queen out early.}
+          e6 {Solid. Now your other bishop can come out.}
+          6.Bd3 {The d-file is blocked again.}
+          Qxd4 {Free pawn! Third time, same trick.}` },
+      { id: "c-t-bd3b", ch: "Main line", trap: true, name: "3.Bd3 ... 5.Bd3?",
+        pgn: `1.e4 c6 2.d4 d5 3.Bd3 dxe4 4.Bxe4 Nf6
+          5.Bd3 {Back to d3? Now d4 is loose.}
+          Qxd4 {Free pawn. Same trick!}` },
+
+      { id: "c-advance", ch: "Advance (3.e5)", name: "4.Nf3",
+        pgn: `1.e4 c6 2.d4 d5 3.e5 {White grabs space.}
+          Bf5 {Bishop out BEFORE e6.}
+          4.Nf3 e6 {Now close the wall.}
+          5.Be2 c5 {Hit d4! The key Caro move.}
+          6.O-O Nc6 {More pressure on d4.}
+          7.c3 cxd4 8.cxd4 Nge7 {This knight can hop to f5 and hit d4 again.}` },
+      { id: "c-adv-bd3", ch: "Advance (3.e5)", name: "4.Bd3",
+        pgn: `1.e4 c6 2.d4 d5 3.e5 Bf5
+          4.Bd3 {White offers a bishop trade.}
+          Bxd3 {Take it. Good trade for you.}
+          5.Qxd3 e6 6.Nf3 c5 {Hit d4.}
+          7.c3 Nc6 {Pile on d4. Next: Qb6.}` },
+      { id: "c-bayonet", ch: "Advance (3.e5)", name: "4.Nc3 and g4",
+        pgn: `1.e4 c6 2.d4 d5 3.e5 Bf5 4.Nc3 e6
+          5.g4 {White chases your bishop.}
+          Bg6 {Step back, still outside the wall.}
+          6.Nge2 c5 {Pawns rushing on the side? Hit the center.}
+          7.h4 h5 {Stop h5 from trapping your bishop.}
+          8.Nf4 Bh7 {Safe on h7.}` },
+      { id: "c-adv-g4", ch: "Advance (3.e5)", name: "4.g4",
+        pgn: `1.e4 c6 2.d4 d5 3.e5 Bf5
+          4.g4 {Kick the bishop right away.}
+          Be4 {Sit on e4. Annoying for White.}
+          5.f3 Bg6 {Back off. Still outside the wall.}
+          6.h4 h5 {Stop the h-pawn. Your bishop is safe.}` },
+      { id: "c-adv-f4", ch: "Advance (3.e5)", name: "4.f4",
+        pgn: `1.e4 c6 2.d4 d5 3.e5 Bf5
+          4.f4 {Big pawns, but slow.}
+          e6 5.Nf3 c5 {Hit d4.}
+          6.c3 Nc6 {Pile on d4. Next: Qb6.}` },
+      { id: "c-t-adv-qf3", ch: "Advance (3.e5)", trap: true, name: "4.Qf3? Bxc2",
+        pgn: `1.e4 c6 2.d4 d5 3.e5 Bf5
+          4.Qf3 {The queen left d1. Who guards c2 now?}
+          Bxc2 {Nobody! Free pawn.}
+          5.Na3 Be4 {Hit the queen.}
+          6.Qg3 Qb6 {Your queen hits b2 and d4. Pawn up.}` },
+
+      { id: "c-exchange", ch: "Exchange (3.exd5)", name: "4.Bd3 ... 6.Bf4",
+        pgn: `1.e4 c6 2.d4 d5 3.exd5 cxd5 {ALWAYS take back with the c-pawn first.}
+          4.Bd3 Nc6 {Develop and hit d4.}
+          5.c3 Nf6 6.Bf4 Bg4 {Bishop out before e6, like always.}
           7.Qb3 {White hits b7.}
-          Qd7 {Guard b7 and keep the queens on.}
-          8.Nd2 e6 {Solid. Next: ...Bd6 to trade off White's good bishop.}` },
-      { id: "c-panov", name: "Panov (4.c4)",
-        pgn: `1.e4 c6 2.d4 d5 3.exd5 cxd5 4.c4 {The Panov: White goes for an isolated d-pawn.}
-          Nf6 5.Nc3 e6 6.Nf3 Be7 7.cxd5 Nxd5 {Blockade d5 with a piece.}
-          8.Bd3 Nc6 9.O-O O-O {Target White's isolated d4 pawn.}` },
-      { id: "c-2knights", name: "Two Knights (2.Nc3)",
+          Qd7 {Guard b7.}
+          8.Nd2 e6 9.Ngf3 Bxf3 {Trade off a defender.}
+          10.Nxf3 Bd6 {Trade off White's good bishop next.}` },
+      { id: "c-exch-nf3", ch: "Exchange (3.exd5)", name: "4.Bd3 ... 6.Nf3",
+        pgn: `1.e4 c6 2.d4 d5 3.exd5 cxd5 4.Bd3 Nc6 5.c3 Nf6
+          6.Nf3 Bg4 {Pin the knight to the queen.}
+          7.O-O e6 8.Bf4 Bd6 {Offer a trade, then castle.}` },
+      { id: "c-exch-bb5", ch: "Exchange (3.exd5)", name: "4.Bb5+",
+        pgn: `1.e4 c6 2.d4 d5 3.exd5 cxd5
+          4.Bb5+ {Check!}
+          Bd7 {Block with the bishop.}
+          5.Bxd7+ Nxd7 {Take back and develop at the same time.}
+          6.Nf3 Ngf6 {Next: e6, Bd6, castle.}` },
+      { id: "c-panov", ch: "Exchange (3.exd5)", name: "Panov (4.c4)",
+        pgn: `1.e4 c6 2.d4 d5 3.exd5 cxd5 4.c4 {The Panov: White plays fast and sharp.}
+          Nf6 5.Nc3 e6 6.Nf3 Be7 {Calm development.}
+          7.cxd5 Nxd5 {Sit a knight on d5.}
+          8.Bd3 Nc6 9.O-O O-O {Castled. Next: hit White's lonely d4 pawn.}` },
+
+      { id: "c-2knights", ch: "Knights first", name: "2.Nc3 d5 3.Nf3",
         pgn: `1.e4 c6 2.Nc3 d5 3.Nf3 Bg4 {Pin the knight.}
-          4.h3 Bxf3 {Take it before White gets h3-g4 tricks.}
-          5.Qxf3 e6 {Your c6-d5-e6 wall keeps White's queen quiet.}
-          6.d4 Nf6 7.Bd3 dxe4 8.Nxe4 Nxe4 9.Qxe4 Nd7 {Easy development. Next: ...Nf6 and ...Bd6.}` },
+          4.h3 Bxf3 {Take it before White gets tricks.}
+          5.Qxf3 e6 {Your c6-d5-e6 wall keeps the queen quiet.}
+          6.d4 Nf6 7.Bd3 dxe4 8.Nxe4 Nxe4 9.Qxe4 Nd7 {Easy development. Next: Nf6, Bd6.}` },
+      { id: "c-2k-d3", ch: "Knights first", name: "2.Nc3 ... 6.d3",
+        pgn: `1.e4 c6 2.Nc3 d5 3.Nf3 Bg4 4.h3 Bxf3 5.Qxf3 e6
+          6.d3 Nd7 {Quiet White? Just develop.}
+          7.g3 Ngf6 8.Bg2 Bc5 {Bishop out, then castle.}` },
+      { id: "c-nf3-e5", ch: "Knights first", name: "2.Nf3 d5 3.e5",
+        pgn: `1.e4 c6 2.Nf3 d5 3.e5 Bf5 {Bishop out, same as the Advance.}
+          4.d4 e6 5.Be2 c5 {Hit d4. Same plan as always.}` },
+      { id: "c-nf3-ne5", ch: "Knights first", name: "2.Nf3 d5 3.Ne5",
+        pgn: `1.e4 c6 2.Nf3 d5 3.Ne5 {Knight jumps in early.}
+          dxe4 {Take the pawn.}
+          4.Bc4 e6 {Block the bishop's path to f7.}
+          5.Qh5 g6 {Kick the queen.}
+          6.Qe2 Nf6 {Develop. You're a pawn up.}` },
+      { id: "c-nf3-d3", ch: "Knights first", name: "2.Nf3 d5 3.d3",
+        pgn: `1.e4 c6 2.Nf3 d5 3.d3 dxe4 4.dxe4 Qxd1+ {Trade queens.}
+          5.Kxd1 Nf6 {White's king can't castle now. Hit e4.}` },
+      { id: "c-d3", ch: "Knights first", name: "2.d3",
+        pgn: `1.e4 c6 2.d3 {Quiet move.}
+          d5 3.Nd2 e5 {Take the center with BOTH pawns.}
+          4.Ngf3 Bd6 5.g3 Nf6 6.Bg2 O-O {Castled with a big center.}` },
+
+      { id: "c-qh5", ch: "Early queen & bishop", name: "2.Qh5 Nf6 3.Qe2",
+        pgn: `1.e4 c6 2.Qh5 {Queen out on move 2. Punish it!}
+          Nf6 {Hit the queen with a knight.}
+          3.Qe2 e5 {The queen left, so grab the center.}
+          4.Nf3 d5 {Two pawns in the middle. Great!}` },
+      { id: "c-t-qh5-e5", ch: "Early queen & bishop", trap: true, name: "2.Qh5 Nf6 3.e5?",
+        pgn: `1.e4 c6 2.Qh5 Nf6
+          3.e5 {Hits your knight, but forgot the queen!}
+          Nxh5 {Free queen!}` },
+      { id: "c-t-qh5-qe5", ch: "Early queen & bishop", trap: true, name: "2.Qh5 Nf6 3.Qe5?",
+        pgn: `1.e4 c6 2.Qh5 Nf6
+          3.Qe5 {The queen goes even deeper.}
+          d6 {Kick it again.}
+          4.Qg3 Nxe4 {Free pawn, and now you hit the queen.}` },
+      { id: "c-t-qh5-qh3", ch: "Early queen & bishop", trap: true, name: "2.Qh5 Nf6 3.Qh3?",
+        pgn: `1.e4 c6 2.Qh5 Nf6
+          3.Qh3 d5 {This opens your bishop's path to h3!}
+          4.exd5 Bxh3 {Free queen!}` },
+      { id: "c-qf3", ch: "Early queen & bishop", name: "2.Qf3 d5 3.e5",
+        pgn: `1.e4 c6 2.Qf3 {Queen out early, eyeing f7.}
+          d5 {Hit e4 and block Bc4 ideas.}
+          3.e5 {Careful now!}
+          e6 {NOT Bf5: the queen on f3 would eat it!}
+          4.d4 c5 {Hit d4.}
+          5.c3 Nc6 {Pile on d4.}` },
+      { id: "c-qf3-x", ch: "Early queen & bishop", name: "2.Qf3 d5 3.exd5",
+        pgn: `1.e4 c6 2.Qf3 d5 3.exd5 cxd5 {Pawn takes. Wall stays.}
+          4.d4 Nc6 5.c3 Nf6 {Develop. White's queen is in the way.}` },
+      { id: "c-t-qf3-bc4", ch: "Early queen & bishop", trap: true, name: "2.Qf3 d5 3.Bc4?",
+        pgn: `1.e4 c6 2.Qf3 d5
+          3.Bc4 {Going for Scholar's Mate.}
+          dxc4 {Free bishop!}
+          4.Qxf7+ {Is that queen protected? No!}
+          Kxf7 {Free queen too!}` },
+      { id: "c-bc4", ch: "Early queen & bishop", name: "2.Bc4 d5 3.exd5",
+        pgn: `1.e4 c6 2.Bc4 {Bishop aims at f7.}
+          d5 {Hit it!}
+          3.exd5 cxd5 {Take back with the pawn. The bishop is attacked again.}
+          4.Bb5+ Bd7 {Block the check.}
+          5.Bxd7+ Nxd7 {Take back and develop.}` },
+      { id: "c-bc4-bb3", ch: "Early queen & bishop", name: "2.Bc4 d5 3.Bb3",
+        pgn: `1.e4 c6 2.Bc4 d5 3.Bb3 dxe4 {Free pawn.}
+          4.Qh5 {Queen and bishop both aim at f7!}
+          e6 {Block it. NOT Nf6: Qxf7+ wins.}
+          5.Nc3 Nf6 {NOW the knight comes out and hits the queen.}
+          6.Qe2 Nbd7 {Develop. Pawn up.}` },
+      { id: "c-t-bc4-qh5", ch: "Early queen & bishop", trap: true, name: "2.Bc4 d5 3.Qh5?",
+        pgn: `1.e4 c6 2.Bc4 d5
+          3.Qh5 {Scholar's Mate try.}
+          dxc4 {Take the bishop! Now f7 is safe.}
+          4.Qxf7+ {No bishop behind it anymore...}
+          Kxf7 {Free queen!}` },
     ],
   },
   {
-    id: "kid", name: "King's Indian", side: "b", blurb: "Let White build a big center, then smash it with ...e5 or ...c5.",
+    id: "staunton", name: "Staunton Gambit", side: "w", blurb: "1.d4 f5 2.e4: give a pawn, attack the king. Comes up when Black answers 1.d4 with 1...f5.",
+    rules: [["🎁", "2.e4! Give a pawn to open lines fast."], ["📌", "Bg5 hits the f6 knight: the guard of e4."],
+      ["🎯", "Win e4 back (Nxe4 or f3), then aim at the king."], ["👑", "Black's king is weak after ...f5. Look for Qh5+!"]],
     lines: [
-      { id: "k-classical", name: "Classical (Mar del Plata)",
-        pgn: `1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 {The King's Indian: fianchetto, castle, then hit the center.}
-          4.e4 d6 5.Nf3 O-O {Castle early, your king is safe behind the g7 bishop.}
-          6.Be2 e5 {The key King's Indian break: hit d4.}
-          7.O-O Nc6 {Pile up on d4.}
-          8.d5 Ne7 {This knight is heading to the kingside.}
-          9.Ne1 Nd7 {Clear the way for the f-pawn.}
-          10.Nd3 f5 {The famous King's Indian attack: your pawns roll on the kingside.}` },
-      { id: "k-saemisch", name: "Sämisch (5.f3)",
-        pgn: `1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6 5.f3 {White locks down e4 and might attack your king with g4 and h4.}
-          O-O 6.Be3 e5 {Hit the center anyway.}
-          7.d5 Nh5 {Eye f4 and get ready for ...f5.}
-          8.Qd2 f5 9.O-O-O Nd7 {Opposite-side castling: race to attack the other king.}` },
-      { id: "k-4pawns", name: "Four Pawns (5.f4)",
-        pgn: `1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6 5.f4 {White grabs huge space.}
-          O-O 6.Nf3 c5 {Strike at the overextended center.}
-          7.d5 e6 8.Be2 exd5 9.cxd5 Re8 {Pressure on e4. The open e-file is yours.}` },
-      { id: "k-fianchetto", name: "Fianchetto (g3)",
-        pgn: `1.d4 Nf6 2.c4 g6 3.Nf3 Bg7 4.g3 O-O 5.Bg2 d6 6.O-O Nbd7 {Prepare ...e5.}
-          7.Nc3 e5 8.e4 c6 {Support ...d5 or ...b5 later and give your queen b6.}` },
-      { id: "k-averbakh", name: "Averbakh (6.Bg5)",
-        pgn: `1.d4 Nf6 2.c4 g6 3.Nc3 Bg7 4.e4 d6 5.Be2 O-O 6.Bg5 {White pins and stops ...e5 for now.}
-          c5 {Hit d4 instead.}
-          7.d5 h6 {Kick the bishop.}
-          8.Be3 e6 {Open the center while White's king is still in the middle.}` },
-      { id: "k-nf3", name: "Via 2.Nf3",
-        pgn: `1.d4 Nf6 2.Nf3 g6 3.c4 Bg7 4.Nc3 O-O 5.e4 d6 {Different move order, same King's Indian.}
-          6.Be2 e5 7.O-O Nc6 8.d5 Ne7 {Back in the main line. Next: ...Nd7 or ...Ne8 and ...f5.}` },
-      { id: "k-london", name: "vs the London",
-        pgn: `1.d4 Nf6 2.Bf4 g6 3.e3 Bg7 4.Nf3 O-O 5.Be2 d6 6.h3 c5 {Against the London, hit d4 with ...c5.}
-          7.c3 Nc6 {Pile on d4. Next: ...Qb6 hitting b2, or ...Nd7 and ...e5.}` },
+      { id: "s-e6", ch: "Main line 4.Bg5", name: "4...e6",
+        pgn: `1.d4 f5 {The Dutch: Black's f-pawn fights for e4.}
+          2.e4 {The Staunton Gambit! Give a pawn, open lines.}
+          fxe4 3.Nc3 {Hit e4 and develop.}
+          Nf6 {Black guards e4.}
+          4.Bg5 {Hit the knight that guards e4.}
+          e6 5.Nxe4 {Pawn back! Even material, faster pieces.}
+          Be7 6.Bxf6 {Take the defender.}
+          Bxf6 7.Nf3 O-O 8.Bd3 {Bishop aims at h7, right at the king.}
+          b6 9.Qe2 {Queen joins the attack.}
+          Bb7 10.O-O-O {King safe on the queenside. Next: h4 and g4!}` },
+      { id: "s-e6-d5", ch: "Main line 4.Bg5", name: "4...e6 ... 8...d5",
+        pgn: `1.d4 f5 2.e4 fxe4 3.Nc3 Nf6 4.Bg5 e6 5.Nxe4 Be7 6.Bxf6 Bxf6 7.Nf3 O-O 8.Bd3
+          d5 {Black kicks the knight.}
+          9.Nxf6+ {Trade it off with check.}
+          Qxf6 10.O-O c5 11.c3 {Keep d4 strong. Your bishop still aims at h7.}` },
+      { id: "s-e6-b6", ch: "Main line 4.Bg5", name: "4...e6 ... 7...b6",
+        pgn: `1.d4 f5 2.e4 fxe4 3.Nc3 Nf6 4.Bg5 e6 5.Nxe4 Be7 6.Bxf6 Bxf6 7.Nf3
+          b6 8.Bd3 {Same setup every time: Bd3, Qe2, castle.}
+          Bb7 9.Qe2 {Next: castle long, then push your kingside pawns.}` },
+      { id: "s-nc6", ch: "Main line 4.Bg5", name: "4...Nc6",
+        pgn: `1.d4 f5 2.e4 fxe4 3.Nc3 Nf6 4.Bg5 Nc6
+          5.d5 {Kick the knight!}
+          Ne5 6.Qd4 {Hit the knight AND e4.}
+          Nf7 7.Bxf6 exf6 8.Nxe4 {Pawn back.}
+          f5 9.Ng3 {Step back. Not Nc5? because Qe7+ forks!}` },
+      { id: "s-nc6-g6", ch: "Main line 4.Bg5", name: "4...Nc6 ... 6...Ng6",
+        pgn: `1.d4 f5 2.e4 fxe4 3.Nc3 Nf6 4.Bg5 Nc6 5.d5 Ne5 6.Qd4
+          Ng6 7.h4 {Threat: h5, kicking the knight again.}` },
+      { id: "s-g6", ch: "Main line 4.Bg5", name: "4...g6",
+        pgn: `1.d4 f5 2.e4 fxe4 3.Nc3 Nf6 4.Bg5 g6
+          5.h4 {Charge the h-pawn at the g6 wall.}
+          Bg7 6.h5 O-O 7.hxg6 hxg6
+          8.Bc4+ {Check! And your rook owns the open h-file.}` },
+      { id: "s-t-g6", ch: "Main line 4.Bg5", trap: true, name: "4...g6 6...Nxh5? Rook sac",
+        pgn: `1.d4 f5 2.e4 fxe4 3.Nc3 Nf6 4.Bg5 g6 5.h4 Bg7 6.h5
+          Nxh5 {Black grabs the pawn...}
+          7.Rxh5 {Rook sac!}
+          gxh5 8.Qxh5+ {Check! Black's king is wide open.}` },
+      { id: "s-c6", ch: "Main line 4.Bg5", name: "4...c6",
+        pgn: `1.d4 f5 2.e4 fxe4 3.Nc3 Nf6 4.Bg5 c6
+          5.f3 {Open the f-file for fast development.}
+          exf3 6.Nxf3 e6 7.Bd3 {Aim at h7. Next: castle, then Qe1 to h4.}` },
+      { id: "s-b6", ch: "Main line 4.Bg5", name: "4...b6",
+        pgn: `1.d4 f5 2.e4 fxe4 3.Nc3 Nf6 4.Bg5 b6
+          5.f3 {Same trick: open the f-file.}
+          exf3 6.Nxf3 Bb7 7.Bd3 e6 8.O-O {Castle. Next: Ne5 and Qe1 to h4.}` },
+      { id: "s-d6", ch: "Main line 4.Bg5", name: "4...d6",
+        pgn: `1.d4 f5 2.e4 fxe4 3.Nc3 Nf6 4.Bg5 d6
+          5.f3 exf3 6.Nxf3 {Fast pieces for one pawn.}
+          e6 7.Bd3 {Aim at h7. Next: Qe2 and castle.}` },
+      { id: "s-t-h6", ch: "Main line 4.Bg5", trap: true, name: "4...h6? Qh5+",
+        pgn: `1.d4 f5 2.e4 fxe4 3.Nc3 Nf6 4.Bg5 h6
+          5.Bxf6 exf6 6.Qh5+ {Check on the open diagonal!}
+          g6 7.Qxg6+ {The h-pawn moved, so g6 is loose.}
+          Ke7 8.Nd5+ {Knight check that also hits f6 and c7.}` },
+      { id: "s-t-d5", ch: "Main line 4.Bg5", trap: true, name: "4...d5? Qh5+",
+        pgn: `1.d4 f5 2.e4 fxe4 3.Nc3 Nf6 4.Bg5 d5
+          5.Bxf6 exf6 6.Qh5+ g6 7.Qxd5 {Grab the loose d5 pawn.}
+          Qxd5 8.Nxd5 {Threat: Nxc7+ and Nxf6+.}` },
+      { id: "s-t-e5", ch: "Main line 4.Bg5", trap: true, name: "4...e5? The pin",
+        pgn: `1.d4 f5 2.e4 fxe4 3.Nc3 Nf6 4.Bg5 e5
+          5.dxe5 {The f6 knight is pinned to the queen!}
+          Ng4 6.Bxd8 {The knight moved. Free queen!}` },
+
+      { id: "s-t-3d5", ch: "Black's 3rd move", trap: true, name: "3...d5? Qh5+",
+        pgn: `1.d4 f5 2.e4 fxe4 3.Nc3 d5
+          4.Qh5+ {Check! The f-pawn is gone, so the king is open.}
+          g6 5.Qxd5 {Free pawn.}
+          Qxd5 6.Nxd5 {Threat: Nxc7+ fork!}` },
+      { id: "s-t-3e5", ch: "Black's 3rd move", trap: true, name: "3...e5? Qh5+",
+        pgn: `1.d4 f5 2.e4 fxe4 3.Nc3 e5
+          4.Qh5+ g6 5.Qxe5+ {Check, and the h8 rook is next.}
+          Qe7 6.Qxh8 {Free rook!}` },
+      { id: "s-3g6", ch: "Black's 3rd move", name: "3...g6",
+        pgn: `1.d4 f5 2.e4 fxe4 3.Nc3 g6 4.Nxe4 {Pawn back.}
+          Bg7 5.h4 {Same idea: the h-pawn hits the g6 wall.}` },
+      { id: "s-3e6", ch: "Black's 3rd move", name: "3...e6",
+        pgn: `1.d4 f5 2.e4 fxe4 3.Nc3 e6 4.Nxe4 {Pawn back.}
+          Nf6 5.Bd3 {Develop toward Black's king.}
+          Be7 6.Nf3 {Next: castle and Qe2.}` },
+      { id: "s-3c6", ch: "Black's 3rd move", name: "3...c6",
+        pgn: `1.d4 f5 2.e4 fxe4 3.Nc3 c6 4.Nxe4 d5
+          5.Ng5 {The knight eyes e6, f7 and h7.}
+          Nf6 6.Bd3 Bg4 7.N1f3 {Black's kingside is full of holes.}` },
+
+      { id: "s-d6x", ch: "Black says no", name: "2...d6",
+        pgn: `1.d4 f5 2.e4 d6 {Black won't take.}
+          3.exf5 {Then you take!}
+          Bxf5 4.Bd3 {Offer a trade.}
+          Bxd3 5.Qxd3 Nf6 6.Nf3 {Easy development, big center.}` },
+      { id: "s-e6x", ch: "Black says no", name: "2...e6",
+        pgn: `1.d4 f5 2.e4 e6 3.exf5 exf5 4.Bd3 {Aim at the f5 pawn.}
+          Nf6 5.Nf3 {Castle next.}` },
+      { id: "s-e5x", ch: "Black says no", name: "2...e5",
+        pgn: `1.d4 f5 2.e4 e5 {Black hits back.}
+          3.dxe5 fxe4 4.Nc3 {Hit e4.}
+          Nc6 5.Nxe4 {Pawn up with a great center.}` },
+      { id: "s-d5x", ch: "Black says no", name: "2...d5",
+        pgn: `1.d4 f5 2.e4 d5 3.exd5 Qxd5
+          4.Nc3 {Hit the queen with a knight.}
+          Qa5 5.Nf3 Nf6 6.Bc4 {Fast development. Black's queen wasted time.}` },
+      { id: "s-t-d5q", ch: "Black says no", trap: true, name: "2...d5 ... 4...Qxd4??",
+        pgn: `1.d4 f5 2.e4 d5 3.exd5 Qxd5 4.Nc3
+          Qxd4 {Black grabs a pawn...}
+          5.Qxd4 {...but nothing protected the queen. Free queen!}` },
+      { id: "s-nf6x", ch: "Black says no", name: "2...Nf6 3.e5 Nd5",
+        pgn: `1.d4 f5 2.e4 Nf6 3.e5 {Kick the knight!}
+          Nd5 4.c4 {Kick it again.}
+          Nb6 5.c5 Nd5 6.Nc3 Nxc3 7.bxc3 {Big center. Black's knight wasted moves.}` },
+      { id: "s-t-nf6", ch: "Black says no", trap: true, name: "2...Nf6 3.e5 Ne4? 4.f3",
+        pgn: `1.d4 f5 2.e4 Nf6 3.e5 Ne4
+          4.f3 {The knight has no safe squares!}
+          Ng5 5.Bxg5 {Free knight.}` },
+      { id: "s-t-g6x", ch: "Black says no", trap: true, name: "2...g6? Mate in 4",
+        pgn: `1.d4 f5 2.e4 g6 3.exf5 gxf5 {Big mistake!}
+          4.Qh5# {Checkmate!}` },
     ],
   },
 ];
