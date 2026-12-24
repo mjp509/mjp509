@@ -74,6 +74,42 @@
       "date": "2026-12-23T20:31:34Z",
       "metrics": [
         {
+          "key": "avg_viewers",
+          "label": "Avg viewers",
+          "higher": true,
+          "value": 11.0,
+          "baseline": 10.7,
+          "baseline_n": 3,
+          "delta_pct": 2.8,
+          "place": 2,
+          "of": 4,
+          "best": false
+        },
+        {
+          "key": "peak_viewers",
+          "label": "Peak viewers",
+          "higher": true,
+          "value": 19,
+          "baseline": 16.33,
+          "baseline_n": 3,
+          "delta_pct": 16.3,
+          "place": 2,
+          "of": 4,
+          "best": false
+        },
+        {
+          "key": "followers_gained",
+          "label": "Followers gained",
+          "higher": true,
+          "value": 2,
+          "baseline": 0,
+          "baseline_n": 1,
+          "delta_pct": null,
+          "place": 1,
+          "of": 2,
+          "best": true
+        },
+        {
           "key": "mpm",
           "label": "Messages / min",
           "higher": true,
@@ -120,6 +156,30 @@
           "place": 6,
           "of": 8,
           "best": false
+        },
+        {
+          "key": "engagement",
+          "label": "Chatters per viewer",
+          "higher": true,
+          "value": 1.73,
+          "baseline": 1.66,
+          "baseline_n": 3,
+          "delta_pct": 4.4,
+          "place": 2,
+          "of": 4,
+          "best": false
+        },
+        {
+          "key": "follow_rate",
+          "label": "Followers per 10h watched",
+          "higher": true,
+          "value": 0.55,
+          "baseline": 0.0,
+          "baseline_n": 1,
+          "delta_pct": null,
+          "place": 1,
+          "of": 2,
+          "best": true
         },
         {
           "key": "hours",
@@ -276,17 +336,17 @@
         "id": "2967057263",
         "date": "2026-12-23T20:31:34Z",
         "title": "🍔 succinctly searching for scyther 🍔 !showemote 🍔 spin da wheel 🍔",
-        "avg_viewers": null,
-        "peak_viewers": null,
-        "followers_gained": null,
+        "avg_viewers": 11.0,
+        "peak_viewers": 19,
+        "followers_gained": 2,
         "subs_change": null,
         "cat_top_pct": null,
         "mpm": 2.42,
         "chatters": 19,
         "new": 10,
         "return_rate": 47.4,
-        "engagement": null,
-        "follow_rate": null,
+        "engagement": 1.73,
+        "follow_rate": 0.55,
         "hours": 3.32
       }
     ],
@@ -1295,15 +1355,6 @@
     "advice": {
       "tips": [
         {
-          "tag": "Growth",
-          "weight": 90,
-          "basis": "your last stream vs your earlier average",
-          "title": "Average viewers are up 24%",
-          "detail": "12.3 recently vs 9.9 before.",
-          "tip": "Whatever changed recently is working: keep the same games, times and length while it lasts.",
-          "tab": "trends"
-        },
-        {
           "tag": "Community",
           "weight": 62,
           "basis": "chatters with 3+ streams who missed your last 3",
@@ -1311,6 +1362,15 @@
           "detail": "smokemmo, rdaniii and toraikazuchi chatted in several streams but none of your last 3.",
           "tip": "A quick shoutout or message can bring regulars back. They're also worth asking what changed.",
           "tab": "community"
+        },
+        {
+          "tag": "Growth",
+          "weight": 40,
+          "basis": "your last stream vs your earlier average",
+          "title": "Average viewers are steady at about 11.0",
+          "detail": "11.0 recently vs 10.7 before (+3%).",
+          "tip": "Steady is a good base. Change one thing at a time (game, start time or length) and watch this number to see what moves it.",
+          "tab": "trends"
         }
       ],
       "locked": [
@@ -1322,13 +1382,6 @@
           "unit": "streams recorded live"
         },
         {
-          "tag": "Timing",
-          "title": "Your best start time",
-          "have": 3,
-          "need": 4,
-          "unit": "streams with viewer data"
-        },
-        {
           "tag": "Games",
           "title": "Which game draws the biggest audience",
           "have": 1,
@@ -1338,7 +1391,7 @@
         {
           "tag": "Growth",
           "title": "Which stream converted viewers to followers best",
-          "have": 1,
+          "have": 2,
           "need": 3,
           "unit": "streams with follower data"
         }
@@ -4059,7 +4112,7 @@
       "this": {
         "streams": 3,
         "hours": 6.8,
-        "avg_viewers": 12.3,
+        "avg_viewers": 11.7,
         "peak_viewers": 22,
         "chatters": 32,
         "new_chatters": 19,
@@ -4237,7 +4290,14 @@
       "new": 10,
       "returning": 9,
       "hours": 3.32,
-      "return_rate": 47.4
+      "return_rate": 47.4,
+      "avg_viewers": 11.0,
+      "peak_viewers": 19,
+      "followers_gained": 2,
+      "viewer_hours": 36.5,
+      "manual": true,
+      "engagement": 1.73,
+      "follow_rate": 0.55
     }
   ],
   "games": [
@@ -4881,13 +4941,13 @@
         "messages": 32
       },
       {
-        "name": "flakonio",
-        "color": "#FF0000",
+        "name": "faiavt",
+        "color": "#8A2BE2",
         "messages": 5
       },
       {
-        "name": "faiavt",
-        "color": "#8A2BE2",
+        "name": "flakonio",
+        "color": "#FF0000",
         "messages": 5
       },
       {
@@ -4896,13 +4956,13 @@
         "messages": 2
       },
       {
-        "name": "tacocat66666",
-        "color": "#FFFFFF",
+        "name": "itss_bre",
+        "color": "#00FFCE",
         "messages": 1
       },
       {
-        "name": "itss_bre",
-        "color": "#00FFCE",
+        "name": "tacocat66666",
+        "color": "#FFFFFF",
         "messages": 1
       },
       {
