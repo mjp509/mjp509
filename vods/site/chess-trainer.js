@@ -11,27 +11,36 @@ S.lines = S.lines || {};
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
 const prog = id => S.lines[id] || (S.lines[id] = { seen: 0, clean: 0, streak: 0 });
 
-// Parse each line once: SAN, note and squares
-for (const r of REP) for (const l of r.lines) {
+// Parse each line once: SAN, note and squares. r.spots = every position where it's your move, once each (for Speed)
+const pos = g => g.fen().split(" ").slice(0, 4).join(" ");
+for (const r of REP) { r.spots = new Map();
+for (const l of r.lines) {
   const g = new Chess(), re = /\{([^}]*)\}|\d+\.+|([^\s{}]+)/g; let m;
   l.rep = r; l.plies = [];
   while ((m = re.exec(l.pgn))) {
     if (m[1] !== undefined) { const p = l.plies[l.plies.length - 1]; if (p) p.note = m[1].trim(); }
-    else if (m[2]) { const mv = g.move(m[2]); l.plies.push({ san: mv.san, from: mv.from, to: mv.to }); }
+    else if (m[2]) {
+      const k = pos(g), mv = g.move(m[2]);
+      if (mv.color === r.side && !r.spots.has(k)) r.spots.set(k, { l, i: l.plies.length });
+      l.plies.push({ san: mv.san, from: mv.from, to: mv.to });
+    }
   }
   l.mine = l.plies.filter((_, i) => (i % 2 === 0) === (r.side === "w")).length;
-}
+} }
 
 // ---------- state
 let rep = REP.find(r => r.id === location.hash.slice(1)) || REP.find(r => r.id === S.rep) || REP[0];
-let mode = S.mode === "practice" ? "practice" : "learn", sound = S.sound !== false;
+let mode = ["practice", "speed"].includes(S.mode) ? S.mode : "learn", sound = S.sound !== false;
 // Witty Alien's strength: how far it looks ahead, how messy its choices are, and how often it just plays anything
 const LEVELS = { 500: { depth: 0, q: 1, noise: 300, blunder: .3, blurb: "who drops pieces now and then" },
   1000: { depth: 1, q: 2, noise: 90, blunder: .08, blurb: "who plays okay but slips up" },
   1500: { depth: 2, q: 4, noise: 18, blunder: 0, blurb: "who won't hang pieces for free" } };
 let elo = LEVELS[S.elo] ? S.elo : 500;
 let line = null, game = new Chess(), ply = 0, phase = "idle", busy = false, timer = 0;
-let misses = 0, hints = 0, clean = true, done = 0, orient = rep.side;
+let misses = 0, hints = 0, clean = true, done = 0, orient = rep.side, quiz = null;
+const GOAL = 30, mastered = l => ((S.lines[l.id] || {}).streak || 0) >= 3;
+S.focus = S.focus || {};
+const inFocus = l => !S.focus[rep.id] || l.ch === S.focus[rep.id];
 let sel = null, targets = new Map(), hintSq = null, bookArrow = null, userArrows = [], marks = new Set(), feed = [], tip = null;
 
 // ---------- board
@@ -148,7 +157,7 @@ const moveSfx = m => sfx(game.inCheck() ? "check" : m.captured ? "capture" : "mo
 // ---------- input: drag, click, right-click arrows
 let drag = null, rStart = null;
 const userColor = () => line ? rep.side : "w";
-const canMove = () => !busy && (phase === "book" || phase === "bot") && game.turn() === userColor();
+const canMove = () => !busy && (phase === "book" || phase === "bot" || phase === "quiz") && game.turn() === userColor();
 function select(sq) {
   sel = sq; targets = new Map();
   if (sq) for (const m of game.moves({ square: sq, verbose: true })) targets.set(m.to, m);
@@ -216,8 +225,9 @@ function tryMove(cand, anim) {
     return;
   }
   const exp = line.plies[ply];
+  if (phase === "quiz") return quizMove(mv, exp, anim);
   if (cand.from === exp.from && cand.to === exp.to) {
-    const m = game.move(mv); ply++; done++;
+    const m = game.move(mv); ply++; done++; bump();
     after(m, anim); badge(m.to, "ok");
     bookArrow = null; hintSq = null;
     if (exp.note) feed.push({ mv: label(ply - 1, exp.san), txt: exp.note, you: true });
@@ -275,7 +285,7 @@ function giveHint(level, auto) {
 function finish() {
   phase = "done"; busy = false; tip = null; bookArrow = null; hintSq = null; paint();
   const p = prog(line.id); p.seen++;
-  if (mode === "practice") { if (clean) { p.clean++; p.streak = Math.min(p.streak + 1, 5); } else p.streak = 0; }
+  if (mode === "practice") { if (clean) { p.clean++; p.streak = Math.min(p.streak + 1, 5); if (p.streak === 3) confetti(); } else p.streak = 0; }
   save(); sfx("done"); lines(); reps(); progress();
   let msg;
   if (mode === "learn") msg = "Now play it from memory in Practice mode.";
@@ -289,7 +299,7 @@ function finish() {
 }
 
 function startLine(l) {
-  clearTimeout(timer);
+  clearTimeout(timer); stopClock(); quiz = null;
   line = l; game = new Chess(); ply = 0; phase = "book"; busy = false;
   misses = 0; hints = 0; clean = true; done = 0;
   sel = null; targets = new Map(); hintSq = null; bookArrow = null; userArrows = []; marks.clear(); feed = []; tip = null;
@@ -300,13 +310,98 @@ function startLine(l) {
 }
 
 function pickLine() {
-  const ls = rep.lines.filter(l => l !== line || rep.lines.length === 1).map(l => {
+  const pool = rep.lines.filter(inFocus);
+  const ls = pool.filter(l => l !== line || pool.length === 1).map((l, i) => {
     const p = S.lines[l.id] || {};
-    return [l, Math.min(p.streak || 0, 3) * 10 + (p.seen || 0) * .4 + Math.random() * 3];
+    return [l, Math.min(p.streak || 0, 3) * 10 + (p.seen || 0) * .4 + Math.random() * 1.5 + i * .1];
   });
   return ls.sort((a, b) => a[1] - b[1])[0][0];
 }
-const next = () => startLine(pickLine());
+const next = () => mode === "speed" ? startSpeed() : startLine(pickLine());
+
+// ---------- speed round: random positions from lines you've played, beat the clock, 3 lives
+const fresh = r => { const all = [...r.spots.values()].filter(s => inFocus(s.l)), seen = all.filter(s => (S.lines[s.l.id] || {}).seen); return seen.length >= 6 ? seen : all; };
+function startSpeed() {
+  clearTimeout(timer); stopClock();
+  quiz = { lives: 3, score: 0, combo: 0, recent: [] }; feed = []; actions([]);
+  quizNext();
+}
+function quizNext() {
+  const all = fresh(rep), pool = all.filter(s => !quiz.recent.includes(s));
+  const s = (pool.length ? pool : all)[Math.floor(Math.random() * (pool.length || all.length))];
+  quiz.recent = [s, ...quiz.recent].slice(0, Math.min(8, all.length - 1));
+  line = s.l; game = new Chess(); for (let k = 0; k < s.i; k++) game.move(line.plies[k].san);
+  ply = s.i; phase = "quiz"; busy = false; feed = [];
+  sel = null; targets = new Map(); hintSq = null; bookArrow = null; userArrows = []; marks.clear(); tip = null;
+  orient = rep.side; badge(null); coords(); render(false); moves(); lines(); players();
+  status("quiz", hud(), `${line.name}: find your move!`);
+  quiz.dur = Math.max(5000, 10000 - quiz.combo * 350); quiz.t0 = performance.now(); tick();
+}
+const hud = () => `${"❤️".repeat(quiz.lives)}${"🖤".repeat(3 - quiz.lives)}  ⭐ ${quiz.score}${quiz.combo > 1 ? `  🔥x${quiz.combo}` : ""}`;
+function tick() {
+  if (!quiz || phase !== "quiz") return;
+  const left = Math.max(0, quiz.dur - (performance.now() - quiz.t0));
+  $("bar").style.width = left / quiz.dur * 100 + "%"; $("bar").classList.toggle("low", left < 3000);
+  $("bar-t").textContent = (left / 1000).toFixed(1) + "s";
+  if (!left) return quizMiss("Too slow!");
+  quiz.raf = requestAnimationFrame(tick);
+}
+function stopClock() { if (quiz) cancelAnimationFrame(quiz.raf); $("bar").classList.remove("low"); }
+function quizMove(mv, exp, anim) {
+  stopClock();
+  const ok = mv.from === exp.from && mv.to === exp.to, m = game.move(mv);
+  after(m, anim, !ok); badge(m.to, ok ? "ok" : "bad");
+  if (!ok) { sfx("bad"); busy = true; timer = setTimeout(() => { game.undo(); badge(null); render(true); moves(); quizMiss("Not the book move."); }, 600); return; }
+  quiz.combo++; quiz.score += quiz.combo >= 5 ? 2 : 1; bump(); sfx("ok");
+  if (exp.note) feed.push({ mv: label(ply, exp.san), txt: exp.note, you: true });
+  status("ok", hud(), quiz.combo % 5 === 0 ? `${quiz.combo} in a row! Double points.` : "Nice!");
+  phase = "wait"; busy = true; timer = setTimeout(quizNext, 700);
+}
+function quizMiss(why) {
+  stopClock(); quiz.lives--; quiz.combo = 0; phase = "wait"; busy = true;
+  const exp = line.plies[ply];
+  bookArrow = exp; tip = { mv: label(ply, exp.san), txt: exp.note || "" }; paint();
+  sfx("bad"); status("bad", hud(), `${why} It was ${exp.san}.`);
+  timer = setTimeout(quiz.lives > 0 ? quizNext : quizOver, 2200);
+}
+function quizOver() {
+  phase = "done"; busy = false; bookArrow = null; tip = null; paint();
+  S.best = S.best || {}; const best = S.best[rep.id] || 0, rec = quiz.score > best;
+  if (rec) { S.best[rep.id] = quiz.score; save(); confetti(); }
+  sfx(rec ? "done" : "lose");
+  status("done", `Score: ${quiz.score}`, rec ? (best ? `New best! Old best was ${best}.` : "First score! Now beat it.") : `Your best: ${best}. So close, go again!`);
+  $("bar").style.width = "0"; $("bar-t").textContent = "";
+  actions([["Play again", startSpeed, 1], ["Practice lines", () => { setMode("practice"); startLine(pickLine()); }]]);
+  try { typeof track === "function" && track("chess_speed", { rep: rep.id, score: quiz.score }); } catch (e) {}
+}
+
+// ---------- daily goal and streak
+const dayKey = d => d.toLocaleDateString("en-CA");
+function dayUI() {
+  const D = S.day || {}, t = dayKey(new Date()), y = dayKey(new Date(Date.now() - 864e5));
+  const n = D.date === t ? D.n : 0, streak = D.last === t || D.last === y ? D.streak || 0 : 0;
+  $("day-s").textContent = streak ? `🔥 ${streak} day streak` : "🔥 Start a streak";
+  $("day-t").textContent = n >= GOAL ? `Today ${n} moves ✓` : `Today ${n}/${GOAL} moves`;
+  $("day-bar").style.width = Math.min(100, n / GOAL * 100) + "%";
+  $("day").classList.toggle("done", n >= GOAL);
+}
+function bump() {
+  const D = S.day || (S.day = {}), t = dayKey(new Date()), y = dayKey(new Date(Date.now() - 864e5));
+  if (D.date !== t) { D.date = t; D.n = 0; }
+  if (++D.n === GOAL) { D.streak = D.last === y ? (D.streak || 0) + 1 : D.last === t ? D.streak : 1; D.last = t; confetti(); }
+  save(); dayUI();
+}
+function confetti() {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const box = document.createElement("div"), C = ["#f47ee4", "#5dfc8d", "#ffaa00", "#3ab0ff", "#fff"];
+  box.className = "cx-confetti"; box.setAttribute("aria-hidden", "true");
+  for (let i = 0; i < 48; i++) {
+    const c = document.createElement("i");
+    c.style.cssText = `left:${Math.random() * 100}%;background:${C[i % 5]};animation-duration:${.9 + Math.random() * .9}s;animation-delay:${Math.random() * .25}s;--r:${Math.random() * 900 - 450}deg;--dx:${Math.random() * 160 - 80}px`;
+    box.append(c);
+  }
+  document.body.append(box); setTimeout(() => box.remove(), 2200);
+}
 
 // ---------- bot (plays it out after the book ends)
 const VAL = { p: 100, n: 320, b: 330, r: 500, q: 900, k: 0 };
@@ -397,7 +492,7 @@ function over() {
 // ---------- panel
 let stat = { k: "turn", t: "", s: "" };
 function status(k, t, s) { stat = { k, t, s }; coach(); }
-const ICON = { turn: "♟", ok: "✓", bad: "✗", learn: "👉", hint: "💡", done: "🏁", bot: "👽" };
+const ICON = { turn: "♟", ok: "✓", bad: "✗", learn: "👉", hint: "💡", done: "🏁", bot: "👽", quiz: "⚡" };
 function coach() {
   $("coach-ic").textContent = ICON[stat.k] || "♟";
   $("coach").className = "cx-coach k-" + stat.k;
@@ -441,25 +536,35 @@ function players() {
   $("cx-board").classList.toggle("flipped", orient !== rep.side);
 }
 function progress() {
+  if (phase === "quiz") return;
   const pct = line ? Math.round(done / line.mine * 100) : 0;
   $("bar").style.width = pct + "%";
   $("bar-t").textContent = line ? `${done} / ${line.mine} moves` : "";
 }
 const dotsFor = id => { const k = Math.min((S.lines[id] || {}).streak || 0, 3); return `<span class="cx-dots" title="${k >= 3 ? "Mastered" : k + " of 3 clean runs"}">${"●".repeat(k)}${"○".repeat(3 - k)}</span>`; };
 function lines() {
-  $("lines").innerHTML = rep.lines.map(l => `<li><button type="button" data-l="${l.id}" class="${l === line ? "on" : ""}">${escH(l.name)}${dotsFor(l.id)}</button></li>`).join("");
+  let h = "", ch;
+  for (const l of rep.lines) {
+    if (l.ch !== ch) { ch = l.ch; const ls = rep.lines.filter(x => x.ch === ch), on = S.focus[rep.id] === ch;
+      h += `<li class="cx-ch"><button type="button" data-ch="${escH(ch)}" aria-pressed="${on}" title="${on ? "Stop focusing" : "Only drill this chapter"}"><span>${on ? "🎯 " : ""}${escH(ch)}</span><small>${ls.filter(mastered).length}/${ls.length}</small></button></li>`; }
+    h += `<li><button type="button" data-l="${l.id}" class="${l === line && phase !== "quiz" ? "on" : ""}">${l.trap ? `<span class="cx-trap" title="Trap: they slip up, you win stuff">🪤</span>` : ""}${escH(l.name)}${dotsFor(l.id)}</button></li>`;
+  }
+  $("lines").innerHTML = h;
 }
 function reps() {
   $("reps").innerHTML = REP.map(r => {
-    const m = r.lines.filter(l => ((S.lines[l.id] || {}).streak || 0) >= 3).length;
+    const m = r.lines.filter(mastered).length;
     return `<button type="button" role="tab" data-r="${r.id}" aria-selected="${r === rep}" class="${r === rep ? "on" : ""}"><i class="cx-av ${r.side}k"></i><span><b>${escH(r.name)}</b><small>${r.side === "w" ? "White" : "Black"} · ${m}/${r.lines.length}</small></span></button>`;
   }).join("");
   $("rep-blurb").textContent = rep.blurb;
+  $("rules").innerHTML = (rep.rules || []).map(([e, t]) => `<li><i aria-hidden="true">${e}</i><span>${escH(t)}</span></li>`).join("");
+  $("best").textContent = (S.best || {})[rep.id] ? `⚡ Best ${S.best[rep.id]}` : "";
 }
 function setMode(m) {
   mode = m; S.mode = m; save();
   for (const b of document.querySelectorAll("#mode button")) b.setAttribute("aria-pressed", b.dataset.m === m);
-  $("hint").disabled = m === "learn";
+  $("hint").disabled = m !== "practice";
+  document.body.classList.toggle("cx-speed", m === "speed");
 }
 function setRep(r) {
   rep = r; S.rep = r.id; save();
@@ -468,10 +573,13 @@ function setRep(r) {
 }
 
 $("reps").addEventListener("click", e => { const b = e.target.closest("[data-r]"); if (b) setRep(REP.find(r => r.id === b.dataset.r)); });
-$("lines").addEventListener("click", e => { const b = e.target.closest("[data-l]"); if (b) startLine(rep.lines.find(l => l.id === b.dataset.l)); });
-$("mode").addEventListener("click", e => { const b = e.target.closest("[data-m]"); if (b && b.dataset.m !== mode) { setMode(b.dataset.m); startLine(line); } });
+$("lines").addEventListener("click", e => {
+  const c = e.target.closest("[data-ch]");
+  if (c) { S.focus[rep.id] = S.focus[rep.id] === c.dataset.ch ? "" : c.dataset.ch; save(); lines(); if (mode === "speed") startSpeed(); else if (line && !inFocus(line)) next(); return; }
+  const b = e.target.closest("[data-l]"); if (!b) return; if (mode === "speed") setMode("practice"); startLine(rep.lines.find(l => l.id === b.dataset.l)); });
+$("mode").addEventListener("click", e => { const b = e.target.closest("[data-m]"); if (b && b.dataset.m !== mode) { setMode(b.dataset.m); b.dataset.m === "speed" ? startSpeed() : startLine(line && phase !== "quiz" && phase !== "wait" ? line : pickLine()); } });
 $("hint").onclick = () => { if (phase === "book" && canMove()) giveHint(hintSq ? 2 : 1); };
-$("retry").onclick = () => startLine(line);
+$("retry").onclick = () => mode === "speed" ? startSpeed() : startLine(line);
 $("next").onclick = next;
 $("flip").onclick = () => { orient = orient === "w" ? "b" : "w"; coords(); pcs.classList.remove("anim"); for (const o of els) place(o.el, o.sq); badge(null); paint(); players(); };
 const snd = $("snd");
@@ -482,9 +590,9 @@ lvlUI();
 snd.onclick = () => { sound = !sound; S.sound = sound; save(); sndUI(); if (sound) { audio(); sfx("move"); } };
 addEventListener("keydown", e => {
   if ((e.target instanceof Element && e.target.closest("input,textarea,select,button")) || e.ctrlKey || e.metaKey || e.altKey) return;
-  if (e.key === "h") $("hint").click(); else if (e.key === "n") next(); else if (e.key === "r") startLine(line); else if (e.key === "f") $("flip").click();
+  if (e.key === "h") $("hint").click(); else if (e.key === "n") next(); else if (e.key === "r") $("retry").click(); else if (e.key === "f") $("flip").click();
 });
 addEventListener("hashchange", () => { const r = REP.find(r => r.id === location.hash.slice(1)); if (r && r !== rep) setRep(r); });
 
-sndUI(); setMode(mode); reps(); next();
+sndUI(); setMode(mode); reps(); dayUI(); next();
 })();

@@ -15,9 +15,7 @@ FIX = {"Kings": "King's", "Queens": "Queen's", "Birds": "Bird's", "Bird": "Bird'
 FAMILY_END = {"Defense", "Opening", "Game", "Gambit", "Attack", "System", "Countergambit"}
 NAMED = ("London System", "Staunton Gambit", "Caro-Kann Defense", "King's Indian Defense", "King's Indian Attack", "Bird's Opening")
 # The trainer's repertoires, spotted from the moves (what the trainer drills), not chess.com's opening name: id, name, side, family
-REP = [("london", "London System", "w", "London System"), ("staunton", "Staunton Gambit", "w", "Staunton Gambit"),
-       ("bird", "Bird's Opening", "w", "Bird's Opening"), ("caro", "Caro-Kann", "b", "Caro-Kann Defense"),
-       ("kid", "King's Indian", "b", "King's Indian Defense")]
+REP = [("caro", "Caro-Kann", "b", "Caro-Kann Defense"), ("staunton", "Staunton Gambit", "w", "Staunton Gambit")]
 
 # Games where the opponent allowed a repertoire and it wasn't played: id -> (test(me, moves), tip, plies to show)
 MISSED = {"staunton": (lambda me, m: me == "w" and m[:2] == ["d4", "f5"] and len(m) > 2 and m[2] != "e4",
@@ -56,20 +54,9 @@ def sans(pgn, n=16):
 
 
 def rep_of(me, m):
-    mine = m[0::2] if me == "w" else m[1::2]
     if me == "w":
-        if m[:1] == ["f4"]:
-            return "bird"
-        if m[:3] == ["d4", "f5", "e4"]:
-            return "staunton"
-        if m[:1] == ["d4"] and "Bf4" in mine[:4]:
-            return "london"
-    else:
-        if m[:2] == ["e4", "c6"] or ("e4" in m[0::2][:2] and mine[:2] == ["c6", "d5"]):
-            return "caro"
-        if m[:1] and m[0] != "e4" and {"g6", "Bg7", "d6"} <= set(mine[:6]):
-            return "kid"
-    return ""
+        return "staunton" if m[:3] == ["d4", "f5", "e4"] else ""
+    return "caro" if m[:2] == ["e4", "c6"] or ("e4" in m[0::2][:2] and m[1::2][:2] == ["c6", "d5"]) else ""
 
 
 def row(g, user):

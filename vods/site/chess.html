@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Opening Trainer · itsmotch</title>
-  <meta name="description" content="Drill chess openings move by move: London System, Staunton Gambit, Bird's Opening, Caro-Kann and King's Indian.">
+  <meta name="description" content="Drill the Caro-Kann and the Staunton Gambit move by move: short lines, traps, speed rounds and daily streaks.">
   <link rel="icon" id="favicon" href="https://unavatar.io/twitch/itsmotch">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="chess.css">
@@ -30,9 +30,11 @@
     </section>
     <aside class="cx-panel">
       <h1 class="cx-title">Opening Trainer <a class="cx-stats" href="chess-stats.html" title="itsmotch on chess.com">📈 My games</a></h1>
+      <div class="cx-day" id="day"><b id="day-s"></b><div class="cx-bar"><i id="day-bar"></i></div><span id="day-t"></span><span class="cx-best" id="best"></span></div>
       <div class="cx-reps" id="reps" role="tablist" aria-label="Opening"></div>
       <p class="cx-blurb" id="rep-blurb"></p>
-      <div class="cx-mode" id="mode" role="group" aria-label="Mode"><button type="button" data-m="learn" title="Arrows show every move">Learn</button><button type="button" data-m="practice" title="No arrows. Play it from memory">Practice</button></div>
+      <ol class="cx-rules" id="rules" aria-label="Big rules"></ol>
+      <div class="cx-mode" id="mode" role="group" aria-label="Mode"><button type="button" data-m="learn" title="Arrows show every move"><small>1</small> Learn</button><button type="button" data-m="practice" title="No arrows. Play it from memory. 3 clean runs = mastered"><small>2</small> Practice</button><button type="button" data-m="speed" title="Random positions, beat the clock, 3 lives"><small>3</small> ⚡ Speed</button></div>
       <div class="cx-coach" id="coach" aria-live="polite">
         <div class="cx-coach-h"><span class="cx-coach-ic" id="coach-ic" aria-hidden="true">♟</span><div><b id="coach-t"></b><small id="coach-s"></small></div></div>
         <ul class="cx-feed" id="coach-feed" hidden></ul>
@@ -47,8 +49,8 @@
         <button type="button" id="flip" class="ic" title="Flip board (F)" aria-label="Flip board">⇅</button>
         <button type="button" id="snd" class="ic" aria-label="Sound">🔊</button>
       </div>
-      <details class="cx-lines" open><summary>Lines <small>● = clean run · 3 to master</small></summary><ul id="lines"></ul></details>
-      <p class="cx-credit">Drag or click to move. Right-click to draw arrows. Progress saves in this browser. Pieces: staunty by sadsnake1 (CC BY-NC-SA 4.0). Rules: chess.js (BSD-2). · <a href="privacy.html">Privacy</a></p>
+      <details class="cx-lines" open><summary>Lines <small>● = clean run · 3 to master · tap a chapter to focus</small></summary><ul id="lines"></ul></details>
+      <p class="cx-credit">🪤 = trap line: they slip up, you win stuff. Drag or click to move. Right-click to draw arrows. Progress saves in this browser. Pieces: staunty by sadsnake1 (CC BY-NC-SA 4.0). Rules: chess.js (BSD-2). · <a href="privacy.html">Privacy</a></p>
     </aside>
   </main>
   <footer class="site-foot"></footer>
