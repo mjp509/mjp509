@@ -75,10 +75,11 @@
 (() => {
   const g = document.getElementById("glim");
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const right = Math.random() < .5;  // stays on one side so it never floats across the text
   const spot = () => {
     const w = innerWidth, h = innerHeight, col = 392, side = (w - col) / 2;
     if (side < 90) return [w - 64 - Math.random() * 30, h - 90 - Math.random() * 60];  // phone: hang out bottom right
-    const x = Math.random() < .5 ? 20 + Math.random() * (side - 100) : w - side + 36 + Math.random() * (side - 100);
+    const x = right ? w - side + 36 + Math.random() * (side - 100) : 20 + Math.random() * (side - 100);
     return [x, 80 + Math.random() * (h - 180)];
   };
   const move = () => { const [x, y] = spot(); g.style.transform = `translate(${x}px, ${y}px)`; };
