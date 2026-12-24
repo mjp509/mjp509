@@ -4881,13 +4881,13 @@
         "messages": 32
       },
       {
-        "name": "flakonio",
-        "color": "#FF0000",
+        "name": "faiavt",
+        "color": "#8A2BE2",
         "messages": 5
       },
       {
-        "name": "faiavt",
-        "color": "#8A2BE2",
+        "name": "flakonio",
+        "color": "#FF0000",
         "messages": 5
       },
       {
@@ -4901,13 +4901,13 @@
         "messages": 1
       },
       {
-        "name": "broncosrule07",
-        "color": "#0000FF",
+        "name": "itss_bre",
+        "color": "#00FFCE",
         "messages": 1
       },
       {
-        "name": "itss_bre",
-        "color": "#00FFCE",
+        "name": "broncosrule07",
+        "color": "#0000FF",
         "messages": 1
       }
     ],
