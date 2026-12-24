@@ -4,7 +4,7 @@
       "live_streams": 2,
       "linked": 2,
       "since": "2026-11-26T01:32:40Z",
-      "folded_until": "2026-12-24T05:51:01Z"
+      "folded_until": "2026-12-24T12:15:17Z"
     },
     "metrics": [
       {
@@ -1355,6 +1355,15 @@
     "advice": {
       "tips": [
         {
+          "tag": "Timing",
+          "weight": 68,
+          "basis": "95 hourly samples of PokeMMO",
+          "title": "Least crowded PokeMMO hours: [[slot:66]], [[slot:161]], [[slot:57]]",
+          "detail": "Those hours average 10.3 viewers per live channel vs 5.7 typically.",
+          "tip": "More viewers per channel means less competition for attention. Try a stream in one of those windows.",
+          "tab": "category"
+        },
+        {
           "tag": "Community",
           "weight": 62,
           "basis": "chatters with 3+ streams who missed your last 3",
@@ -1518,8 +1527,8 @@
       {
         "gid": "457975278",
         "game": "PokeMMO",
-        "slots_sampled": 70,
-        "samples": 93,
+        "slots_sampled": 71,
+        "samples": 95,
         "cells": [
           [
             0,
@@ -2082,11 +2091,11 @@
             4.0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            6.0,
+            27,
+            4.5,
+            3.5
           ],
           [
             0,
@@ -2110,11 +2119,11 @@
             2.5
           ],
           [
-            1,
-            10.0,
-            47,
-            4.7,
-            2.0
+            2,
+            9.5,
+            40,
+            4.26,
+            2.5
           ],
           [
             0,
@@ -2702,8 +2711,8 @@
       {
         "gid": "460316",
         "game": "Brawlhalla",
-        "slots_sampled": 6,
-        "samples": 6,
+        "slots_sampled": 8,
+        "samples": 8,
         "cells": [
           [
             0,
@@ -3266,11 +3275,11 @@
             0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            50.0,
+            481,
+            9.62,
+            2.0
           ],
           [
             0,
@@ -3294,11 +3303,11 @@
             0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            32.0,
+            361,
+            11.28,
+            2.0
           ],
           [
             0,
@@ -4941,19 +4950,24 @@
         "messages": 32
       },
       {
-        "name": "faiavt",
-        "color": "#8A2BE2",
+        "name": "flakonio",
+        "color": "#FF0000",
         "messages": 5
       },
       {
-        "name": "flakonio",
-        "color": "#FF0000",
+        "name": "faiavt",
+        "color": "#8A2BE2",
         "messages": 5
       },
       {
         "name": "MaiKen93",
         "color": "#0000FF",
         "messages": 2
+      },
+      {
+        "name": "broncosrule07",
+        "color": "#0000FF",
+        "messages": 1
       },
       {
         "name": "itss_bre",
@@ -4963,11 +4977,6 @@
       {
         "name": "tacocat66666",
         "color": "#FFFFFF",
-        "messages": 1
-      },
-      {
-        "name": "broncosrule07",
-        "color": "#0000FF",
         "messages": 1
       }
     ],
