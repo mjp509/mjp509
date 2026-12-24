@@ -37,7 +37,16 @@ jobs:
           SITE_URL: ${{ steps.pages.outputs.base_url }}
           GA_ID: ${{ vars.GA_ID }}
           GSC_VERIFY: ${{ vars.GSC_VERIFY }}
-      - run: cp -r itsmotch vods/site/me  # itsmotch.com, served by the Cloudflare worker
+      - name: itsmotch.com (served from /me/ by the Cloudflare worker)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GSC_VERIFY: ${{ vars.GSC_VERIFY }}
+        run: |
+          cp -r itsmotch vods/site/me
+          d=$(gh api "repos/$GITHUB_REPOSITORY/commits?path=itsmotch&per_page=1" --jq '.[0].commit.committer.date[:10]' || true)
+          printf '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>https://itsmotch.com/</loc>%s</url>\n</urlset>\n' "${d:+<lastmod>$d</lastmod>}" > vods/site/me/sitemap.xml
+          printf 'User-agent: *\nAllow: /\n\nSitemap: https://itsmotch.com/sitemap.xml\n' > vods/site/me/robots.txt
+          if [ -n "$GSC_VERIFY" ]; then sed -i "s|</head>|  <meta name=\"google-site-verification\" content=\"$GSC_VERIFY\">\n</head>|" vods/site/me/index.html; fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: vods/site
