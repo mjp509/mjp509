@@ -4,3 +4,13 @@ vods/site/favicon.png
 vods/site/sitemap.xml
 vods/site/robots.txt
 vods/site/game/
+
+# never commit secrets or local AI notes
+.env
+.env.*
+*.pem
+*.key
+.tokens.json
+CLAUDE.md
+CLAUDE.local.md
+.claude/

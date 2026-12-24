@@ -124,7 +124,7 @@ def fmt_time(s):
 def fmt_date(iso):
     from datetime import datetime
     try:
-        from zoneinfo import ZoneInfo  # streamer's local day, matching what viewers in Saskatoon see
+        from zoneinfo import ZoneInfo  # streamer's local day
         return datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(ZoneInfo(vodlib.cfg("time_zone", default="UTC"))).strftime("%b %-d, %Y")
     except ValueError:
         return ""
