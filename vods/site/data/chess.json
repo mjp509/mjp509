@@ -4,7 +4,7 @@
   "joined": 1583007169,
   "followers": 3,
   "league": "Bronze",
-  "updated": 1798071741,
+  "updated": 1798102358,
   "ratings": {
     "rapid": {
       "now": 237,
@@ -16,13 +16,13 @@
       "loss": 11
     },
     "blitz": {
-      "now": 181,
+      "now": 121,
       "best": 592,
       "best_t": 1583007902,
       "best_url": "https://www.chess.com/game/live/71196949097",
-      "win": 17,
-      "draw": 1,
-      "loss": 30
+      "win": 18,
+      "draw": 3,
+      "loss": 35
     },
     "puzzles": {
       "best": 1297
@@ -330,79 +330,67 @@
       [
         1797981721,
         181
+      ],
+      [
+        1798072180,
+        165
+      ],
+      [
+        1798072788,
+        149
+      ],
+      [
+        1798073279,
+        133
+      ],
+      [
+        1798073444,
+        148
+      ],
+      [
+        1798073974,
+        133
+      ],
+      [
+        1798074616,
+        122
+      ],
+      [
+        1798079729,
+        122
+      ],
+      [
+        1798080532,
+        121
       ]
     ]
   },
   "total": {
-    "g": 74,
-    "win": 26,
-    "draw": 7,
-    "loss": 41,
+    "g": 82,
+    "win": 27,
+    "draw": 9,
+    "loss": 46,
     "w": {
-      "win": 13,
-      "draw": 3,
-      "loss": 19
+      "win": 14,
+      "draw": 4,
+      "loss": 21
     },
     "b": {
       "win": 13,
-      "draw": 4,
-      "loss": 22
+      "draw": 5,
+      "loss": 25
     }
   },
   "reps": [
     {
-      "id": "london",
-      "name": "London System",
-      "side": "w",
-      "g": 6,
-      "win": 2,
-      "draw": 2,
-      "loss": 2,
-      "last": 1797652080
-    },
-    {
-      "id": "staunton",
-      "name": "Staunton Gambit",
-      "side": "w",
-      "g": 0,
-      "win": 0,
-      "draw": 0,
-      "loss": 0,
-      "last": 0,
-      "miss": 1,
-      "tip": "They played the Dutch (1...f5), so 2.e4 is the Staunton Gambit.",
-      "miss_wdl": {
-        "win": 1,
-        "draw": 0,
-        "loss": 0
-      },
-      "missed": [
-        {
-          "t": 1677464218,
-          "url": "https://www.chess.com/game/live/71203384904",
-          "mv": "1.d4 f5 2.Nf3"
-        }
-      ]
-    },
-    {
-      "id": "bird",
-      "name": "Bird's Opening",
-      "side": "w",
-      "g": 0,
-      "win": 0,
-      "draw": 0,
-      "loss": 0,
-      "last": 0
-    },
-    {
       "id": "caro",
       "name": "Caro-Kann",
       "side": "b",
-      "g": 6,
+      "g": 10,
       "win": 3,
-      "draw": 0,
-      "loss": 3,
-      "last": 1797981721,
+      "draw": 1,
+      "loss": 6,
+      "last": 1798080532,
       "miss": 23,
       "tip": "They opened 1.e4, so 1...c6 is the Caro-Kann.",
       "miss_wdl": {
@@ -429,31 +417,38 @@
       ]
     },
     {
-      "id": "kid",
-      "name": "King's Indian",
-      "side": "b",
+      "id": "staunton",
+      "name": "Staunton Gambit",
+      "side": "w",
       "g": 0,
       "win": 0,
       "draw": 0,
       "loss": 0,
-      "last": 0
+      "last": 0,
+      "miss": 1,
+      "tip": "They played the Dutch (1...f5), so 2.e4 is the Staunton Gambit.",
+      "miss_wdl": {
+        "win": 1,
+        "draw": 0,
+        "loss": 0
+      },
+      "missed": [
+        {
+          "t": 1677464218,
+          "url": "https://www.chess.com/game/live/71203384904",
+          "mv": "1.d4 f5 2.Nf3"
+        }
+      ]
     }
   ],
   "top": {
     "w": [
       {
         "name": "Queen's Pawn Opening",
-        "g": 8,
-        "win": 5,
-        "draw": 0,
-        "loss": 3
-      },
-      {
-        "name": "London System",
-        "g": 6,
-        "win": 2,
-        "draw": 2,
-        "loss": 2
+        "g": 15,
+        "win": 6,
+        "draw": 3,
+        "loss": 6
       },
       {
         "name": "King's Pawn Opening",
@@ -464,15 +459,15 @@
       },
       {
         "name": "Vienna Game",
-        "g": 3,
+        "g": 4,
         "win": 0,
         "draw": 0,
-        "loss": 3
+        "loss": 4
       },
       {
         "name": "Nimzowitsch Defense",
-        "g": 3,
-        "win": 2,
+        "g": 4,
+        "win": 3,
         "draw": 1,
         "loss": 0
       },
@@ -496,6 +491,13 @@
         "win": 0,
         "draw": 0,
         "loss": 1
+      },
+      {
+        "name": "Bishop's Opening",
+        "g": 1,
+        "win": 0,
+        "draw": 0,
+        "loss": 1
       }
     ],
     "b": [
@@ -508,10 +510,10 @@
       },
       {
         "name": "Caro-Kann Defense",
-        "g": 6,
+        "g": 10,
         "win": 3,
-        "draw": 0,
-        "loss": 3
+        "draw": 1,
+        "loss": 6
       },
       {
         "name": "Queen's Pawn Opening",
@@ -559,19 +561,20 @@
   },
   "ends": {
     "win": {
-      "resigned": 10,
+      "resigned": 11,
       "timeout": 10,
       "abandoned": 3,
       "checkmated": 3
     },
     "loss": {
-      "checkmated": 14,
+      "checkmated": 18,
       "timeout": 15,
-      "resigned": 12
+      "resigned": 13
     },
     "draw": {
       "stalemate": 5,
-      "timevsinsufficient": 2
+      "timevsinsufficient": 3,
+      "repetition": 1
     }
   },
   "streak": {
@@ -587,6 +590,126 @@
     "r": 437
   },
   "recent": [
+    {
+      "t": 1798080532,
+      "url": "https://www.chess.com/game/live/190614783224",
+      "tc": "blitz",
+      "me": "b",
+      "r": 121,
+      "opp": "sukhmeet55",
+      "or": 108,
+      "res": "draw",
+      "how": "timevsinsufficient",
+      "op": "Caro-Kann Defense",
+      "acc": 54.82,
+      "rep": "caro",
+      "clk": "5 min"
+    },
+    {
+      "t": 1798079729,
+      "url": "https://www.chess.com/game/live/190614197562",
+      "tc": "blitz",
+      "me": "w",
+      "r": 122,
+      "opp": "Duvanr",
+      "or": 132,
+      "res": "draw",
+      "how": "repetition",
+      "op": "Queen's Pawn Opening Blackmar Gambit",
+      "acc": 72.62,
+      "rep": "",
+      "clk": "5 min"
+    },
+    {
+      "t": 1798074616,
+      "url": "https://www.chess.com/game/live/190609681882",
+      "tc": "blitz",
+      "me": "b",
+      "r": 122,
+      "opp": "danirexdsd",
+      "or": 198,
+      "res": "loss",
+      "how": "checkmated",
+      "op": "Caro-Kann Defense",
+      "acc": 47.67,
+      "rep": "caro",
+      "clk": "3|2"
+    },
+    {
+      "t": 1798073974,
+      "url": "https://www.chess.com/game/live/190609127316",
+      "tc": "blitz",
+      "me": "b",
+      "r": 133,
+      "opp": "guhulikabeki",
+      "or": 144,
+      "res": "loss",
+      "how": "checkmated",
+      "op": "Caro-Kann Defense",
+      "acc": 59.87,
+      "rep": "caro",
+      "clk": "3|2"
+    },
+    {
+      "t": 1798073444,
+      "url": "https://www.chess.com/game/live/190609028378",
+      "tc": "blitz",
+      "me": "w",
+      "r": 148,
+      "opp": "lerielnnll",
+      "or": 137,
+      "res": "win",
+      "how": "resigned",
+      "op": "Nimzowitsch Defense Scandinavian Bogoljubov Variation",
+      "acc": 80.97,
+      "rep": "",
+      "clk": "3|2"
+    },
+    {
+      "t": 1798073279,
+      "url": "https://www.chess.com/game/live/190608609658",
+      "tc": "blitz",
+      "me": "b",
+      "r": 133,
+      "opp": "happy-playyee",
+      "or": 138,
+      "res": "loss",
+      "how": "resigned",
+      "op": "Caro-Kann Defense",
+      "acc": 69,
+      "rep": "caro",
+      "clk": "3|2"
+    },
+    {
+      "t": 1798072788,
+      "url": "https://www.chess.com/game/live/190608038160",
+      "tc": "blitz",
+      "me": "w",
+      "r": 149,
+      "opp": "FittingClone",
+      "or": 168,
+      "res": "loss",
+      "how": "checkmated",
+      "op": "Queen's Pawn Opening Chigorin Variation",
+      "acc": 60.35,
+      "rep": "",
+      "clk": "3|2"
+    },
+    {
+      "t": 1798072180,
+      "url": "https://www.chess.com/game/live/190607734810",
+      "tc": "blitz",
+      "me": "w",
+      "r": 165,
+      "opp": "JaydenIopez",
+      "or": 213,
+      "res": "loss",
+      "how": "checkmated",
+      "op": "Vienna Game Falkbeer Variation",
+      "acc": 37.48,
+      "rep": "",
+      "clk": "3|2"
+    },
     {
       "t": 1797981721,
       "url": "https://www.chess.com/game/live/190497825658",
@@ -629,7 +752,7 @@
       "how": "resigned",
       "op": "Queen's Pawn Opening Horwitz Defense",
       "acc": 63.42,
-      "rep": "london",
+      "rep": "",
       "clk": "3|2"
     },
     {
@@ -689,7 +812,7 @@
       "how": "checkmated",
       "op": "Queen's Pawn Opening Accelerated London System",
       "acc": 78.79,
-      "rep": "london",
+      "rep": "",
       "clk": "5 min"
     },
     {
@@ -764,126 +887,6 @@
       "how": "timeout",
       "op": "King's Pawn Opening King's Knight Variation",
       "acc": 50.74,
-      "rep": "",
-      "clk": "5 min"
-    },
-    {
-      "t": 1797090038,
-      "url": "https://www.chess.com/game/live/189436412054",
-      "tc": "blitz",
-      "me": "b",
-      "r": 170,
-      "opp": "omdeppp",
-      "or": 206,
-      "res": "loss",
-      "how": "checkmated",
-      "op": "Vienna Game",
-      "acc": 31.59,
-      "rep": "",
-      "clk": "5 min"
-    },
-    {
-      "t": 1797048739,
-      "url": "https://www.chess.com/game/live/189391364478",
-      "tc": "blitz",
-      "me": "w",
-      "r": 213,
-      "opp": "cinzyyy",
-      "or": 100,
-      "res": "win",
-      "how": "checkmated",
-      "op": "Nimzowitsch Defense",
-      "acc": 75.69,
-      "rep": "",
-      "clk": "5 min"
-    },
-    {
-      "t": 1797048276,
-      "url": "https://www.chess.com/game/live/189391003474",
-      "tc": "blitz",
-      "me": "b",
-      "r": 175,
-      "opp": "darkhorse575",
-      "or": 235,
-      "res": "loss",
-      "how": "resigned",
-      "op": "Bishop's Opening",
-      "acc": 57.11,
-      "rep": "",
-      "clk": "5 min"
-    },
-    {
-      "t": 1797047755,
-      "url": "https://www.chess.com/game/live/189390437294",
-      "tc": "blitz",
-      "me": "w",
-      "r": 225,
-      "opp": "ZestySurrealism",
-      "or": 157,
-      "res": "win",
-      "how": "timeout",
-      "op": "Caro-Kann Defense",
-      "acc": 72.65,
-      "rep": "",
-      "clk": "5 min"
-    },
-    {
-      "t": 1797047114,
-      "url": "https://www.chess.com/game/live/189390327740",
-      "tc": "blitz",
-      "me": "b",
-      "r": 166,
-      "opp": "N3k0d44",
-      "or": 100,
-      "res": "win",
-      "how": "resigned",
-      "op": "Bishop's Opening",
-      "acc": 78.28,
-      "rep": "",
-      "clk": "5 min"
-    },
-    {
-      "t": 1797046973,
-      "url": "https://www.chess.com/game/live/189390167414",
-      "tc": "blitz",
-      "me": "b",
-      "r": 100,
-      "opp": "kiel_champion",
-      "or": 137,
-      "res": "loss",
-      "how": "resigned",
-      "op": "Petrov's Defense Classical Variation",
-      "acc": 45.32,
-      "rep": "",
-      "clk": "5 min"
-    },
-    {
-      "t": 1797046785,
-      "url": "https://www.chess.com/game/live/189389820220",
-      "tc": "blitz",
-      "me": "w",
-      "r": 100,
-      "opp": "quinchasoz",
-      "or": 284,
-      "res": "loss",
-      "how": "resigned",
-      "op": "King's Pawn Opening Leonardis Variation",
-      "acc": 74.4,
-      "rep": "",
-      "clk": "5 min"
-    },
-    {
-      "t": 1677901522,
-      "url": "https://www.chess.com/game/live/71640103031",
-      "tc": "blitz",
-      "me": "w",
-      "r": 160,
-      "opp": "b-manboogie",
-      "or": 242,
-      "res": "loss",
-      "how": "timeout",
-      "op": "Queen's Pawn Opening Zukertort Chigorin Variation",
-      "acc": 65.87,
       "rep": "",
       "clk": "5 min"
     }

@@ -4,7 +4,7 @@
       "live_streams": 2,
       "linked": 2,
       "since": "2026-11-26T01:32:40Z",
-      "folded_until": "2026-12-20T17:58:46Z"
+      "folded_until": "2026-12-24T05:51:01Z"
     },
     "metrics": [
       {
@@ -1466,7 +1466,7 @@
         "gid": "457975278",
         "game": "PokeMMO",
         "slots_sampled": 70,
-        "samples": 91,
+        "samples": 93,
         "cells": [
           [
             0,
@@ -2001,18 +2001,18 @@
             0
           ],
           [
-            1,
-            20.0,
-            92,
-            4.6,
-            2.5
+            2,
+            16.5,
+            74,
+            4.52,
+            2.8
           ],
           [
-            1,
-            9.0,
-            50,
-            5.56,
-            3.0
+            2,
+            10.5,
+            54,
+            5.14,
+            2.5
           ],
           [
             0,
@@ -2649,8 +2649,8 @@
       {
         "gid": "460316",
         "game": "Brawlhalla",
-        "slots_sampled": 4,
-        "samples": 4,
+        "slots_sampled": 6,
+        "samples": 6,
         "cells": [
           [
             0,
@@ -3185,18 +3185,18 @@
             0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            82.0,
+            648,
+            7.9,
+            1.0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            75.0,
+            688,
+            9.17,
+            2.0
           ],
           [
             0,
@@ -4881,24 +4881,19 @@
         "messages": 32
       },
       {
-        "name": "faiavt",
-        "color": "#8A2BE2",
+        "name": "flakonio",
+        "color": "#FF0000",
         "messages": 5
       },
       {
-        "name": "flakonio",
-        "color": "#FF0000",
+        "name": "faiavt",
+        "color": "#8A2BE2",
         "messages": 5
       },
       {
         "name": "MaiKen93",
         "color": "#0000FF",
         "messages": 2
-      },
-      {
-        "name": "broncosrule07",
-        "color": "#0000FF",
-        "messages": 1
       },
       {
         "name": "tacocat66666",
@@ -4908,6 +4903,11 @@
       {
         "name": "itss_bre",
         "color": "#00FFCE",
+        "messages": 1
+      },
+      {
+        "name": "broncosrule07",
+        "color": "#0000FF",
         "messages": 1
       }
     ],
