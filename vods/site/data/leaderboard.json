@@ -2,11 +2,41 @@
   {
     "month": "2026-12",
     "emote": {
-      "id": "01FS5ZCFG0000500DPPCXJWCP8",
-      "name": "o7",
-      "uses": 8
+      "id": "01HQ5S4MW80008FKJ26EWGDFW9",
+      "name": "oh",
+      "uses": 11
     },
     "top": [
+      {
+        "name": "ApparentlyAustin",
+        "color": "#2AE700",
+        "messages": 135,
+        "emote": {
+          "src": "7",
+          "id": "01FP8VKKG8000EJT2EVEY3JR0Q",
+          "name": "burger"
+        }
+      },
+      {
+        "name": "zdammers03",
+        "color": "#5F9EA0",
+        "messages": 90,
+        "emote": {
+          "src": "7",
+          "id": "01FZ975PV8000B4AWRZNMVNEXN",
+          "name": "LOL"
+        }
+      },
+      {
+        "name": "colm",
+        "color": "#AECCE4",
+        "messages": 55,
+        "emote": {
+          "src": "7",
+          "id": "01H5ET82KR000B4C7M34K6ZCTK",
+          "name": "hot"
+        }
+      },
       {
         "name": "NightWind02",
         "color": "#00FF7F",
@@ -18,19 +48,19 @@
         }
       },
       {
-        "name": "ApparentlyAustin",
-        "color": "#2AE700",
-        "messages": 48,
+        "name": "niallruss",
+        "color": "",
+        "messages": 47,
         "emote": {
           "src": "7",
-          "id": "01FP8VKKG8000EJT2EVEY3JR0Q",
-          "name": "burger"
+          "id": "01HQ5S4MW80008FKJ26EWGDFW9",
+          "name": "oh"
         }
       },
       {
         "name": "DrexsteinA",
         "color": "#00FF7F",
-        "messages": 45,
+        "messages": 46,
         "emote": {
           "src": "7",
           "id": "01FF3R5C30000FF5VVCKV49G6J",
@@ -40,11 +70,31 @@
       {
         "name": "EwYouStink",
         "color": "#0000FF",
-        "messages": 33,
+        "messages": 35,
         "emote": {
           "src": "7",
           "id": "01GD0BSJMG000FR6FMGA73Z2C6",
           "name": "WIDEALERT"
+        }
+      },
+      {
+        "name": "TobyyJ",
+        "color": "#008000",
+        "messages": 29,
+        "emote": {
+          "src": "7",
+          "id": "01FZ975PV8000B4AWRZNMVNEXN",
+          "name": "LOL"
+        }
+      },
+      {
+        "name": "ohypers",
+        "color": "#0000FF",
+        "messages": 27,
+        "emote": {
+          "src": "7",
+          "id": "01KNG1KHCGM3QF9CN48827W9H1",
+          "name": "agafatSAJ"
         }
       },
       {
@@ -56,52 +106,6 @@
           "id": "01HQ5S4MW80008FKJ26EWGDFW9",
           "name": "oh"
         }
-      },
-      {
-        "name": "zdammers03",
-        "color": "#5F9EA0",
-        "messages": 22,
-        "emote": {
-          "src": "7",
-          "id": "01JM0AM4PT4VCWBF7YPAKP7VKQ",
-          "name": "agahi"
-        }
-      },
-      {
-        "name": "rogerrips",
-        "color": "#4FC3F7",
-        "messages": 20,
-        "emote": {
-          "src": "7",
-          "id": "01FS5ZCFG0000500DPPCXJWCP8",
-          "name": "o7"
-        }
-      },
-      {
-        "name": "KingCorbsy",
-        "color": "#FFFF00",
-        "messages": 18,
-        "emote": {
-          "src": "t",
-          "id": "425618",
-          "name": "LUL"
-        }
-      },
-      {
-        "name": "awdovah",
-        "color": "#0000FF",
-        "messages": 12,
-        "emote": {
-          "src": "t",
-          "id": "emotesv2_fafc35a31a234c49afa9f366cbc2832b",
-          "name": "LULRare"
-        }
-      },
-      {
-        "name": "akhimdfk",
-        "color": "",
-        "messages": 9,
-        "emote": null
       }
     ]
   },
