@@ -270,17 +270,24 @@ def youtube_uploads():
     """Recent uploads with title, publish time, length and privacy. Uses OAuth (sees unlisted) if set up."""
     env = lambda k: os.environ.get(k, "").strip()
     api = "https://www.googleapis.com/youtube/v3"
+    headers = None
     if env("YT_REFRESH_TOKEN"):
-        body = urllib.parse.urlencode({"client_id": env("YT_CLIENT_ID"), "client_secret": env("YT_CLIENT_SECRET"),
-                                       "refresh_token": env("YT_REFRESH_TOKEN"), "grant_type": "refresh_token"}).encode()
-        token = vodlib.get_json("https://oauth2.googleapis.com/token", data=body)["access_token"]
-        headers, auth = {"Authorization": f"Bearer {token}"}, ""
-        chans = vodlib.get_json(f"{api}/channels?part=snippet,contentDetails&mine=true", headers).get("items", [])
-        if not chans:
-            raise RuntimeError("signed-in Google account has no YouTube channel")
-        uploads = chans[0]["contentDetails"]["relatedPlaylists"]["uploads"]
-        print(f"YouTube sign-in OK: channel '{chans[0]['snippet']['title']}'")
-    else:
+        try:
+            body = urllib.parse.urlencode({"client_id": env("YT_CLIENT_ID"), "client_secret": env("YT_CLIENT_SECRET"),
+                                           "refresh_token": env("YT_REFRESH_TOKEN"), "grant_type": "refresh_token"}).encode()
+            token = vodlib.get_json("https://oauth2.googleapis.com/token", data=body)["access_token"]
+            headers, auth = {"Authorization": f"Bearer {token}"}, ""
+            chans = vodlib.get_json(f"{api}/channels?part=snippet,contentDetails&mine=true", headers).get("items", [])
+            if not chans:
+                raise RuntimeError("signed-in Google account has no YouTube channel")
+            uploads = chans[0]["contentDetails"]["relatedPlaylists"]["uploads"]
+            print(f"YouTube sign-in OK: channel '{chans[0]['snippet']['title']}'")
+        except RuntimeError as e:
+            if not (env("YOUTUBE_API_KEY") and env("YOUTUBE_CHANNEL_ID")):
+                raise
+            print(f"::warning::YouTube sign-in failed, using public uploads only (unlisted ones won't be found): {e}")
+            headers = None
+    if headers is None:
         m = re.search(r"UC[A-Za-z0-9_-]{22}", env("YOUTUBE_CHANNEL_ID"))
         if not m:
             raise RuntimeError("YOUTUBE_CHANNEL_ID should be the ID starting with UC (youtube.com/account_advanced)")
