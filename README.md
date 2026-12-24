@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="profile/avatar.gif" width="140" alt="itsmotch">
+
 # hey, i'm itsmotch
 
 i stream on twitch and build tools for my stream.
