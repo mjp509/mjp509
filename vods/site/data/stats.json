@@ -1308,7 +1308,7 @@
           "weight": 62,
           "basis": "chatters with 3+ streams who missed your last 3",
           "title": "4 regulars stopped showing up",
-          "detail": "rdaniii, smokemmo and toraikazuchi chatted in several streams but none of your last 3.",
+          "detail": "smokemmo, rdaniii and toraikazuchi chatted in several streams but none of your last 3.",
           "tip": "A quick shoutout or message can bring regulars back. They're also worth asking what changed.",
           "tab": "community"
         }
@@ -4384,14 +4384,14 @@
   ],
   "lapsed": [
     {
-      "name": "rdaniii",
-      "streams": 3,
-      "last": "2026-11-27T01:26:29Z"
-    },
-    {
       "name": "smokemmo",
       "streams": 3,
       "last": "2026-12-16T01:57:17Z"
+    },
+    {
+      "name": "rdaniii",
+      "streams": 3,
+      "last": "2026-11-27T01:26:29Z"
     },
     {
       "name": "toraikazuchi",
@@ -4896,6 +4896,11 @@
         "messages": 2
       },
       {
+        "name": "broncosrule07",
+        "color": "#0000FF",
+        "messages": 1
+      },
+      {
         "name": "tacocat66666",
         "color": "#FFFFFF",
         "messages": 1
@@ -4903,11 +4908,6 @@
       {
         "name": "itss_bre",
         "color": "#00FFCE",
-        "messages": 1
-      },
-      {
-        "name": "broncosrule07",
-        "color": "#0000FF",
         "messages": 1
       }
     ],
