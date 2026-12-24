@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: write  # wakes the live monitor
 
 concurrency: vod-data
 
@@ -72,3 +73,9 @@ jobs:
           git commit -m "Sync VODs" || exit 0
           git remote set-url origin "https://x-access-token:${PUSH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           git push
+
+      - name: Wake the live monitor
+        if: always() && steps.check.outputs.ok
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run monitor.yml --ref main -R "$GITHUB_REPOSITORY"
