@@ -29,7 +29,7 @@ def parse(ts):
 def user_counts(uid):
     """Followers and subscriber count via the broadcaster's own Twitch token. Empty dict if not set up."""
     refresh = os.environ.get("TWITCH_USER_REFRESH_TOKEN", "").strip()
-    if not refresh:
+    if not refresh or getattr(user_counts, "off", False):
         return {}
     cid, secret = os.environ["TWITCH_CLIENT_ID"].strip(), os.environ["TWITCH_CLIENT_SECRET"].strip()
     out = {}
@@ -39,6 +39,7 @@ def user_counts(uid):
         token = vodlib.get_json("https://id.twitch.tv/oauth2/token", data=body)["access_token"]
     except Exception as e:
         print(f"::warning::Twitch sign-in refresh failed (redo the Twitch sign-in if this keeps happening): {e}")
+        user_counts.off = True
         return out
     h = {"Client-ID": cid, "Authorization": f"Bearer {token}"}
     try:
@@ -125,8 +126,6 @@ def tick(helix, user, state):
             state["samples"].append({"ts": ts, "k": "land", "gid": gid, "game": g["name"], **scan(helix, gid)})
         state["last_land"] = ts
         print(f"Offline: sampled {len(games)} categories: {', '.join(g['name'] for _, g in games) or 'none yet'}")
-    else:
-        print("Offline: nothing to do this run")
 
     cutoff = (t - timedelta(days=KEEP_DAYS)).strftime(FMT)
     state["samples"] = [x for x in state["samples"] if x["ts"] >= cutoff]
@@ -134,10 +133,18 @@ def tick(helix, user, state):
     return bool(live)
 
 
+def watching():
+    """Inside the usual streaming hours (config watch_hours [from, to], local time)."""
+    from zoneinfo import ZoneInfo
+    a, b = (int(h) for h in vodlib.cfg("watch_hours", default=[13, 24]))
+    h = now().astimezone(ZoneInfo(vodlib.cfg("time_zone", default="UTC"))).hour
+    return a <= h < b if a < b else h >= a or h < b
+
+
 def main():
-    """Check once; while live, keep sampling every LIVE_EVERY seconds for up to --loop minutes.
-    If still live at the end, leave a marker so the workflow re-launches itself (GitHub's own
-    schedule runs hours late, so it can't be relied on to catch a stream)."""
+    """Check every LIVE_EVERY seconds for up to --loop minutes while live or in streaming hours.
+    Then leave a marker so the workflow re-launches itself (GitHub's own schedule only fires
+    a few times a day, so it can't be relied on to catch a stream)."""
     import sys
     import time
     loop = float(sys.argv[sys.argv.index("--loop") + 1]) if "--loop" in sys.argv else 0
@@ -151,15 +158,15 @@ def main():
     user = helix(f"users?login={sync.CHANNEL}")[0]
     end = time.time() + loop * 60
     live = tick(helix, user, state)
-    while live and time.time() + LIVE_EVERY < end:
+    while (live or watching()) and time.time() + LIVE_EVERY < end:
         time.sleep(LIVE_EVERY)
         try:
             live = tick(helix, user, state)
         except RuntimeError as e:  # a hiccup from Twitch shouldn't end the recording
             print(f"::warning::Twitch request failed, retrying next tick: {e}")
-    if live and loop:
+    if loop and (live or watching()):
         marker.write_text(now().strftime(FMT))
-        print("Still live: asking for another monitor run")
+        print("Still live: asking for another monitor run" if live else "Streaming hours: asking for another monitor run")
 
 
 if __name__ == "__main__":
