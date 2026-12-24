@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>motch</title>
+  <meta name="description" content="hey, i'm motch: larper, burger 🍔, twitch streamer and director of event technology. vods, stream tools, my tech stack and where to find me.">
+  <link rel="canonical" href="https://itsmotch.com/">
+  <meta property="og:title" content="motch">
+  <meta property="og:description" content="larper, burger 🍔, twitch streamer and director of event technology.">
+  <meta property="og:url" content="https://itsmotch.com/">
+  <meta property="og:image" content="https://itsmotch.com/avatar.webp">
+  <meta name="theme-color" content="#0b0a0b">
+  <link rel="icon" href="avatar.webp">
+  <link rel="preload" href="fonts/roboto-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="tabs" role="tablist">
+    <a href="#" role="tab" data-tab="home" aria-selected="true">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Home</a>
+    <a href="#music" role="tab" data-tab="music" aria-selected="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>Music</a>
+  </nav>
+
+  <main>
+    <header class="me">
+      <div class="pfp">
+        <img src="avatar.webp" alt="motch" width="64" height="64">
+        <i class="status" id="status" title="do not disturb"></i>
+      </div>
+      <div>
+        <h1>motch</h1>
+        <p class="handle">@itsmotch</p>
+      </div>
+    </header>
+    <p class="doing" id="doing" hidden></p>
+
+    <section id="home" role="tabpanel">
+      <p>hey! i'm motch, a larper and a burger 🍔. by day i'm a director of event technology, and by night i stream on
+        <a class="chip pk" href="https://twitch.tv/itsmotch">twitch</a> as itsmotch.</p>
+
+      <p>you'll catch me shiny hunting in
+        <a class="chip mt" href="https://vods.itsmotch.com/shinies.html">pokemmo</a>, grinding
+        <a class="chip pk" href="https://vods.itsmotch.com/osrs.html">osrs</a> and slowly getting better at
+        <a class="chip mt" href="https://vods.itsmotch.com/chess.html">chess</a>. every stream lives on my
+        <a class="chip pk" href="https://vods.itsmotch.com">vod site</a> with the full chat replay.</p>
+
+      <p>oh, and i'm the aga guy. it's all on the
+        <a class="chip mt aga" href="https://vods.itsmotch.com/aga.html"><img src="aga.webp" alt="" width="22" height="22">wall of aga</a>.</p>
+
+      <p>i build little tools for the stream with
+        <a class="chip pk" href="https://claude.ai">claude</a>, like a
+        <a class="chip mt" href="https://github.com/mjp509/channel-point-wheel">channel point wheel</a> where chat spins for vip or a timeout, and
+        <a class="chip pk" href="https://github.com/mjp509/showemote-local">showemote</a> so chat can pop images and sounds on screen. both are free to grab.</p>
+
+      <p class="stack-t">my tech stack, lol:</p>
+      <ul class="stack">
+        <li><i style="--i:url(icons/python.svg)"></i>python</li>
+        <li><i style="--i:url(icons/javascript.svg)"></i>javascript</li>
+        <li><i style="--i:url(icons/nodedotjs.svg)"></i>node.js</li>
+        <li><i style="--i:url(icons/express.svg)"></i>express</li>
+        <li><i style="--i:url(icons/html5.svg)"></i>html</li>
+        <li><i style="--i:url(icons/css.svg)"></i>css</li>
+        <li><i style="--i:url(icons/lua.svg)"></i>lua</li>
+        <li><i class="ps">&gt;_</i>powershell</li>
+        <li><i style="--i:url(icons/githubactions.svg)"></i>github actions</li>
+        <li><i style="--i:url(icons/cloudflareworkers.svg)"></i>cloudflare workers</li>
+        <li><i style="--i:url(icons/obsstudio.svg)"></i>obs</li>
+        <li><i style="--i:url(icons/claude.svg)"></i>claude</li>
+      </ul>
+
+      <p>wanna chat? hit me up on
+        <a class="chip mt" href="https://discord.com/users/134498559771803648">discord</a>, i'm
+        <button class="copy" id="copy" type="button" title="copy username">@motchers</button></p>
+
+      <p class="find">find me on
+        <a class="chip ic pk" href="https://twitch.tv/itsmotch" aria-label="twitch"><i style="--i:url(icons/twitch.svg)"></i></a>
+        <a class="chip ic mt" href="https://discord.com/users/134498559771803648" aria-label="discord"><i style="--i:url(icons/discord.svg)"></i></a>
+        <a class="chip ic pk" href="https://github.com/mjp509" aria-label="github"><i style="--i:url(icons/github.svg)"></i></a>
+        <a class="chip ic mt" href="https://www.chess.com/member/itsmotch" aria-label="chess.com"><i style="--i:url(icons/chessdotcom.svg)"></i></a>
+        <a class="chip ic pk" href="https://open.spotify.com/user/mpetras14" aria-label="spotify"><i style="--i:url(icons/spotify.svg)"></i></a>
+      </p>
+    </section>
+
+    <section id="music" role="tabpanel" hidden>
+      <div class="np" id="np" hidden>
+        <a id="np-art" target="_blank" rel="noopener"><img alt="" width="72" height="72"></a>
+        <div class="np-t">
+          <small><i style="--i:url(icons/spotify.svg)"></i>listening right now</small>
+          <a id="np-song" target="_blank" rel="noopener"></a>
+          <span id="np-artist"></span>
+          <div class="bar"><i id="np-bar"></i></div>
+          <div class="times"><span id="np-at"></span><span id="np-len"></span></div>
+        </div>
+      </div>
+      <p id="np-off">not listening to anything right now. when i am, it shows up here live.</p>
+      <p>see what i've been playing on
+        <a class="chip ic-l mt" href="https://open.spotify.com/user/mpetras14"><i style="--i:url(icons/spotify.svg)"></i>spotify</a></p>
+    </section>
+  </main>
+  <button class="glim" id="glim" type="button" aria-label="sparkle" title="hi, i'm glim"><i></i></button>
+  <script src="app.js" defer></script>
+</body>
+</html>

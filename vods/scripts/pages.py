@@ -148,13 +148,16 @@ def meta(title, desc, image, page_title=None):
             f'  <meta name="theme-color" content="#f47ee4">')
 
 
-def round_favicon(url):
+def round_favicon(url, path=None):
     try:
         import io
         import urllib.request
         from PIL import Image, ImageDraw
-        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "vod-site"}), timeout=30) as r:
-            img = Image.open(io.BytesIO(r.read())).convert("RGBA")
+        if path:
+            img = Image.open(path).convert("RGBA")
+        else:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "vod-site"}), timeout=30) as r:
+                img = Image.open(io.BytesIO(r.read())).convert("RGBA")
         size, big = 128, 512
         img = img.resize((big, big), Image.LANCZOS)
         mask = Image.new("L", (big, big), 0)
@@ -399,17 +402,21 @@ def page_meta(site, image):
     rewrite(META, tags)
 
 
+def own_avatar():
+    return next((f"img/{n}" for n in ("avatar.gif", "avatar.webp", "avatar.png") if (SITE / "img" / n).exists()), None)
+
+
 def bake_site_avatar():
     """Use the site's own avatar (site/img/avatar.gif, else avatar.webp) for the header logo instead of the Twitch picture."""
-    pick = next((f"img/{n}" for n in ("avatar.gif", "avatar.webp", "avatar.png") if (SITE / "img" / n).exists()), None)
+    pick = own_avatar()
     if not pick:
         return
     tag = '<img class="avatar" id="avatar" alt="">'
     rewrite(PAGES, lambda name, s: s.replace(tag, f'<img class="avatar" id="avatar" alt="itsmotch" src="{pick}" data-fixed>', 1))
 
 
-def bake_avatar(avatar):
-    fav = round_favicon(avatar)
+def bake_avatar(avatar, path=None):
+    fav = round_favicon(avatar, path)
     rewrite(PAGES, lambda name, s: s.replace('id="favicon" href="https://unavatar.io/twitch/itsmotch"', f'id="favicon" href="{fav}"')
             .replace("https://unavatar.io/twitch/itsmotch", avatar))
 
@@ -422,13 +429,16 @@ def main():
     vodlib.save(vodlib.DATA / "site.json", {"channel": vodlib.cfg("channel", "TWITCH_CHANNEL", "itsmotch").lower(),
                                            "discord_id": vodlib.cfg("discord_id")})
     channel = vodlib.load(vodlib.DATA / "channel.json", {})
-    if channel.get("avatar"):
-        bake_avatar(channel["avatar"])
-    bake_site_avatar()
     site = (os.environ.get("SITE_URL", "") or vodlib.cfg("site_url")).rstrip("/")
     if site.startswith("http://"):  # Pages reports http even with Enforce HTTPS on
         site = "https://" + site[len("http://"):]
-    page_meta(site, channel.get("avatar") or (f"{site}/img/avatar.webp" if site else ""))
+    own = own_avatar()  # the site's own picture wins over the Twitch one for the favicon and link previews too
+    if own and site:
+        channel["avatar"] = f"{site}/{own}"
+    if channel.get("avatar"):
+        bake_avatar(channel["avatar"], SITE / own if own else None)
+    bake_site_avatar()
+    page_meta(site, channel.get("avatar") or "")
     template = (SITE / "vod.html").read_text(encoding="utf-8")
     vods = vodlib.load(vodlib.VODS, [])
     moments = vodlib.load(vodlib.DATA / "moments.json", None) or vodlib.load(vodlib.DATA / "stats.json", {}).get("moments", {})
