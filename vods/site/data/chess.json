@@ -4,14 +4,14 @@
   "joined": 1583007169,
   "followers": 3,
   "league": "Bronze",
-  "updated": 1798206468,
+  "updated": 1798228236,
   "ratings": {
     "rapid": {
-      "now": 237,
+      "now": 347,
       "best": 349,
       "best_t": 1677390248,
-      "best_url": "https://www.chess.com/game/live/71188428123",
-      "win": 9,
+      "best_url": "https://www.chess.com/game/live/190791218858",
+      "win": 10,
       "draw": 6,
       "loss": 11
     },
@@ -136,6 +136,10 @@
       [
         1677557036,
         237
+      ],
+      [
+        1798224305,
+        347
       ]
     ],
     "blitz": [
@@ -366,12 +370,12 @@
     ]
   },
   "total": {
-    "g": 82,
-    "win": 27,
+    "g": 83,
+    "win": 28,
     "draw": 9,
     "loss": 46,
     "w": {
-      "win": 14,
+      "win": 15,
       "draw": 4,
       "loss": 21
     },
@@ -445,8 +449,8 @@
     "w": [
       {
         "name": "Queen's Pawn Opening",
-        "g": 15,
-        "win": 6,
+        "g": 16,
+        "win": 7,
         "draw": 3,
         "loss": 6
       },
@@ -563,7 +567,7 @@
     "win": {
       "resigned": 11,
       "timeout": 10,
-      "abandoned": 3,
+      "abandoned": 4,
       "checkmated": 3
     },
     "loss": {
@@ -579,7 +583,7 @@
   },
   "streak": {
     "best": 3,
-    "now": 0
+    "now": 1
   },
   "best_win": {
     "t": 1677458567,
@@ -590,6 +594,21 @@
     "r": 437
   },
   "recent": [
+    {
+      "t": 1798224305,
+      "url": "https://www.chess.com/game/live/190791218858",
+      "tc": "rapid",
+      "me": "w",
+      "r": 347,
+      "opp": "RustamovFirdavs8",
+      "or": 249,
+      "res": "win",
+      "how": "abandoned",
+      "op": "Queen's Pawn Opening Blackmar Gambit",
+      "acc": 43.57,
+      "rep": "",
+      "clk": "10 min"
+    },
     {
       "t": 1798080532,
       "url": "https://www.chess.com/game/live/190614783224",
@@ -872,21 +891,6 @@
       "how": "abandoned",
       "op": "Petrov's Defense",
       "acc": 64.97,
-      "rep": "",
-      "clk": "5 min"
-    },
-    {
-      "t": 1797090625,
-      "url": "https://www.chess.com/game/live/189437043974",
-      "tc": "blitz",
-      "me": "w",
-      "r": 134,
-      "opp": "mouhssinlamine",
-      "or": 187,
-      "res": "loss",
-      "how": "timeout",
-      "op": "King's Pawn Opening King's Knight Variation",
-      "acc": 50.74,
       "rep": "",
       "clk": "5 min"
     }

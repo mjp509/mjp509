@@ -1319,6 +1319,22 @@
         "eco": "https://www.chess.com/openings/Caro-Kann-Defense",
         "acc": 54.82,
         "mv": "e4 c6 Qg4 d5 Qf4 Be6 exd5 cxd5 Qa4+ Qd7 Qd4 Nc6 Qc5 Qd6 Qe3 Bf5"
+      },
+      {
+        "t": 1798224305,
+        "url": "https://www.chess.com/game/live/190791218858",
+        "tc": "rapid",
+        "clk": "600",
+        "rated": true,
+        "me": "w",
+        "r": 347,
+        "opp": "RustamovFirdavs8",
+        "or": 249,
+        "res": "win",
+        "how": "abandoned",
+        "eco": "https://www.chess.com/openings/Queens-Pawn-Opening-Blackmar-Gambit",
+        "acc": 43.57,
+        "mv": "d4 d5 e4 e5 Nc3 exd4 Nge2 dxc3 Nxc3 Bb4 a3 Bc5 Nxd5 Qd6 e5 Qxe5+"
       }
     ]
   }
