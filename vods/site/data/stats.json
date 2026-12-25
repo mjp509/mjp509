@@ -4,7 +4,7 @@
       "live_streams": 3,
       "linked": 3,
       "since": "2026-11-26T01:32:40Z",
-      "folded_until": "2026-12-25T05:21:03Z"
+      "folded_until": "2026-12-25T10:53:24Z"
     },
     "metrics": [
       {
@@ -2295,7 +2295,7 @@
         {
           "tag": "Timing",
           "weight": 68,
-          "basis": "102 hourly samples of PokeMMO",
+          "basis": "103 hourly samples of PokeMMO",
           "title": "Least crowded PokeMMO hours: [[slot:95]], [[slot:66]], [[slot:161]]",
           "detail": "Those hours average 11.7 viewers per live channel vs 5.9 typically.",
           "tip": "More viewers per channel means less competition for attention. Try a stream in one of those windows.",
@@ -2474,8 +2474,8 @@
       {
         "gid": "457975278",
         "game": "PokeMMO",
-        "slots_sampled": 75,
-        "samples": 102,
+        "slots_sampled": 76,
+        "samples": 103,
         "cells": [
           [
             0,
@@ -3220,11 +3220,11 @@
             0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            13.0,
+            121,
+            9.31,
+            2.0
           ],
           [
             0,
@@ -3658,8 +3658,8 @@
       {
         "gid": "460316",
         "game": "Brawlhalla",
-        "slots_sampled": 15,
-        "samples": 15,
+        "slots_sampled": 16,
+        "samples": 16,
         "cells": [
           [
             0,
@@ -4404,11 +4404,11 @@
             0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            37.0,
+            410,
+            11.08,
+            2.0
           ],
           [
             0,
@@ -5898,13 +5898,13 @@
     "first_stream": false,
     "first_time": [
       {
-        "name": "Gary_mmo",
-        "color": "#00FFE2",
+        "name": "Zehn_x",
+        "color": "#00FF7F",
         "messages": 6
       },
       {
-        "name": "Zehn_x",
-        "color": "#00FF7F",
+        "name": "Gary_mmo",
+        "color": "#00FFE2",
         "messages": 6
       },
       {
