@@ -4,23 +4,33 @@
     "emote": {
       "id": "01HQ5S4MW80008FKJ26EWGDFW9",
       "name": "oh",
-      "uses": 11
+      "uses": 13
     },
     "top": [
       {
         "name": "ApparentlyAustin",
         "color": "#2AE700",
-        "messages": 135,
+        "messages": 165,
         "emote": {
           "src": "7",
-          "id": "01FP8VKKG8000EJT2EVEY3JR0Q",
-          "name": "burger"
+          "id": "01G66JT3C8000DDC9V23YM6H0H",
+          "name": "yo"
         }
       },
       {
         "name": "zdammers03",
         "color": "#5F9EA0",
         "messages": 90,
+        "emote": {
+          "src": "7",
+          "id": "01FZ975PV8000B4AWRZNMVNEXN",
+          "name": "LOL"
+        }
+      },
+      {
+        "name": "TobyyJ",
+        "color": "#008000",
+        "messages": 88,
         "emote": {
           "src": "7",
           "id": "01FZ975PV8000B4AWRZNMVNEXN",
@@ -68,23 +78,23 @@
         }
       },
       {
-        "name": "EwYouStink",
-        "color": "#0000FF",
-        "messages": 35,
-        "emote": {
-          "src": "7",
-          "id": "01GD0BSJMG000FR6FMGA73Z2C6",
-          "name": "WIDEALERT"
-        }
-      },
-      {
-        "name": "TobyyJ",
-        "color": "#008000",
-        "messages": 29,
+        "name": "mystoline",
+        "color": "#8A2BE2",
+        "messages": 40,
         "emote": {
           "src": "7",
           "id": "01FZ975PV8000B4AWRZNMVNEXN",
           "name": "LOL"
+        }
+      },
+      {
+        "name": "EwYouStink",
+        "color": "#0000FF",
+        "messages": 36,
+        "emote": {
+          "src": "7",
+          "id": "01GD0BSJMG000FR6FMGA73Z2C6",
+          "name": "WIDEALERT"
         }
       },
       {
@@ -95,16 +105,6 @@
           "src": "7",
           "id": "01KNG1KHCGM3QF9CN48827W9H1",
           "name": "agafatSAJ"
-        }
-      },
-      {
-        "name": "oohsoo_",
-        "color": "#FF0000",
-        "messages": 22,
-        "emote": {
-          "src": "7",
-          "id": "01HQ5S4MW80008FKJ26EWGDFW9",
-          "name": "oh"
         }
       }
     ]

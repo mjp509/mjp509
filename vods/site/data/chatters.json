@@ -1,19 +1,19 @@
 {
-  "streams": 9,
+  "streams": 10,
   "badges": [
     {
       "id": "og",
       "emoji": "🌱",
       "name": "Day one",
       "how": "Chatted in the very first saved stream",
-      "pct": 27
+      "pct": 25
     },
     {
       "id": "regular",
       "emoji": "🍔",
       "name": "Regular",
       "how": "Chatted in 3 streams",
-      "pct": 19
+      "pct": 23
     },
     {
       "id": "loyal",
@@ -48,7 +48,7 @@
       "emoji": "🗣️",
       "name": "Chatterbox",
       "how": "Sent 100 messages",
-      "pct": 7
+      "pct": 8
     },
     {
       "id": "novelist",
@@ -62,21 +62,21 @@
       "emoji": "😂",
       "name": "Emote enjoyer",
       "how": "Used 50 emotes",
-      "pct": 7
+      "pct": 10
     },
     {
       "id": "podium",
       "emoji": "🏆",
       "name": "Podium",
       "how": "Finished top 3 in a monthly highscore",
-      "pct": 9
+      "pct": 8
     },
     {
       "id": "bluemoon",
       "emoji": "🌙",
       "name": "Blue moon",
       "how": "Caught an off-schedule stream",
-      "pct": 72
+      "pct": 68
     },
     {
       "id": "nightowl",
@@ -92,7 +92,7 @@
       "c": "#00FF7F",
       "m": 90,
       "s": 5,
-      "streak": 1,
+      "streak": 0,
       "best": 2,
       "e": 57,
       "fav": {
@@ -139,11 +139,11 @@
     "ewyoustink": {
       "n": "EwYouStink",
       "c": "#0000FF",
-      "m": 208,
-      "s": 8,
-      "streak": 1,
+      "m": 209,
+      "s": 9,
+      "streak": 2,
       "best": 7,
-      "e": 120,
+      "e": 122,
       "fav": {
         "src": "7",
         "id": "01HMBMJPV0000D32KQCYBK4S1D",
@@ -155,8 +155,12 @@
         "t": 796,
         "text": "EwYouStink subscribed at Tier 1. They've subscribed for 19 months, currently on a 19 month streak! aga"
       },
-      "last": "2967057263",
+      "last": "2968116829",
       "recent": [
+        [
+          "2968116829",
+          1
+        ],
         [
           "2967057263",
           2
@@ -184,10 +188,6 @@
         [
           "2934630921",
           10
-        ],
-        [
-          "2927241555",
-          41
         ]
       ],
       "b": [
@@ -236,15 +236,15 @@
     "smokemmo": {
       "n": "smokemmo",
       "c": "#2E8B57",
-      "m": 27,
-      "s": 3,
-      "streak": 0,
+      "m": 48,
+      "s": 4,
+      "streak": 1,
       "best": 1,
-      "e": 7,
+      "e": 67,
       "fav": {
         "src": "7",
-        "id": "01KJ1K7SM3J0R0DM8HDRH5FKPQ",
-        "name": "agaFat"
+        "id": "01JNCMMSMK7WZ48ACN0YYFGSCR",
+        "name": "dansi"
       },
       "first": {
         "vod": "2927241555",
@@ -252,8 +252,12 @@
         "t": 1076,
         "text": "itsmot17GlorpAga"
       },
-      "last": "2960000588",
+      "last": "2968116829",
       "recent": [
+        [
+          "2968116829",
+          21
+        ],
         [
           "2960000588",
           1
@@ -270,6 +274,7 @@
       "b": [
         "og",
         "regular",
+        "emotes",
         "bluemoon"
       ]
     },
@@ -306,11 +311,11 @@
     "cokeknife": {
       "n": "cokeknife",
       "c": "#FF0000",
-      "m": 23,
-      "s": 2,
-      "streak": 0,
+      "m": 29,
+      "s": 3,
+      "streak": 1,
       "best": 1,
-      "e": 6,
+      "e": 8,
       "fav": {
         "src": "7",
         "id": "01K1H21551TDJR6T24J6X1CWD6",
@@ -322,8 +327,12 @@
         "t": 2209,
         "text": "the money changed u"
       },
-      "last": "2941856838",
+      "last": "2968116829",
       "recent": [
+        [
+          "2968116829",
+          6
+        ],
         [
           "2941856838",
           1
@@ -334,7 +343,8 @@
         ]
       ],
       "b": [
-        "og"
+        "og",
+        "regular"
       ]
     },
     "zdammers03": {
@@ -342,7 +352,7 @@
       "c": "#5F9EA0",
       "m": 124,
       "s": 5,
-      "streak": 1,
+      "streak": 0,
       "best": 2,
       "e": 34,
       "fav": {
@@ -477,11 +487,11 @@
     "huntressclairice": {
       "n": "HuntressClairice",
       "c": "#FF69B4",
-      "m": 8,
-      "s": 3,
-      "streak": 1,
-      "best": 1,
-      "e": 2,
+      "m": 14,
+      "s": 4,
+      "streak": 2,
+      "best": 2,
+      "e": 3,
       "fav": {
         "src": "t",
         "id": "555555584",
@@ -493,8 +503,12 @@
         "t": 6432,
         "text": "<3"
       },
-      "last": "2967057263",
+      "last": "2968116829",
       "recent": [
+        [
+          "2968116829",
+          6
+        ],
         [
           "2967057263",
           2
@@ -761,7 +775,7 @@
       "c": "",
       "m": 17,
       "s": 2,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 7,
       "fav": {
@@ -793,11 +807,11 @@
     "toraikazuchi": {
       "n": "ToraiKazuchi",
       "c": "#FF0000",
-      "m": 15,
-      "s": 3,
-      "streak": 0,
+      "m": 19,
+      "s": 4,
+      "streak": 1,
       "best": 1,
-      "e": 6,
+      "e": 7,
       "fav": {
         "src": "7",
         "id": "01F5VW2TKR0003RCV2Z6JBHCST",
@@ -809,8 +823,12 @@
         "t": 651,
         "text": "catKISS"
       },
-      "last": "2960000588",
+      "last": "2968116829",
       "recent": [
+        [
+          "2968116829",
+          4
+        ],
         [
           "2960000588",
           8
@@ -832,15 +850,15 @@
     "apparentlyaustin": {
       "n": "ApparentlyAustin",
       "c": "#2AE700",
-      "m": 211,
-      "s": 5,
-      "streak": 1,
+      "m": 251,
+      "s": 6,
+      "streak": 2,
       "best": 2,
-      "e": 76,
+      "e": 84,
       "fav": {
         "src": "7",
-        "id": "01FP8VKKG8000EJT2EVEY3JR0Q",
-        "name": "burger"
+        "id": "01G66JT3C8000DDC9V23YM6H0H",
+        "name": "yo"
       },
       "first": {
         "vod": "2934630921",
@@ -848,8 +866,12 @@
         "t": 1189,
         "text": "676 roselia"
       },
-      "last": "2967057263",
+      "last": "2968116829",
       "recent": [
+        [
+          "2968116829",
+          40
+        ],
         [
           "2967057263",
           132
@@ -883,9 +905,9 @@
     "piinguh": {
       "n": "piinguh",
       "c": "#8A2BE2",
-      "m": 230,
-      "s": 6,
-      "streak": 1,
+      "m": 231,
+      "s": 7,
+      "streak": 2,
       "best": 4,
       "e": 64,
       "fav": {
@@ -899,8 +921,12 @@
         "t": 1571,
         "text": "well well well"
       },
-      "last": "2967057263",
+      "last": "2968116829",
       "recent": [
+        [
+          "2968116829",
+          1
+        ],
         [
           "2967057263",
           10
@@ -1211,9 +1237,9 @@
     "archerkaidono": {
       "n": "ArcherKaiDono",
       "c": "#008000",
-      "m": 5,
-      "s": 2,
-      "streak": 0,
+      "m": 6,
+      "s": 3,
+      "streak": 1,
       "best": 2,
       "e": 1,
       "fav": {
@@ -1227,8 +1253,12 @@
         "t": 2408,
         "text": "perfect"
       },
-      "last": "2940922425",
+      "last": "2968116829",
       "recent": [
+        [
+          "2968116829",
+          1
+        ],
         [
           "2940922425",
           1
@@ -1239,6 +1269,7 @@
         ]
       ],
       "b": [
+        "regular",
         "bluemoon"
       ]
     },
@@ -1395,15 +1426,15 @@
     "mystoline": {
       "n": "mystoline",
       "c": "#8A2BE2",
-      "m": 44,
-      "s": 4,
-      "streak": 3,
-      "best": 3,
-      "e": 17,
+      "m": 87,
+      "s": 5,
+      "streak": 4,
+      "best": 4,
+      "e": 83,
       "fav": {
         "src": "7",
-        "id": "01GA4TYKW0000EN50T4AGZ0CK8",
-        "name": "lebronJAM"
+        "id": "01JGY2RBMGF6CBQ4SQVWQT5PYY",
+        "name": "agabye"
       },
       "first": {
         "vod": "2940922425",
@@ -1411,8 +1442,12 @@
         "t": 487,
         "text": "aga"
       },
-      "last": "2967057263",
+      "last": "2968116829",
       "recent": [
+        [
+          "2968116829",
+          43
+        ],
         [
           "2967057263",
           7
@@ -1433,6 +1468,7 @@
       "b": [
         "regular",
         "streak3",
+        "emotes",
         "bluemoon"
       ]
     },
@@ -1469,15 +1505,15 @@
     "timmy2tapperlive": {
       "n": "Timmy2TapperLive",
       "c": "#0000FF",
-      "m": 23,
-      "s": 2,
-      "streak": 1,
-      "best": 1,
-      "e": 5,
+      "m": 35,
+      "s": 3,
+      "streak": 2,
+      "best": 2,
+      "e": 9,
       "fav": {
         "src": "7",
-        "id": "01JD7VGHTP5DRXPDK11N5HRWX4",
-        "name": "bitch"
+        "id": "01J0H52EFR000DX4MZBQSYFRZX",
+        "name": "agaedm"
       },
       "first": {
         "vod": "2940922425",
@@ -1485,8 +1521,12 @@
         "t": 5966,
         "text": "if 1 man can hold u down..."
       },
-      "last": "2967057263",
+      "last": "2968116829",
       "recent": [
+        [
+          "2968116829",
+          12
+        ],
         [
           "2967057263",
           7
@@ -1497,6 +1537,7 @@
         ]
       ],
       "b": [
+        "regular",
         "bluemoon"
       ]
     },
@@ -1529,11 +1570,11 @@
     "jeshi626": {
       "n": "jeshi626",
       "c": "#C5FFE3",
-      "m": 19,
-      "s": 1,
-      "streak": 0,
+      "m": 34,
+      "s": 2,
+      "streak": 1,
       "best": 1,
-      "e": 3,
+      "e": 4,
       "fav": {
         "src": "t",
         "id": "emotesv2_bc778cbcd8084f859d0d95a2a6f1c06e",
@@ -1545,8 +1586,12 @@
         "t": 1091,
         "text": "i didnt know this game was a thing"
       },
-      "last": "2941856838",
+      "last": "2968116829",
       "recent": [
+        [
+          "2968116829",
+          15
+        ],
         [
           "2941856838",
           19
@@ -1585,11 +1630,11 @@
     "rafetaga": {
       "n": "Rafetaga",
       "c": "#B22222",
-      "m": 33,
-      "s": 1,
-      "streak": 0,
+      "m": 43,
+      "s": 2,
+      "streak": 1,
       "best": 1,
-      "e": 13,
+      "e": 16,
       "fav": {
         "src": "t",
         "id": "25",
@@ -1601,8 +1646,12 @@
         "t": 4935,
         "text": "PogChamp"
       },
-      "last": "2941856838",
+      "last": "2968116829",
       "recent": [
+        [
+          "2968116829",
+          10
+        ],
         [
           "2941856838",
           33
@@ -2001,20 +2050,28 @@
     "flakonio": {
       "n": "flakonio",
       "c": "#FF0000",
-      "m": 5,
-      "s": 1,
-      "streak": 1,
-      "best": 1,
-      "e": 0,
-      "fav": null,
+      "m": 13,
+      "s": 2,
+      "streak": 2,
+      "best": 2,
+      "e": 1,
+      "fav": {
+        "src": "7",
+        "id": "01G66JT3C8000DDC9V23YM6H0H",
+        "name": "yo"
+      },
       "first": {
         "vod": "2967057263",
         "date": "2026-12-23T20:31:34Z",
         "t": 5921,
         "text": "Amen"
       },
-      "last": "2967057263",
+      "last": "2968116829",
       "recent": [
+        [
+          "2968116829",
+          8
+        ],
         [
           "2967057263",
           5
@@ -2027,11 +2084,11 @@
     "tobyyj": {
       "n": "TobyyJ",
       "c": "#008000",
-      "m": 32,
-      "s": 1,
-      "streak": 1,
-      "best": 1,
-      "e": 10,
+      "m": 106,
+      "s": 2,
+      "streak": 2,
+      "best": 2,
+      "e": 29,
       "fav": {
         "src": "7",
         "id": "01FZ975PV8000B4AWRZNMVNEXN",
@@ -2043,14 +2100,20 @@
         "t": 6608,
         "text": "my goat here"
       },
-      "last": "2967057263",
+      "last": "2968116829",
       "recent": [
+        [
+          "2968116829",
+          74
+        ],
         [
           "2967057263",
           32
         ]
       ],
       "b": [
+        "chatterbox",
+        "podium",
         "bluemoon"
       ]
     },
@@ -2059,7 +2122,7 @@
       "c": "",
       "m": 51,
       "s": 1,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 6,
       "fav": {
@@ -2089,7 +2152,7 @@
       "c": "#0000FF",
       "m": 1,
       "s": 1,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 0,
       "fav": null,
@@ -2115,7 +2178,7 @@
       "c": "#0000FF",
       "m": 34,
       "s": 1,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 4,
       "fav": {
@@ -2145,7 +2208,7 @@
       "c": "#8A2BE2",
       "m": 5,
       "s": 1,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 1,
       "fav": {
@@ -2175,7 +2238,7 @@
       "c": "#0000FF",
       "m": 2,
       "s": 1,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 0,
       "fav": null,
@@ -2201,7 +2264,7 @@
       "c": "#AECCE4",
       "m": 66,
       "s": 1,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 18,
       "fav": {
@@ -2223,27 +2286,34 @@
         ]
       ],
       "b": [
-        "podium",
         "bluemoon"
       ]
     },
     "tacocat66666": {
       "n": "tacocat66666",
       "c": "#FFFFFF",
-      "m": 1,
-      "s": 1,
-      "streak": 1,
-      "best": 1,
-      "e": 0,
-      "fav": null,
+      "m": 3,
+      "s": 2,
+      "streak": 2,
+      "best": 2,
+      "e": 1,
+      "fav": {
+        "src": "7",
+        "id": "01FEM1R99G000AEZ0QNPT4F7C1",
+        "name": ":d"
+      },
       "first": {
         "vod": "2967057263",
         "date": "2026-12-23T20:31:34Z",
         "t": 9831,
         "text": "it used to be good it's a flat disaster now"
       },
-      "last": "2967057263",
+      "last": "2968116829",
       "recent": [
+        [
+          "2968116829",
+          2
+        ],
         [
           "2967057263",
           1
@@ -2258,7 +2328,7 @@
       "c": "#00FFCE",
       "m": 1,
       "s": 1,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 1,
       "fav": {
@@ -2282,6 +2352,114 @@
       "b": [
         "bluemoon"
       ]
+    },
+    "zehn_x": {
+      "n": "Zehn_x",
+      "c": "#00FF7F",
+      "m": 6,
+      "s": 1,
+      "streak": 1,
+      "best": 1,
+      "e": 4,
+      "fav": {
+        "src": "7",
+        "id": "01JM0AM4PT4VCWBF7YPAKP7VKQ",
+        "name": "agahi"
+      },
+      "first": {
+        "vod": "2968116829",
+        "date": "2026-12-25T01:26:42Z",
+        "t": 2682,
+        "text": "agahi new twitch account I needed to follow again"
+      },
+      "last": "2968116829",
+      "recent": [
+        [
+          "2968116829",
+          6
+        ]
+      ],
+      "b": []
+    },
+    "gary_mmo": {
+      "n": "Gary_mmo",
+      "c": "#00FFE2",
+      "m": 6,
+      "s": 1,
+      "streak": 1,
+      "best": 1,
+      "e": 0,
+      "fav": null,
+      "first": {
+        "vod": "2968116829",
+        "date": "2026-12-25T01:26:42Z",
+        "t": 3442,
+        "text": "better"
+      },
+      "last": "2968116829",
+      "recent": [
+        [
+          "2968116829",
+          6
+        ]
+      ],
+      "b": []
+    },
+    "sheepienei": {
+      "n": "Sheepienei",
+      "c": "#8A2BE2",
+      "m": 5,
+      "s": 1,
+      "streak": 1,
+      "best": 1,
+      "e": 4,
+      "fav": {
+        "src": "7",
+        "id": "01HQ5S4MW80008FKJ26EWGDFW9",
+        "name": "oh"
+      },
+      "first": {
+        "vod": "2968116829",
+        "date": "2026-12-25T01:26:42Z",
+        "t": 4831,
+        "text": "oh snap my favorite burger streamer is live finally"
+      },
+      "last": "2968116829",
+      "recent": [
+        [
+          "2968116829",
+          5
+        ]
+      ],
+      "b": []
+    },
+    "bigpops305": {
+      "n": "bigpops305",
+      "c": "",
+      "m": 2,
+      "s": 1,
+      "streak": 1,
+      "best": 1,
+      "e": 1,
+      "fav": {
+        "src": "t",
+        "id": "743895",
+        "name": "PokMachamp"
+      },
+      "first": {
+        "vod": "2968116829",
+        "date": "2026-12-25T01:26:42Z",
+        "t": 6123,
+        "text": "Duhff if u buhff"
+      },
+      "last": "2968116829",
+      "recent": [
+        [
+          "2968116829",
+          2
+        ]
+      ],
+      "b": []
     }
   }
 }

@@ -1,44 +1,18 @@
 {
-  "id": "2967057263",
-  "title": "🍔 succinctly searching for scyther 🍔 !showemote 🍔 spin da wheel 🍔",
-  "date": "2026-12-23T20:31:34Z",
+  "id": "2968116829",
+  "title": "🍔 mysto x motch takeover 2027 🍔 heart in my chest 🍔 head in the stars 🍔 i know u aint ready for ts 🍔 !showemote 🍔 spin da wheel 🍔",
+  "date": "2026-12-25T01:26:42Z",
   "game": "PokeMMO",
-  "duration": 11940,
-  "messages": 482,
+  "duration": 10620,
+  "messages": 321,
   "chatters": 19,
-  "new": 10,
+  "new": 4,
   "offset": 0.0,
-  "published": true,
+  "published": false,
   "top": {
-    "name": "ApparentlyAustin",
-    "color": "#2AE700",
-    "messages": 132
+    "name": "TobyyJ",
+    "color": "#008000",
+    "messages": 74
   },
-  "moments": [
-    {
-      "t": 8150,
-      "words": [
-        "its",
-        "tho",
-        "timmy"
-      ],
-      "tag": "spike"
-    },
-    {
-      "t": 8930,
-      "words": [
-        "but"
-      ],
-      "tag": "spike"
-    },
-    {
-      "t": 10350,
-      "words": [
-        "for",
-        "no",
-        "night"
-      ],
-      "tag": "spike"
-    }
-  ]
+  "moments": []
 }
