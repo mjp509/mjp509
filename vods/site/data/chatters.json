@@ -1,26 +1,26 @@
 {
-  "streams": 10,
+  "streams": 11,
   "badges": [
     {
       "id": "og",
       "emoji": "🌱",
       "name": "Day one",
       "how": "Chatted in the very first saved stream",
-      "pct": 25
+      "pct": 24
     },
     {
       "id": "regular",
       "emoji": "🍔",
       "name": "Regular",
       "how": "Chatted in 3 streams",
-      "pct": 23
+      "pct": 26
     },
     {
       "id": "loyal",
       "emoji": "⭐",
       "name": "Loyal",
       "how": "Chatted in 10 streams",
-      "pct": 0
+      "pct": 1
     },
     {
       "id": "rideordie",
@@ -34,21 +34,21 @@
       "emoji": "🔥",
       "name": "On a roll",
       "how": "Chatted in 3 streams in a row",
-      "pct": 7
+      "pct": 11
     },
     {
       "id": "streak5",
       "emoji": "☄️",
       "name": "Unstoppable",
       "how": "Chatted in 5 streams in a row",
-      "pct": 1
+      "pct": 3
     },
     {
       "id": "chatterbox",
       "emoji": "🗣️",
       "name": "Chatterbox",
       "how": "Sent 100 messages",
-      "pct": 8
+      "pct": 11
     },
     {
       "id": "novelist",
@@ -62,7 +62,7 @@
       "emoji": "😂",
       "name": "Emote enjoyer",
       "how": "Used 50 emotes",
-      "pct": 10
+      "pct": 9
     },
     {
       "id": "podium",
@@ -76,14 +76,14 @@
       "emoji": "🌙",
       "name": "Blue moon",
       "how": "Caught an off-schedule stream",
-      "pct": 68
+      "pct": 65
     },
     {
       "id": "nightowl",
       "emoji": "🦉",
       "name": "Night owl",
       "how": "Chatted past midnight",
-      "pct": 10
+      "pct": 9
     }
   ],
   "users": {
@@ -139,11 +139,11 @@
     "ewyoustink": {
       "n": "EwYouStink",
       "c": "#0000FF",
-      "m": 209,
-      "s": 9,
-      "streak": 2,
+      "m": 225,
+      "s": 10,
+      "streak": 3,
       "best": 7,
-      "e": 122,
+      "e": 134,
       "fav": {
         "src": "7",
         "id": "01HMBMJPV0000D32KQCYBK4S1D",
@@ -155,8 +155,12 @@
         "t": 796,
         "text": "EwYouStink subscribed at Tier 1. They've subscribed for 19 months, currently on a 19 month streak! aga"
       },
-      "last": "2968116829",
+      "last": "2968907512",
       "recent": [
+        [
+          "2968907512",
+          16
+        ],
         [
           "2968116829",
           1
@@ -184,15 +188,12 @@
         [
           "2938044275",
           40
-        ],
-        [
-          "2934630921",
-          10
         ]
       ],
       "b": [
         "og",
         "regular",
+        "loyal",
         "streak3",
         "streak5",
         "chatterbox",
@@ -238,7 +239,7 @@
       "c": "#2E8B57",
       "m": 48,
       "s": 4,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 67,
       "fav": {
@@ -313,7 +314,7 @@
       "c": "#FF0000",
       "m": 29,
       "s": 3,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 8,
       "fav": {
@@ -350,15 +351,15 @@
     "zdammers03": {
       "n": "zdammers03",
       "c": "#5F9EA0",
-      "m": 124,
-      "s": 5,
-      "streak": 0,
+      "m": 125,
+      "s": 6,
+      "streak": 1,
       "best": 2,
-      "e": 34,
+      "e": 36,
       "fav": {
         "src": "7",
-        "id": "01H4R91D18000DJFJ3EESSP8NT",
-        "name": "motch"
+        "id": "01JM0AM4PT4VCWBF7YPAKP7VKQ",
+        "name": "agahi"
       },
       "first": {
         "vod": "2927241555",
@@ -366,8 +367,12 @@
         "t": 4297,
         "text": "ur the reason faia doesnt have her pc anymore"
       },
-      "last": "2967057263",
+      "last": "2968907512",
       "recent": [
+        [
+          "2968907512",
+          1
+        ],
         [
           "2967057263",
           80
@@ -430,11 +435,11 @@
     "nightwind02": {
       "n": "NightWind02",
       "c": "#00FF7F",
-      "m": 373,
-      "s": 6,
-      "streak": 0,
+      "m": 384,
+      "s": 7,
+      "streak": 1,
       "best": 4,
-      "e": 65,
+      "e": 66,
       "fav": {
         "src": "7",
         "id": "01F61B1440000991F7SWQNMVX7",
@@ -446,8 +451,12 @@
         "t": 5485,
         "text": "i dont see no posters up"
       },
-      "last": "2963619985",
+      "last": "2968907512",
       "recent": [
+        [
+          "2968907512",
+          11
+        ],
         [
           "2963619985",
           11
@@ -489,7 +498,7 @@
       "c": "#FF69B4",
       "m": 14,
       "s": 4,
-      "streak": 2,
+      "streak": 0,
       "best": 2,
       "e": 3,
       "fav": {
@@ -707,15 +716,15 @@
     "rdaniii": {
       "n": "rDaniii",
       "c": "#DAA520",
-      "m": 73,
-      "s": 3,
-      "streak": 0,
+      "m": 115,
+      "s": 4,
+      "streak": 1,
       "best": 2,
-      "e": 14,
+      "e": 27,
       "fav": {
         "src": "7",
-        "id": "01KZZ0P5200816262RQ6FTKMAA",
-        "name": "hihihi"
+        "id": "01GX6M9TRR000DJJ63WGMEA4Z8",
+        "name": "hi"
       },
       "first": {
         "vod": "2927241555",
@@ -723,8 +732,12 @@
         "t": 10394,
         "text": "hihihi"
       },
-      "last": "2941856838",
+      "last": "2968907512",
       "recent": [
+        [
+          "2968907512",
+          42
+        ],
         [
           "2941856838",
           30
@@ -741,6 +754,7 @@
       "b": [
         "og",
         "regular",
+        "chatterbox",
         "bluemoon"
       ]
     },
@@ -807,15 +821,15 @@
     "toraikazuchi": {
       "n": "ToraiKazuchi",
       "c": "#FF0000",
-      "m": 19,
-      "s": 4,
-      "streak": 1,
-      "best": 1,
-      "e": 7,
+      "m": 35,
+      "s": 5,
+      "streak": 2,
+      "best": 2,
+      "e": 13,
       "fav": {
         "src": "7",
-        "id": "01F5VW2TKR0003RCV2Z6JBHCST",
-        "name": "catKISS"
+        "id": "01F6MKTFTG0009C9ZSNZTFV2ZF",
+        "name": "NOOOO"
       },
       "first": {
         "vod": "2934630921",
@@ -823,8 +837,12 @@
         "t": 651,
         "text": "catKISS"
       },
-      "last": "2968116829",
+      "last": "2968907512",
       "recent": [
+        [
+          "2968907512",
+          16
+        ],
         [
           "2968116829",
           4
@@ -850,11 +868,11 @@
     "apparentlyaustin": {
       "n": "ApparentlyAustin",
       "c": "#2AE700",
-      "m": 251,
-      "s": 6,
-      "streak": 2,
-      "best": 2,
-      "e": 84,
+      "m": 267,
+      "s": 7,
+      "streak": 3,
+      "best": 3,
+      "e": 92,
       "fav": {
         "src": "7",
         "id": "01G66JT3C8000DDC9V23YM6H0H",
@@ -866,8 +884,12 @@
         "t": 1189,
         "text": "676 roselia"
       },
-      "last": "2968116829",
+      "last": "2968907512",
       "recent": [
+        [
+          "2968907512",
+          16
+        ],
         [
           "2968116829",
           40
@@ -895,6 +917,7 @@
       ],
       "b": [
         "regular",
+        "streak3",
         "chatterbox",
         "emotes",
         "podium",
@@ -907,7 +930,7 @@
       "c": "#8A2BE2",
       "m": 231,
       "s": 7,
-      "streak": 2,
+      "streak": 0,
       "best": 4,
       "e": 64,
       "fav": {
@@ -1237,11 +1260,11 @@
     "archerkaidono": {
       "n": "ArcherKaiDono",
       "c": "#008000",
-      "m": 6,
-      "s": 3,
-      "streak": 1,
+      "m": 7,
+      "s": 4,
+      "streak": 2,
       "best": 2,
-      "e": 1,
+      "e": 2,
       "fav": {
         "src": "t",
         "id": "425618",
@@ -1253,8 +1276,12 @@
         "t": 2408,
         "text": "perfect"
       },
-      "last": "2968116829",
+      "last": "2968907512",
       "recent": [
+        [
+          "2968907512",
+          1
+        ],
         [
           "2968116829",
           1
@@ -1276,11 +1303,11 @@
     "realcanuck": {
       "n": "RealCanuck",
       "c": "#1E90FF",
-      "m": 32,
-      "s": 1,
-      "streak": 0,
+      "m": 36,
+      "s": 2,
+      "streak": 1,
       "best": 1,
-      "e": 17,
+      "e": 20,
       "fav": {
         "src": "7",
         "id": "01GZE915N00003Y4J4V5GZZ3SG",
@@ -1292,8 +1319,12 @@
         "t": 3864,
         "text": "hi hi motch"
       },
-      "last": "2938044275",
+      "last": "2968907512",
       "recent": [
+        [
+          "2968907512",
+          4
+        ],
         [
           "2938044275",
           32
@@ -1426,15 +1457,15 @@
     "mystoline": {
       "n": "mystoline",
       "c": "#8A2BE2",
-      "m": 87,
-      "s": 5,
-      "streak": 4,
-      "best": 4,
-      "e": 83,
+      "m": 134,
+      "s": 6,
+      "streak": 5,
+      "best": 5,
+      "e": 122,
       "fav": {
         "src": "7",
-        "id": "01JGY2RBMGF6CBQ4SQVWQT5PYY",
-        "name": "agabye"
+        "id": "01K4HDFA1XV90R6GKYWTGC67XK",
+        "name": "agafatBounce"
       },
       "first": {
         "vod": "2940922425",
@@ -1442,8 +1473,12 @@
         "t": 487,
         "text": "aga"
       },
-      "last": "2968116829",
+      "last": "2968907512",
       "recent": [
+        [
+          "2968907512",
+          47
+        ],
         [
           "2968116829",
           43
@@ -1468,6 +1503,8 @@
       "b": [
         "regular",
         "streak3",
+        "streak5",
+        "chatterbox",
         "emotes",
         "bluemoon"
       ]
@@ -1507,7 +1544,7 @@
       "c": "#0000FF",
       "m": 35,
       "s": 3,
-      "streak": 2,
+      "streak": 0,
       "best": 2,
       "e": 9,
       "fav": {
@@ -1572,7 +1609,7 @@
       "c": "#C5FFE3",
       "m": 34,
       "s": 2,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 4,
       "fav": {
@@ -1630,11 +1667,11 @@
     "rafetaga": {
       "n": "Rafetaga",
       "c": "#B22222",
-      "m": 43,
-      "s": 2,
-      "streak": 1,
-      "best": 1,
-      "e": 16,
+      "m": 59,
+      "s": 3,
+      "streak": 2,
+      "best": 2,
+      "e": 20,
       "fav": {
         "src": "t",
         "id": "25",
@@ -1646,8 +1683,12 @@
         "t": 4935,
         "text": "PogChamp"
       },
-      "last": "2968116829",
+      "last": "2968907512",
       "recent": [
+        [
+          "2968907512",
+          16
+        ],
         [
           "2968116829",
           10
@@ -1657,7 +1698,9 @@
           33
         ]
       ],
-      "b": []
+      "b": [
+        "regular"
+      ]
     },
     "q8altaria": {
       "n": "Q8altaria",
@@ -2052,7 +2095,7 @@
       "c": "#FF0000",
       "m": 13,
       "s": 2,
-      "streak": 2,
+      "streak": 0,
       "best": 2,
       "e": 1,
       "fav": {
@@ -2084,11 +2127,11 @@
     "tobyyj": {
       "n": "TobyyJ",
       "c": "#008000",
-      "m": 106,
-      "s": 2,
-      "streak": 2,
-      "best": 2,
-      "e": 29,
+      "m": 151,
+      "s": 3,
+      "streak": 3,
+      "best": 3,
+      "e": 35,
       "fav": {
         "src": "7",
         "id": "01FZ975PV8000B4AWRZNMVNEXN",
@@ -2100,8 +2143,12 @@
         "t": 6608,
         "text": "my goat here"
       },
-      "last": "2968116829",
+      "last": "2968907512",
       "recent": [
+        [
+          "2968907512",
+          45
+        ],
         [
           "2968116829",
           74
@@ -2112,6 +2159,8 @@
         ]
       ],
       "b": [
+        "regular",
+        "streak3",
         "chatterbox",
         "podium",
         "bluemoon"
@@ -2176,11 +2225,11 @@
     "ohypers": {
       "n": "ohypers",
       "c": "#0000FF",
-      "m": 34,
-      "s": 1,
-      "streak": 0,
+      "m": 38,
+      "s": 2,
+      "streak": 1,
       "best": 1,
-      "e": 4,
+      "e": 6,
       "fav": {
         "src": "7",
         "id": "01KNG1KHCGM3QF9CN48827W9H1",
@@ -2192,8 +2241,12 @@
         "t": 7153,
         "text": "agafatSAJ"
       },
-      "last": "2967057263",
+      "last": "2968907512",
       "recent": [
+        [
+          "2968907512",
+          4
+        ],
         [
           "2967057263",
           34
@@ -2262,15 +2315,15 @@
     "colm": {
       "n": "colm",
       "c": "#AECCE4",
-      "m": 66,
-      "s": 1,
-      "streak": 0,
+      "m": 87,
+      "s": 2,
+      "streak": 1,
       "best": 1,
-      "e": 18,
+      "e": 24,
       "fav": {
         "src": "7",
-        "id": "01H5ET82KR000B4C7M34K6ZCTK",
-        "name": "hot"
+        "id": "01J8ZH399G0008SGMD5K4B90B2",
+        "name": "mitch"
       },
       "first": {
         "vod": "2967057263",
@@ -2278,8 +2331,12 @@
         "t": 9623,
         "text": "pokemmo pilled"
       },
-      "last": "2967057263",
+      "last": "2968907512",
       "recent": [
+        [
+          "2968907512",
+          21
+        ],
         [
           "2967057263",
           66
@@ -2292,10 +2349,10 @@
     "tacocat66666": {
       "n": "tacocat66666",
       "c": "#FFFFFF",
-      "m": 3,
-      "s": 2,
-      "streak": 2,
-      "best": 2,
+      "m": 9,
+      "s": 3,
+      "streak": 3,
+      "best": 3,
       "e": 1,
       "fav": {
         "src": "7",
@@ -2308,8 +2365,12 @@
         "t": 9831,
         "text": "it used to be good it's a flat disaster now"
       },
-      "last": "2968116829",
+      "last": "2968907512",
       "recent": [
+        [
+          "2968907512",
+          6
+        ],
         [
           "2968116829",
           2
@@ -2320,6 +2381,8 @@
         ]
       ],
       "b": [
+        "regular",
+        "streak3",
         "bluemoon"
       ]
     },
@@ -2356,10 +2419,10 @@
     "zehn_x": {
       "n": "Zehn_x",
       "c": "#00FF7F",
-      "m": 6,
-      "s": 1,
-      "streak": 1,
-      "best": 1,
+      "m": 11,
+      "s": 2,
+      "streak": 2,
+      "best": 2,
       "e": 4,
       "fav": {
         "src": "7",
@@ -2372,8 +2435,12 @@
         "t": 2682,
         "text": "agahi new twitch account I needed to follow again"
       },
-      "last": "2968116829",
+      "last": "2968907512",
       "recent": [
+        [
+          "2968907512",
+          5
+        ],
         [
           "2968116829",
           6
@@ -2386,7 +2453,7 @@
       "c": "#00FFE2",
       "m": 6,
       "s": 1,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 0,
       "fav": null,
@@ -2410,7 +2477,7 @@
       "c": "#8A2BE2",
       "m": 5,
       "s": 1,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 4,
       "fav": {
@@ -2438,7 +2505,7 @@
       "c": "",
       "m": 2,
       "s": 1,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 1,
       "fav": {
@@ -2457,6 +2524,90 @@
         [
           "2968116829",
           2
+        ]
+      ],
+      "b": []
+    },
+    "lusillya": {
+      "n": "Lusillya",
+      "c": "#FF69B4",
+      "m": 1,
+      "s": 1,
+      "streak": 1,
+      "best": 1,
+      "e": 1,
+      "fav": {
+        "src": "t",
+        "id": "555555584",
+        "name": "<3"
+      },
+      "first": {
+        "vod": "2968907512",
+        "date": "2026-12-26T01:00:57Z",
+        "t": 4448,
+        "text": "got 2 costumes today, lowkey crazy. no shinies YET. first day though. merry christmas man <3"
+      },
+      "last": "2968907512",
+      "recent": [
+        [
+          "2968907512",
+          1
+        ]
+      ],
+      "b": []
+    },
+    "shimuzio": {
+      "n": "shimuzio",
+      "c": "#EF00FF",
+      "m": 65,
+      "s": 1,
+      "streak": 1,
+      "best": 1,
+      "e": 15,
+      "fav": {
+        "src": "7",
+        "id": "01F5PCRCE0000BAN36SW3MYWMV",
+        "name": "lol"
+      },
+      "first": {
+        "vod": "2968907512",
+        "date": "2026-12-26T01:00:57Z",
+        "t": 4682,
+        "text": "hell yea bro"
+      },
+      "last": "2968907512",
+      "recent": [
+        [
+          "2968907512",
+          65
+        ]
+      ],
+      "b": []
+    },
+    "xkatic": {
+      "n": "xKatic",
+      "c": "#008000",
+      "m": 1,
+      "s": 1,
+      "streak": 1,
+      "best": 1,
+      "e": 1,
+      "fav": {
+        "src": "7",
+        "id": "01KF3X6HMZNVD2CT3PYMBB7CNA",
+        "name": "LARP"
+      },
+      "first": {
+        "vod": "2968907512",
+        "date": "2026-12-26T01:00:57Z",
+        "t": 9194,
+        "text": "LARP"
+      },
+      "last": "2968907512",
+      "recent": [
+        [
+          "2968907512",
+          1
         ]
       ],
       "b": []
