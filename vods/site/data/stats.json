@@ -4,7 +4,7 @@
       "live_streams": 4,
       "linked": 4,
       "since": "2026-11-26T01:32:40Z",
-      "folded_until": "2026-12-26T08:57:29Z"
+      "folded_until": "2026-12-26T15:37:58Z"
     },
     "metrics": [
       {
@@ -3255,9 +3255,9 @@
         {
           "tag": "Timing",
           "weight": 68,
-          "basis": "115 hourly samples of PokeMMO",
+          "basis": "117 hourly samples of PokeMMO",
           "title": "Least crowded PokeMMO hours: [[slot:117]], [[slot:116]], [[slot:95]]",
-          "detail": "Those hours average 14.4 viewers per live channel vs 6.3 typically.",
+          "detail": "Those hours average 14.4 viewers per live channel vs 6.7 typically.",
           "tip": "More viewers per channel means less competition for attention. Try a stream in one of those windows.",
           "tab": "category"
         },
@@ -3445,8 +3445,8 @@
       {
         "gid": "457975278",
         "game": "PokeMMO",
-        "slots_sampled": 80,
-        "samples": 115,
+        "slots_sampled": 81,
+        "samples": 117,
         "cells": [
           [
             0,
@@ -4380,11 +4380,11 @@
             2.0
           ],
           [
-            2,
-            6.0,
-            38,
-            6.33,
-            4.5
+            3,
+            7.0,
+            56,
+            8.05,
+            5.3
           ],
           [
             1,
@@ -4394,11 +4394,11 @@
             3.5
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            16.0,
+            144,
+            9.0,
+            3.0
           ],
           [
             1,
@@ -4629,8 +4629,8 @@
       {
         "gid": "460316",
         "game": "Brawlhalla",
-        "slots_sampled": 27,
-        "samples": 28,
+        "slots_sampled": 29,
+        "samples": 30,
         "cells": [
           [
             0,
@@ -5564,11 +5564,11 @@
             0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            39.0,
+            427,
+            10.95,
+            2.0
           ],
           [
             0,
@@ -5578,11 +5578,11 @@
             0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            46.0,
+            513,
+            11.15,
+            2.5
           ],
           [
             0,
@@ -6895,13 +6895,13 @@
         "messages": 65
       },
       {
-        "name": "xKatic",
-        "color": "#008000",
+        "name": "Lusillya",
+        "color": "#FF69B4",
         "messages": 1
       },
       {
-        "name": "Lusillya",
-        "color": "#FF69B4",
+        "name": "xKatic",
+        "color": "#008000",
         "messages": 1
       }
     ],
