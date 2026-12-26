@@ -3,9 +3,6 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <script>/* azul shoutout: on now until 4:30 pm Dec 26, 2026 (CST); ?525 previews it */
-    (function () { var t = Date.now(); if (/[?&]525\b/.test(location.search) || t >= Date.parse("2026-12-26T04:00:00Z") && t < Date.parse("2026-12-26T22:30:00Z")) {
-      var d = document.documentElement; d.classList.add("azul"); d.lang = "es"; document.title = "the 525 · colectivo de muralismo mexicano"; } })();</script>
   <title>motch</title>
   <meta name="description" content="hey, i'm motch: larper, burger 🍔, twitch streamer and director of event technology. vods, stream tools, my tech stack and where to find me.">
   <link rel="canonical" href="https://itsmotch.com/">
@@ -17,7 +14,6 @@
   <link rel="icon" href="avatar.webp">
   <link rel="preload" href="fonts/roboto-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="azul.css">
 </head>
 <body>
   <nav class="tabs" role="tablist">
@@ -107,32 +103,6 @@
     </section>
   </main>
   <button class="glim" id="glim" type="button" aria-label="sparkle" title="hi, i'm glim"><i></i></button>
-  <div class="az" lang="es">
-    <canvas class="az-rain" id="az-rain" aria-hidden="true"></canvas>
-    <div class="az-flag" aria-hidden="true">
-      <canvas id="az-flag"></canvas>
-      <span class="az-wakala" id="az-wakala"><b>wakala</b><b>wakala</b></span>
-    </div>
-    <div class="az-card">
-      <h1 class="az-mark"><small>the</small> <b>5</b><b>2</b><b>5</b></h1>
-      <p class="az-tag">estudio de arte · saskatoon</p>
-      <span class="az-bar" aria-hidden="true"><i></i><i></i><i></i></span>
-      <p class="az-l1">el arte me cambió la vida.</p>
-      <p class="az-l2">deja que cambie la tuya.</p>
-      <p class="az-sign">amor,<br>guerro</p>
-      <div class="az-event">
-        <strong class="az-cancel">cancelado por asuntos personales</strong>
-        <b class="az-x">lanzamiento del colectivo de muralismo mexicano</b>
-        <span class="az-x">sábado 26 de diciembre · de 1:00 a 4:30 pm</span>
-        <i class="az-x">ven, agarra un pincel y pinta murales con nosotros. pasa cuando quieras; si te quedas a pintar, habrá comida y bebidas.</i>
-        <small>con azul gonzalez, artista en residencia en the 525</small>
-        <a href="https://www.google.com/maps/search/?api=1&amp;query=The+525+Downtown+Studio+122+21st+Street+East+Saskatoon">the 525 downtown studio · 122 21st street east, saskatoon</a>
-        <small>territorio del tratado 6</small>
-        <a href="https://www.instagram.com/the525art/">@the525art</a>
-      </div>
-    </div>
-  </div>
-  <script src="azul.js" defer></script>
   <script src="app.js" defer></script>
 </body>
 </html>
