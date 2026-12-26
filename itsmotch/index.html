@@ -3,6 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>/* azul shoutout: on from 12:00 am Dec 26 to 12:00 am Dec 27, 2026 (CST) */
+    (function () { var t = Date.now(); if (t >= Date.parse("2026-12-26T06:00:00Z") && t < Date.parse("2026-12-27T06:00:00Z")) {
+      var d = document.documentElement; d.classList.add("azul"); d.lang = "es"; document.title = "azul me cambió la vida con el arte."; } })();</script>
   <title>motch</title>
   <meta name="description" content="hey, i'm motch: larper, burger 🍔, twitch streamer and director of event technology. vods, stream tools, my tech stack and where to find me.">
   <link rel="canonical" href="https://itsmotch.com/">
@@ -14,6 +17,7 @@
   <link rel="icon" href="avatar.webp">
   <link rel="preload" href="fonts/roboto-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="azul.css">
 </head>
 <body>
   <nav class="tabs" role="tablist">
@@ -103,6 +107,27 @@
     </section>
   </main>
   <button class="glim" id="glim" type="button" aria-label="sparkle" title="hi, i'm glim"><i></i></button>
+  <div class="az" lang="es">
+    <canvas class="az-rain" id="az-rain" aria-hidden="true"></canvas>
+    <div class="az-flag" aria-hidden="true">
+      <canvas id="az-flag"></canvas>
+      <span class="az-wakala" id="az-wakala"><b>wakala</b><b>wakala</b></span>
+    </div>
+    <div class="az-card">
+      <span class="az-bar" aria-hidden="true"><i></i><i></i><i></i></span>
+      <h1 class="az-l1">azul me cambió la vida con el arte.</h1>
+      <p class="az-l2">deja que cambie la tuya.</p>
+      <p class="az-sign">amor,<br>güero</p>
+      <div class="az-event">
+        <b>lanzamiento del colectivo de muralismo mexicano</b>
+        <span>sábado 26 de diciembre · de 1:00 a 4:30 pm</span>
+        <i>pasa cuando quieras</i>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=The+525+Downtown+Studio+122+21st+Street+East+Saskatoon">the 525 downtown studio · 122 21st street east, saskatoon</a>
+        <a href="https://www.instagram.com/the525art/">@the525art</a>
+      </div>
+    </div>
+  </div>
+  <script src="azul.js" defer></script>
   <script src="app.js" defer></script>
 </body>
 </html>

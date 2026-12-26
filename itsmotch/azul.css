@@ -1,0 +1,79 @@
+/* azul shoutout, Dec 26 2026: takes over the page while <html class="azul"> is set (see the script in index.html) */
+@font-face { font-family: "Caveat"; src: url(azul/caveat-700.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+
+.az { display: none; }
+html.azul { --g: #006847; --r: #ce1126; --gt: #3fcf8e; --rt: #ff4560; background: #050806; }
+html.azul body {
+  padding: 0; overflow-x: hidden; color: #e9efeb;
+  background:
+    radial-gradient(ellipse 42% 70% at 8% 50%, rgba(0, 104, 71, .24), transparent 70%),
+    radial-gradient(ellipse 42% 70% at 92% 50%, rgba(206, 17, 38, .2), transparent 70%) fixed, #050806;
+}
+html.azul body > :not(.az):not(script) { display: none !important; }
+html.azul .az { display: grid; }
+
+/* desktop: 525 rain on the left, the message in the middle, the flag on the right */
+.az { position: fixed; inset: 0; grid-template-columns: 1fr minmax(360px, 560px) 1fr; align-items: center; }
+.az-rain { grid-area: 1 / 1; display: block; width: 100%; height: 100%;
+  -webkit-mask-image: linear-gradient(to right, #000 72%, transparent); mask-image: linear-gradient(to right, #000 72%, transparent); }
+.az-flag { grid-area: 1 / 3; position: relative; width: 100%; height: 100%; overflow: hidden; }
+.az-flag canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.az-card { grid-area: 1 / 2; position: relative; z-index: 1; max-height: 100%; overflow-y: auto; padding: 48px 28px; text-align: center; }
+
+/* the message */
+.az-bar { display: flex; width: 84px; height: 6px; margin: 0 auto 30px; border-radius: 3px; overflow: hidden; }
+.az-bar i { flex: 1; background: var(--g); }
+.az-bar i + i { background: #fff; }
+.az-bar i + i + i { background: var(--r); }
+.az-l1 { margin: 0 0 18px; font: 700 clamp(30px, 3.3vw, 50px)/1.14 Roboto, system-ui, sans-serif; color: #fff; letter-spacing: -.01em; text-wrap: balance;
+  background: none; -webkit-text-fill-color: currentColor; text-shadow: 0 2px 18px rgba(0, 0, 0, .6); }
+.az-l2 { margin: 0 0 30px; font: 400 clamp(22px, 2.1vw, 31px)/1.3 Roboto, system-ui, sans-serif; color: #d6e4dc; text-wrap: balance; text-shadow: 0 2px 14px rgba(0, 0, 0, .6); }
+.az-sign { display: inline-block; margin: 0; font: 700 clamp(36px, 3.2vw, 48px)/1 Caveat, cursive; color: var(--rt); transform: rotate(-4deg);
+  text-shadow: 0 0 18px rgba(206, 17, 38, .45); }
+.az-event { display: grid; gap: 5px; margin: 38px auto 0; max-width: 440px; padding: 16px 18px 15px; border-radius: 14px;
+  font: 400 15px/1.45 Roboto, system-ui, sans-serif; color: #b6c6bd; background: rgba(255, 255, 255, .035);
+  border: 1px solid rgba(255, 255, 255, .08); position: relative; overflow: hidden; }
+.az-event::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 3px;
+  background: linear-gradient(90deg, var(--g) 0 33.4%, #fff 33.4% 66.6%, var(--r) 66.6%); }
+.az-event b { color: #fff; font-weight: 700; }
+.az-event i { font-style: italic; color: #93a89c; }
+.az-event a { color: var(--gt); text-decoration: none; }
+.az-event a:hover, .az-event a:focus-visible { text-decoration: underline; }
+.az-event a:last-child { color: var(--rt); font-weight: 500; }
+
+/* "wakala": blue shades on a white outline, rides the flag (moved by azul.js) */
+.az-wakala {
+  position: absolute; left: 0; top: 0; display: inline-grid; white-space: nowrap; pointer-events: none; will-change: transform; visibility: hidden;
+  font: 700 64px/1 Roboto, system-ui, sans-serif; letter-spacing: .01em;
+  filter: drop-shadow(0 3px 0 #04173f) drop-shadow(0 8px 16px rgba(0, 0, 0, .45));
+}
+.az-wakala b { grid-area: 1 / 1; font: inherit; }
+.az-wakala b:first-child { color: #fff; -webkit-text-stroke: .13em #fff; }
+.az-wakala b:last-child {
+  background: linear-gradient(100deg, #082a6e, #1650c8 22%, #3d8bff 42%, #cfeaff 50%, #3d8bff 58%, #1650c8 78%, #082a6e) 0 0 / 260% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent;
+  animation: az-shine 3.6s linear infinite;
+}
+.az-wakala.on { visibility: visible; }
+@keyframes az-shine { to { background-position: -260% 0; } }
+
+/* lines come in one after another */
+.az-card > * { animation: az-in .9s cubic-bezier(.2, .7, .2, 1) both; }
+.az-l1 { animation-delay: .15s; } .az-l2 { animation-delay: .45s; } .az-sign { animation-delay: .8s; } .az-event { animation-delay: 1.1s; }
+@keyframes az-in { from { opacity: 0; translate: 0 14px; } }
+
+/* phones and small windows: flag on top, message below, 525 rain behind everything */
+@media (max-width: 900px) {
+  html.azul .az { display: flex; }
+  .az { position: relative; inset: auto; min-height: 100vh; min-height: 100svh; flex-direction: column; }
+  .az-rain { position: fixed; inset: 0; width: 100vw; height: 100vh; opacity: .24; -webkit-mask-image: none; mask-image: none; }
+  .az-flag { flex: none; height: clamp(170px, min(62vw, 56vh), 380px); z-index: 1; }
+  .az-card { flex: 1; max-height: none; overflow: visible; padding: 6px 22px 56px; display: flex; flex-direction: column; justify-content: center;
+    background: radial-gradient(ellipse 85% 62% at 50% 45%, rgba(5, 8, 6, .9), rgba(5, 8, 6, .55) 60%, transparent 85%); }
+  .az-card > .az-sign { align-self: center; }
+  .az-event { margin-top: 32px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .az-card > *, .az-wakala b { animation: none; }
+}
