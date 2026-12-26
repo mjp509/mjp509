@@ -1,6 +1,6 @@
 // azul shoutout, Dec 26 2026: 525 rain on one side, the flag waving with "wakala" on the other
 (() => {
-  const START = Date.parse("2026-12-26T04:00:00Z"), END = Date.parse("2026-12-27T06:00:00Z");
+  const START = Date.parse("2026-12-26T04:00:00Z"), END = Date.parse("2026-12-26T22:30:00Z");
   // a tab left open flips over by itself when the shoutout starts or ends
   const next = Date.now() < START ? START : Date.now() < END ? END : 0;
   if (next && next - Date.now() < 864e5) setTimeout(() => location.reload(), next - Date.now() + 2000);
