@@ -45,5 +45,6 @@ i stream on twitch and build tools for my stream.
 <a href="https://github.com/mjp509/channel-point-wheel"><img src="profile/channel-point-wheel.svg" alt="channel-point-wheel"></a>
 <a href="https://github.com/mjp509/showemote-local"><img src="profile/showemote-local.svg" alt="showemote-local"></a>
 <a href="https://github.com/mjp509/twitch-chat-tts"><img src="profile/twitch-chat-tts.svg" alt="twitch-chat-tts"></a>
+<a href="https://github.com/mjp509/twitch-live-captions"><img src="profile/twitch-live-captions.svg" alt="twitch-live-captions"></a>
 
 </div>
