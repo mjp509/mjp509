@@ -4,7 +4,7 @@
       "live_streams": 4,
       "linked": 4,
       "since": "2026-11-26T01:32:40Z",
-      "folded_until": "2026-12-27T05:12:58Z"
+      "folded_until": "2026-12-27T09:26:40Z"
     },
     "metrics": [
       {
@@ -3255,9 +3255,9 @@
         {
           "tag": "Timing",
           "weight": 68,
-          "basis": "129 hourly samples of PokeMMO",
+          "basis": "130 hourly samples of PokeMMO",
           "title": "Least crowded PokeMMO hours: [[slot:117]], [[slot:139]], [[slot:116]]",
-          "detail": "Those hours average 14.6 viewers per live channel vs 7.4 typically.",
+          "detail": "Those hours average 14.6 viewers per live channel vs 7.3 typically.",
           "tip": "More viewers per channel means less competition for attention. Try a stream in one of those windows.",
           "tab": "category"
         },
@@ -3446,7 +3446,7 @@
         "gid": "457975278",
         "game": "PokeMMO",
         "slots_sampled": 86,
-        "samples": 129,
+        "samples": 130,
         "cells": [
           [
             0,
@@ -4520,11 +4520,11 @@
             0
           ],
           [
-            1,
-            9.0,
-            36,
-            4.0,
-            2.0
+            2,
+            7.5,
+            53,
+            7.07,
+            7.2
           ],
           [
             2,
@@ -4629,8 +4629,8 @@
       {
         "gid": "460316",
         "game": "Brawlhalla",
-        "slots_sampled": 40,
-        "samples": 42,
+        "slots_sampled": 41,
+        "samples": 43,
         "cells": [
           [
             0,
@@ -5704,11 +5704,11 @@
             0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            39.0,
+            497,
+            12.74,
+            3.0
           ],
           [
             0,
@@ -6895,13 +6895,13 @@
         "messages": 65
       },
       {
-        "name": "xKatic",
-        "color": "#008000",
+        "name": "Lusillya",
+        "color": "#FF69B4",
         "messages": 1
       },
       {
-        "name": "Lusillya",
-        "color": "#FF69B4",
+        "name": "xKatic",
+        "color": "#008000",
         "messages": 1
       }
     ],
