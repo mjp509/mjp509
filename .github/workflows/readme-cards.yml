@@ -81,6 +81,17 @@ jobs:
             {"username": "mjp509", "repo": "showemote-local", "description_lines_count": "2", "hide_border": "true", "border_radius": "10",
              "bg_color": "1d181d", "title_color": "f47ee4", "text_color": "f0ecf0", "icon_color": "ff6ee6"}
 
+      - continue-on-error: true
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          fail_on_error: "true"
+          card: pin
+          path: profile/twitch-chat-tts.svg
+          token: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          options: >-
+            {"username": "mjp509", "repo": "twitch-chat-tts", "description_lines_count": "2", "hide_border": "true", "border_radius": "10",
+             "bg_color": "1d181d", "title_color": "f47ee4", "text_color": "f0ecf0", "icon_color": "ff6ee6"}
+
       - name: Views and clones
         run: python3 profile/traffic.py
         env:

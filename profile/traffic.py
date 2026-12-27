@@ -6,7 +6,7 @@ import urllib.request
 from pathlib import Path
 
 OWNER = "mjp509"
-REPOS = ["mjp509", "channel-point-wheel", "showemote-local"]
+REPOS = ["mjp509", "channel-point-wheel", "showemote-local", "twitch-chat-tts"]
 HERE = Path(__file__).parent
 DATA = HERE / "traffic.json"
 BADGES = HERE / "badges"
