@@ -67,6 +67,10 @@
   "2026-12-25": {
    "views": 0,
    "clones": 149
+  },
+  "2026-12-26": {
+   "views": 8,
+   "clones": 261
   }
  },
  "channel-point-wheel": {
@@ -137,6 +141,10 @@
   "2026-12-25": {
    "views": 1,
    "clones": 2
+  },
+  "2026-12-26": {
+   "views": 6,
+   "clones": 8
   }
  },
  "showemote-local": {
@@ -207,9 +215,75 @@
   "2026-12-25": {
    "views": 1,
    "clones": 0
+  },
+  "2026-12-26": {
+   "views": 7,
+   "clones": 5
   }
  },
  "twitch-chat-tts": {
+  "2026-12-13": {
+   "views": 0,
+   "clones": 0
+  },
+  "2026-12-14": {
+   "views": 0,
+   "clones": 0
+  },
+  "2026-12-15": {
+   "views": 0,
+   "clones": 0
+  },
+  "2026-12-16": {
+   "views": 0,
+   "clones": 0
+  },
+  "2026-12-17": {
+   "views": 0,
+   "clones": 0
+  },
+  "2026-12-18": {
+   "views": 0,
+   "clones": 0
+  },
+  "2026-12-19": {
+   "views": 0,
+   "clones": 0
+  },
+  "2026-12-20": {
+   "views": 0,
+   "clones": 0
+  },
+  "2026-12-21": {
+   "views": 0,
+   "clones": 0
+  },
+  "2026-12-22": {
+   "views": 0,
+   "clones": 0
+  },
+  "2026-12-23": {
+   "views": 0,
+   "clones": 0
+  },
+  "2026-12-24": {
+   "views": 0,
+   "clones": 0
+  },
+  "2026-12-25": {
+   "views": 0,
+   "clones": 0
+  },
+  "2026-12-26": {
+   "views": 0,
+   "clones": 3
+  },
+  "2026-12-27": {
+   "views": 0,
+   "clones": 0
+  }
+ },
+ "twitch-live-captions": {
   "2026-12-14": {
    "views": 0,
    "clones": 0
