@@ -4,7 +4,7 @@
       "live_streams": 4,
       "linked": 4,
       "since": "2026-11-26T01:32:40Z",
-      "folded_until": "2026-12-27T09:26:40Z"
+      "folded_until": "2026-12-27T16:31:25Z"
     },
     "metrics": [
       {
@@ -3255,9 +3255,9 @@
         {
           "tag": "Timing",
           "weight": 68,
-          "basis": "130 hourly samples of PokeMMO",
+          "basis": "132 hourly samples of PokeMMO",
           "title": "Least crowded PokeMMO hours: [[slot:117]], [[slot:139]], [[slot:116]]",
-          "detail": "Those hours average 14.6 viewers per live channel vs 7.3 typically.",
+          "detail": "Those hours average 14.6 viewers per live channel vs 7.4 typically.",
           "tip": "More viewers per channel means less competition for attention. Try a stream in one of those windows.",
           "tab": "category"
         },
@@ -3445,8 +3445,8 @@
       {
         "gid": "457975278",
         "game": "PokeMMO",
-        "slots_sampled": 86,
-        "samples": 130,
+        "slots_sampled": 87,
+        "samples": 132,
         "cells": [
           [
             0,
@@ -4548,32 +4548,32 @@
             0
           ],
           [
+            2,
+            13.0,
+            118,
+            9.04,
+            8.0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
             1,
-            15.0,
-            101,
-            6.73,
-            3.0
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            0
+            19.0,
+            117,
+            6.16,
+            4.0
           ],
           [
             3,
@@ -4629,8 +4629,8 @@
       {
         "gid": "460316",
         "game": "Brawlhalla",
-        "slots_sampled": 41,
-        "samples": 43,
+        "slots_sampled": 42,
+        "samples": 45,
         "cells": [
           [
             0,
@@ -5732,32 +5732,32 @@
             0
           ],
           [
+            2,
+            37.0,
+            474,
+            12.81,
+            2.5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
             1,
-            34.0,
-            491,
-            14.44,
-            3.0
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            0
+            59.0,
+            569,
+            9.64,
+            2.0
           ],
           [
             1,
@@ -6895,13 +6895,13 @@
         "messages": 65
       },
       {
-        "name": "Lusillya",
-        "color": "#FF69B4",
+        "name": "xKatic",
+        "color": "#008000",
         "messages": 1
       },
       {
-        "name": "xKatic",
-        "color": "#008000",
+        "name": "Lusillya",
+        "color": "#FF69B4",
         "messages": 1
       }
     ],
