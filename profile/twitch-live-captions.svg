@@ -122,7 +122,7 @@
     
 
     <text class="description" x="25" y="-5"> 
-      <tspan dy="1.2em" x="25">No description provided</tspan>
+      <tspan dy="1.2em" x="25">Free live captions for your stream: hears your mic, types what</tspan><tspan dy="1.2em" x="25">you say on screen in OBS, all on your own PC.</tspan>
     </text>
 
     <g transform="translate(30, 65)">
