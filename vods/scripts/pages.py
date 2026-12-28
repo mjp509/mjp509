@@ -20,7 +20,7 @@ META = {"shinies.html": ("Shiny log · itsmotch", "Every PokeMMO shiny itsmotch 
         "chess.html": ("Opening Trainer · itsmotch", "Drill the Caro-Kann and the Staunton Gambit move by move: short lines, traps, speed rounds and daily streaks."),
         "chess-stats.html": ("Chess stats · itsmotch", "itsmotch on chess.com: ratings, rating history, recent games and how the Caro-Kann and Staunton Gambit are scoring."),
         "aga.html": ("Wall of Aga · itsmotch", "1337 aga emotes from 7TV on a wall that never ends. Keep scrolling."),
-        "privacy.html": ("Privacy · itsmotch VODs", "What itsmotch VODs collects (Google Analytics visit counts) and what stays in your browser.")}
+        "privacy.html": ("Privacy · itsmotch VODs", "What itsmotch VODs collects (Google Analytics visit counts), what stays in your browser, credits and takedowns.")}
 UNLISTED = {"privacy.html"}  # not in the sitemap
 # Header nav: (link, icon, label)
 NAV = [("./", "📺", "VODs"), ("shinies.html", "✨", "shinies"), ("osrs.html", "⚔️", "OSRS"), ("profile.html", "💬", "chatters"),
@@ -29,8 +29,9 @@ TIPS = {"chess.html": "Chess opening trainer", "aga.html": "Wall of Aga"}  # too
 ALSO = {"./": ("index.html", "vod.html", "game.html"), "chess.html": ("chess.html", "chess-stats.html")}  # nav item -> pages that highlight it
 MUSIC = "♪ Music is removed from VODs for copyright reasons&nbsp;♪"
 FOOT_NOTE = {"index.html": MUSIC, "game.html": MUSIC,
-             "chess-stats.html": 'Stats from <a href="https://www.chess.com" target="_blank" rel="noopener">chess.com</a>, updated every 2 hours',
-             "osrs.html": 'Stats from <a href="https://templeosrs.com" target="_blank" rel="noopener">TempleOSRS</a>, updated every 2 hours'}
+             "chess-stats.html": 'Stats from <a href="https://www.chess.com" target="_blank" rel="noopener">chess.com</a>, updated every 2 hours. Pieces: staunty by sadsnake1 (CC BY-NC-SA 4.0)',
+             "osrs.html": 'Stats from <a href="https://templeosrs.com" target="_blank" rel="noopener">TempleOSRS</a>, updated every 2 hours. Images from the OSRS Wiki and RuneLite. Old School RuneScape belongs to Jagex, not affiliated',
+             "shinies.html": 'Pokémon and its sprites belong to Nintendo, Creatures and GAME FREAK. Not affiliated with them or PokeMMO'}
 FOOT = ('<a class="oss" href="https://github.com/mjp509/mjp509/tree/main/vods" target="_blank" rel="noopener" title="The source code for this site on GitHub">'
         '<span class="oss-f" aria-hidden="true">💐</span><span class="oss-t">take it, use it, just make it your own</span>'
         '<span class="oss-f oss-f2" aria-hidden="true">💐</span></a><br>{note}'
@@ -286,6 +287,11 @@ def prerender(vods):
                                      f'<p class="hint" id="shiny-sub">Every shiny caught in PokeMMO. {len(rows)} and counting.</p>')])
 
 
+# EU, UK and Switzerland: analytics without cookies. Ads storage off everywhere
+CONSENT = ("gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});"
+           "gtag('consent','default',{analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});")
+
+
 def add_tracking():
     """Google Analytics (repo variable GA_ID) and Search Console verification (GSC_VERIFY), when set."""
     ga = os.environ.get("GA_ID", "").strip()
@@ -300,7 +306,7 @@ def add_tracking():
         # gtag.js wants js + config; Tag Manager wants its gtm.js start event, or its Page View triggers never fire
         boot = f"gtag('js',new Date());gtag('config','{ga}');" if ga.startswith("G-") else "dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});"
         head += ("  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}"
-                 f"{boot}"
+                 f"{CONSENT}{boot}"
                  "(function(){function go(){var s=document.createElement('script');s.async=true;"
                  f"s.src='{src}';document.head.appendChild(s)}}"
                  "function idle(){'requestIdleCallback'in window?requestIdleCallback(go,{timeout:2500}):setTimeout(go,1200)}"
