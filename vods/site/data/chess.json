@@ -4,16 +4,16 @@
   "joined": 1583007169,
   "followers": 3,
   "league": "Bronze",
-  "updated": 1798439681,
+  "updated": 1798484500,
   "ratings": {
     "rapid": {
-      "now": 219,
+      "now": 196,
       "best": 349,
       "best_t": 1677390248,
       "best_url": "https://www.chess.com/game/live/190816609588",
-      "win": 14,
-      "draw": 7,
-      "loss": 17
+      "win": 15,
+      "draw": 8,
+      "loss": 19
     },
     "blitz": {
       "now": 121,
@@ -184,6 +184,22 @@
       [
         1798404044,
         219
+      ],
+      [
+        1798466354,
+        196
+      ],
+      [
+        1798467000,
+        195
+      ],
+      [
+        1798467383,
+        216
+      ],
+      [
+        1798467828,
+        196
       ]
     ],
     "blitz": [
@@ -414,19 +430,19 @@
     ]
   },
   "total": {
-    "g": 94,
-    "win": 32,
-    "draw": 10,
-    "loss": 52,
+    "g": 98,
+    "win": 33,
+    "draw": 11,
+    "loss": 54,
     "w": {
-      "win": 16,
+      "win": 17,
       "draw": 5,
-      "loss": 24
+      "loss": 25
     },
     "b": {
       "win": 16,
-      "draw": 5,
-      "loss": 28
+      "draw": 6,
+      "loss": 29
     }
   },
   "reps": [
@@ -434,11 +450,11 @@
       "id": "caro",
       "name": "Caro-Kann",
       "side": "b",
-      "g": 13,
+      "g": 14,
       "win": 4,
       "draw": 1,
-      "loss": 8,
-      "last": 1798403193,
+      "loss": 9,
+      "last": 1798467828,
       "miss": 23,
       "tip": "They opened 1.e4, so 1...c6 is the Caro-Kann.",
       "miss_wdl": {
@@ -528,6 +544,13 @@
       },
       {
         "name": "Petrov's Defense",
+        "g": 3,
+        "win": 1,
+        "draw": 0,
+        "loss": 2
+      },
+      {
+        "name": "Old Benoni Defense",
         "g": 2,
         "win": 1,
         "draw": 0,
@@ -539,22 +562,15 @@
         "win": 0,
         "draw": 0,
         "loss": 1
-      },
-      {
-        "name": "Bishop's Opening",
-        "g": 1,
-        "win": 0,
-        "draw": 0,
-        "loss": 1
       }
     ],
     "b": [
       {
         "name": "Caro-Kann Defense",
-        "g": 13,
+        "g": 14,
         "win": 4,
         "draw": 1,
-        "loss": 8
+        "loss": 9
       },
       {
         "name": "King's Pawn Opening",
@@ -611,23 +627,23 @@
     "win": {
       "resigned": 13,
       "timeout": 10,
-      "abandoned": 4,
+      "abandoned": 5,
       "checkmated": 5
     },
     "loss": {
       "checkmated": 21,
       "timeout": 15,
-      "resigned": 16
+      "resigned": 18
     },
     "draw": {
-      "stalemate": 6,
+      "stalemate": 7,
       "timevsinsufficient": 3,
       "repetition": 1
     }
   },
   "streak": {
     "best": 3,
-    "now": 2
+    "now": 0
   },
   "best_win": {
     "t": 1677458567,
@@ -638,6 +654,66 @@
     "r": 437
   },
   "recent": [
+    {
+      "t": 1798467828,
+      "url": "https://www.chess.com/game/live/191079838220",
+      "tc": "rapid",
+      "me": "b",
+      "r": 196,
+      "opp": "Yousefbatatis8",
+      "or": 202,
+      "res": "loss",
+      "how": "resigned",
+      "op": "Caro-Kann Defense",
+      "acc": 41.62,
+      "rep": "caro",
+      "clk": "10 min"
+    },
+    {
+      "t": 1798467383,
+      "url": "https://www.chess.com/game/live/191079316144",
+      "tc": "rapid",
+      "me": "w",
+      "r": 216,
+      "opp": "Navz2211",
+      "or": 193,
+      "res": "win",
+      "how": "abandoned",
+      "op": "Old Benoni Defense",
+      "acc": 37.77,
+      "rep": "",
+      "clk": "10 min"
+    },
+    {
+      "t": 1798467000,
+      "url": "https://www.chess.com/game/live/191078236046",
+      "tc": "rapid",
+      "me": "b",
+      "r": 195,
+      "opp": "Magii12345",
+      "or": 175,
+      "res": "draw",
+      "how": "stalemate",
+      "op": "Reti Opening Slav Invitation",
+      "acc": 69.97,
+      "rep": "",
+      "clk": "10 min"
+    },
+    {
+      "t": 1798466354,
+      "url": "https://www.chess.com/game/live/191077543826",
+      "tc": "rapid",
+      "me": "w",
+      "r": 196,
+      "opp": "taxxzyy",
+      "or": 232,
+      "res": "loss",
+      "how": "resigned",
+      "op": "Petrov's Defense Steinitz Attack Symmetrical Center Variation Murey Variation",
+      "acc": 56.36,
+      "rep": "",
+      "clk": "10 min"
+    },
     {
       "t": 1798404044,
       "url": "https://www.chess.com/game/live/191009186870",
@@ -876,66 +952,6 @@
       "op": "Caro-Kann Defense",
       "acc": 59.87,
       "rep": "caro",
-      "clk": "3|2"
-    },
-    {
-      "t": 1798073444,
-      "url": "https://www.chess.com/game/live/190609028378",
-      "tc": "blitz",
-      "me": "w",
-      "r": 148,
-      "opp": "lerielnnll",
-      "or": 137,
-      "res": "win",
-      "how": "resigned",
-      "op": "Nimzowitsch Defense Scandinavian Bogoljubov Variation",
-      "acc": 80.97,
-      "rep": "",
-      "clk": "3|2"
-    },
-    {
-      "t": 1798073279,
-      "url": "https://www.chess.com/game/live/190608609658",
-      "tc": "blitz",
-      "me": "b",
-      "r": 133,
-      "opp": "happy-playyee",
-      "or": 138,
-      "res": "loss",
-      "how": "resigned",
-      "op": "Caro-Kann Defense",
-      "acc": 69,
-      "rep": "caro",
-      "clk": "3|2"
-    },
-    {
-      "t": 1798072788,
-      "url": "https://www.chess.com/game/live/190608038160",
-      "tc": "blitz",
-      "me": "w",
-      "r": 149,
-      "opp": "FittingClone",
-      "or": 168,
-      "res": "loss",
-      "how": "checkmated",
-      "op": "Queen's Pawn Opening Chigorin Variation",
-      "acc": 60.35,
-      "rep": "",
-      "clk": "3|2"
-    },
-    {
-      "t": 1798072180,
-      "url": "https://www.chess.com/game/live/190607734810",
-      "tc": "blitz",
-      "me": "w",
-      "r": 165,
-      "opp": "JaydenIopez",
-      "or": 213,
-      "res": "loss",
-      "how": "checkmated",
-      "op": "Vienna Game Falkbeer Variation",
-      "acc": 37.48,
-      "rep": "",
       "clk": "3|2"
     }
   ]
