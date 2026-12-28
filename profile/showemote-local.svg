@@ -122,7 +122,7 @@
     
 
     <text class="description" x="25" y="-5"> 
-      <tspan dy="1.2em" x="25">No description provided</tspan>
+      <tspan dy="1.2em" x="25">Chat types !show &#60;name&#62; and an image, GIF, video or</tspan><tspan dy="1.2em" x="25">sound from your own folder pops up on stream in OBS.</tspan>
     </text>
 
     <g transform="translate(30, 65)">
