@@ -4,7 +4,7 @@
     "emote": {
       "id": "01FS5ZCFG0000500DPPCXJWCP8",
       "name": "o7",
-      "uses": 16
+      "uses": 17
     },
     "top": [
       {
@@ -28,6 +28,16 @@
         }
       },
       {
+        "name": "NightWind02",
+        "color": "#00FF7F",
+        "messages": 116,
+        "emote": {
+          "src": "7",
+          "id": "01FYKQCA280009C6Z6S6QKTHW0",
+          "name": "gl"
+        }
+      },
+      {
         "name": "zdammers03",
         "color": "#5F9EA0",
         "messages": 91,
@@ -40,7 +50,7 @@
       {
         "name": "mystoline",
         "color": "#8A2BE2",
-        "messages": 82,
+        "messages": 83,
         "emote": {
           "src": "7",
           "id": "01GX9P3ZT0000F30TNHG4JCVDY",
@@ -50,7 +60,7 @@
       {
         "name": "colm",
         "color": "#AECCE4",
-        "messages": 72,
+        "messages": 82,
         "emote": {
           "src": "7",
           "id": "01J8ZH399G0008SGMD5K4B90B2",
@@ -68,23 +78,23 @@
         }
       },
       {
-        "name": "NightWind02",
-        "color": "#00FF7F",
-        "messages": 59,
-        "emote": {
-          "src": "7",
-          "id": "01FYKQCA280009C6Z6S6QKTHW0",
-          "name": "gl"
-        }
-      },
-      {
         "name": "EwYouStink",
         "color": "#0000FF",
-        "messages": 51,
+        "messages": 58,
         "emote": {
           "src": "7",
           "id": "01GD0BSJMG000FR6FMGA73Z2C6",
           "name": "WIDEALERT"
+        }
+      },
+      {
+        "name": "DrexsteinA",
+        "color": "#00FF7F",
+        "messages": 53,
+        "emote": {
+          "src": "7",
+          "id": "01FF3R5C30000FF5VVCKV49G6J",
+          "name": "xdd"
         }
       },
       {
@@ -95,16 +105,6 @@
           "src": "7",
           "id": "01HQ5S4MW80008FKJ26EWGDFW9",
           "name": "oh"
-        }
-      },
-      {
-        "name": "DrexsteinA",
-        "color": "#00FF7F",
-        "messages": 46,
-        "emote": {
-          "src": "7",
-          "id": "01FF3R5C30000FF5VVCKV49G6J",
-          "name": "xdd"
         }
       }
     ]

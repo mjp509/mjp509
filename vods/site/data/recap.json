@@ -1,24 +1,24 @@
 {
-  "id": "2968907512",
-  "title": "🍔 man i love christmas 🍔 heart in my chest 🍔 head in the stars 🍔  !showemote 🍔 spin da wheel 🍔",
-  "date": "2026-12-26T01:00:57Z",
+  "id": "2970821316",
+  "title": "🍔 short streamer streams shortly 🍔 heart in my chest 🍔 head in the stars 🍔  !showemote 🍔 spin da wheel 🍔",
+  "date": "2026-12-28T01:55:37Z",
   "game": "PokeMMO",
-  "duration": 10650,
-  "messages": 361,
-  "chatters": 18,
-  "new": 3,
+  "duration": 7040,
+  "messages": 234,
+  "chatters": 12,
+  "new": 2,
   "offset": 0.0,
   "published": true,
   "top": {
-    "name": "shimuzio",
-    "color": "#EF00FF",
-    "messages": 65
+    "name": "NightWind02",
+    "color": "#00FF7F",
+    "messages": 87
   },
   "moments": [
     {
-      "t": 10460,
+      "t": 1860,
       "words": [
-        "o7"
+        "@nightwind02"
       ],
       "tag": "spike"
     }
