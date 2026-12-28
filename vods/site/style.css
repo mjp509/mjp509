@@ -430,11 +430,6 @@ header nav.site-nav { margin-left: auto; display: flex; align-items: center; gap
 .site-notice .site-x:hover { color: var(--text); background: var(--panel-2); }
 @media (max-width: 700px) { .site-notice { width: calc(100% - 24px); font-size: 13px; } }
 
-/* 2:22 AM soldiers (soldier.js): a squad of different sizes and speeds all over the screen */
-.soldiers { position: fixed; inset: 0; z-index: 50; pointer-events: none; overflow: hidden; }
-.soldiers video { position: absolute; left: 0; animation: soldier-walk linear infinite; }
-@keyframes soldier-walk { from { left: -300px; } to { left: 100vw; } }
-
 /* Now playing on Spotify (presence.js + nowplaying.js): centred card with a blurred album-art glow */
 .now-playing { display: flex; justify-content: center; margin: 0 0 24px; }
 .np { position: relative; isolation: isolate; overflow: hidden; display: flex; align-items: center; gap: 16px;
