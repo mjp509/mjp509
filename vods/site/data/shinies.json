@@ -3,6 +3,54 @@
   "url": "https://shinyboard.net/users/Mitchell?tab=showcase",
   "shinies": [
     {
+      "name": "Golett",
+      "species": "Golett",
+      "nick": "Clanker",
+      "sprite": "https://shinyboard.net/sprites/622-Golett.gif",
+      "date": "2026-12-28",
+      "ts": 1798416000,
+      "enc": 119,
+      "method": "5x horde",
+      "loc": "Unova - Dragonspiral Tower (2F)",
+      "ivs": [
+        7,
+        0,
+        14,
+        16,
+        10,
+        31
+      ],
+      "nature": "Timid",
+      "alpha": false,
+      "secret": false,
+      "fav": false,
+      "yt": ""
+    },
+    {
+      "name": "Geodude",
+      "species": "Geodude",
+      "nick": "lil man",
+      "sprite": "https://shinyboard.net/sprites/74-Geodude.gif",
+      "date": "2026-12-27",
+      "ts": 1798329600,
+      "enc": 14175,
+      "method": "single",
+      "loc": "Sinnoh - Route 210 (North)",
+      "ivs": [
+        31,
+        31,
+        1,
+        25,
+        5,
+        9
+      ],
+      "nature": "Calm",
+      "alpha": false,
+      "secret": false,
+      "fav": false,
+      "yt": ""
+    },
+    {
       "name": "Kricketune",
       "species": "Kricketune",
       "nick": "",
