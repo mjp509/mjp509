@@ -1575,6 +1575,38 @@
         "eco": "https://www.chess.com/openings/Caro-Kann-Defense",
         "acc": 41.62,
         "mv": "e4 c6 Bc4 d5 exd5 Nf6 dxc6 bxc6 d4 Be6 Bxe6 fxe6 Nf3 Nbd7 Ng5 e5"
+      },
+      {
+        "t": 1798518192,
+        "url": "https://www.chess.com/game/live/191146840524",
+        "tc": "rapid",
+        "clk": "600",
+        "rated": true,
+        "me": "b",
+        "r": 213,
+        "opp": "MiwaMyWifee",
+        "or": 169,
+        "res": "win",
+        "how": "resigned",
+        "eco": "https://www.chess.com/openings/Caro-Kann-Defense",
+        "acc": 65.02,
+        "mv": "e4 c6 Qh5 g6 Qe5 d6 Qxh8 Nf6 Bc4 d5 exd5 cxd5 Bb3 Ne4 Qxh7 Nc6"
+      },
+      {
+        "t": 1798518276,
+        "url": "https://www.chess.com/game/live/191146999088",
+        "tc": "rapid",
+        "clk": "600",
+        "rated": true,
+        "me": "w",
+        "r": 230,
+        "opp": "omka2323",
+        "or": 204,
+        "res": "win",
+        "how": "resigned",
+        "eco": "https://www.chess.com/openings/Queens-Pawn-Opening-Blackmar-Blackmar-Diemer-Gambit",
+        "acc": 100,
+        "mv": "d4 d5 e4 dxe4 Nc3 Qxd4 Qxd4"
       }
     ]
   }
