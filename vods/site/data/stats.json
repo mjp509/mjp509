@@ -4,7 +4,7 @@
       "live_streams": 6,
       "linked": 6,
       "since": "2026-11-26T01:32:40Z",
-      "folded_until": "2026-12-30T10:43:10Z"
+      "folded_until": "2026-12-30T18:08:34Z"
     },
     "metrics": [
       {
@@ -4588,7 +4588,7 @@
         {
           "tag": "Timing",
           "weight": 68,
-          "basis": "167 hourly samples of PokeMMO",
+          "basis": "169 hourly samples of PokeMMO",
           "title": "Least crowded PokeMMO hours: [[slot:117]], [[slot:18]], [[slot:139]]",
           "detail": "Those hours average 15.6 viewers per live channel vs 7.5 typically.",
           "tip": "More viewers per channel means less competition for attention. Try a stream in one of those windows.",
@@ -4778,8 +4778,8 @@
       {
         "gid": "457975278",
         "game": "PokeMMO",
-        "slots_sampled": 110,
-        "samples": 167,
+        "slots_sampled": 111,
+        "samples": 169,
         "cells": [
           [
             1,
@@ -5195,11 +5195,11 @@
             9.0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            7.0,
+            60,
+            8.57,
+            7.0
           ],
           [
             0,
@@ -5244,11 +5244,11 @@
             0
           ],
           [
-            2,
-            10.0,
-            121,
-            12.1,
-            5.8
+            3,
+            13.3,
+            156,
+            11.72,
+            4.8
           ],
           [
             0,
@@ -5962,8 +5962,8 @@
       {
         "gid": "460316",
         "game": "Brawlhalla",
-        "slots_sampled": 76,
-        "samples": 80,
+        "slots_sampled": 78,
+        "samples": 82,
         "cells": [
           [
             1,
@@ -6379,11 +6379,11 @@
             2.0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            33.0,
+            468,
+            14.18,
+            2.0
           ],
           [
             0,
@@ -6428,11 +6428,11 @@
             0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            53.0,
+            554,
+            10.45,
+            3.0
           ],
           [
             0,
