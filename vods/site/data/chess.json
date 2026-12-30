@@ -4,23 +4,23 @@
   "joined": 1583007169,
   "followers": 3,
   "league": "Bronze",
-  "updated": 1798659150,
+  "updated": 1798669537,
   "ratings": {
     "rapid": {
-      "now": 185,
+      "now": 208,
       "best": 349,
       "best_t": 1677390248,
       "best_url": "https://www.chess.com/game/live/190816609588",
-      "win": 18,
-      "draw": 8,
-      "loss": 23
+      "win": 21,
+      "draw": 9,
+      "loss": 24
     },
     "blitz": {
-      "now": 108,
+      "now": 131,
       "best": 592,
       "best_t": 1583007902,
       "best_url": "https://www.chess.com/game/live/71196949097",
-      "win": 18,
+      "win": 20,
       "draw": 3,
       "loss": 36
     },
@@ -228,6 +228,26 @@
       [
         1798593301,
         185
+      ],
+      [
+        1798665743,
+        172
+      ],
+      [
+        1798666050,
+        185
+      ],
+      [
+        1798666647,
+        184
+      ],
+      [
+        1798666948,
+        196
+      ],
+      [
+        1798667024,
+        208
       ]
     ],
     "blitz": [
@@ -458,22 +478,30 @@
       [
         1798593569,
         108
+      ],
+      [
+        1798667083,
+        120
+      ],
+      [
+        1798667590,
+        131
       ]
     ]
   },
   "total": {
-    "g": 106,
-    "win": 36,
-    "draw": 11,
-    "loss": 59,
+    "g": 113,
+    "win": 41,
+    "draw": 12,
+    "loss": 60,
     "w": {
-      "win": 19,
+      "win": 22,
       "draw": 5,
-      "loss": 27
+      "loss": 28
     },
     "b": {
-      "win": 17,
-      "draw": 6,
+      "win": 19,
+      "draw": 7,
       "loss": 32
     }
   },
@@ -482,11 +510,11 @@
       "id": "caro",
       "name": "Caro-Kann",
       "side": "b",
-      "g": 17,
+      "g": 18,
       "win": 5,
-      "draw": 1,
+      "draw": 2,
       "loss": 11,
-      "last": 1798593569,
+      "last": 1798666647,
       "miss": 23,
       "tip": "They opened 1.e4, so 1...c6 is the Caro-Kann.",
       "miss_wdl": {
@@ -541,10 +569,17 @@
     "w": [
       {
         "name": "Queen's Pawn Opening",
-        "g": 21,
-        "win": 8,
+        "g": 22,
+        "win": 9,
         "draw": 3,
         "loss": 10
+      },
+      {
+        "name": "Nimzowitsch Defense",
+        "g": 6,
+        "win": 4,
+        "draw": 1,
+        "loss": 1
       },
       {
         "name": "King's Pawn Opening",
@@ -561,16 +596,9 @@
         "loss": 4
       },
       {
-        "name": "Nimzowitsch Defense",
+        "name": "Caro-Kann Defense",
         "g": 4,
         "win": 3,
-        "draw": 1,
-        "loss": 0
-      },
-      {
-        "name": "Caro-Kann Defense",
-        "g": 3,
-        "win": 2,
         "draw": 1,
         "loss": 0
       },
@@ -599,9 +627,9 @@
     "b": [
       {
         "name": "Caro-Kann Defense",
-        "g": 17,
+        "g": 18,
         "win": 5,
-        "draw": 1,
+        "draw": 2,
         "loss": 11
       },
       {
@@ -613,8 +641,8 @@
       },
       {
         "name": "Queen's Pawn Opening",
-        "g": 6,
-        "win": 2,
+        "g": 7,
+        "win": 3,
         "draw": 1,
         "loss": 3
       },
@@ -640,42 +668,42 @@
         "loss": 2
       },
       {
+        "name": "Mieses Opening",
+        "g": 2,
+        "win": 1,
+        "draw": 0,
+        "loss": 1
+      },
+      {
         "name": "English Opening",
         "g": 1,
         "win": 0,
         "draw": 0,
         "loss": 1
-      },
-      {
-        "name": "Nimzowitsch Defense",
-        "g": 1,
-        "win": 0,
-        "draw": 1,
-        "loss": 0
       }
     ]
   },
   "ends": {
     "win": {
-      "resigned": 16,
-      "timeout": 10,
-      "abandoned": 5,
-      "checkmated": 5
+      "resigned": 18,
+      "timeout": 11,
+      "abandoned": 6,
+      "checkmated": 6
     },
     "loss": {
-      "checkmated": 22,
+      "checkmated": 23,
       "timeout": 15,
       "resigned": 22
     },
     "draw": {
-      "stalemate": 7,
+      "stalemate": 8,
       "timevsinsufficient": 3,
       "repetition": 1
     }
   },
   "streak": {
-    "best": 3,
-    "now": 0
+    "best": 4,
+    "now": 4
   },
   "best_win": {
     "t": 1677458567,
@@ -686,6 +714,111 @@
     "r": 437
   },
   "recent": [
+    {
+      "t": 1798667590,
+      "url": "https://www.chess.com/game/live/191342472300",
+      "tc": "blitz",
+      "me": "w",
+      "r": 131,
+      "opp": "LeeNanqimi",
+      "or": 100,
+      "res": "win",
+      "how": "timeout",
+      "op": "Queen's Pawn Opening Blackmar Gambit",
+      "acc": 66.47,
+      "rep": "",
+      "clk": "5 min"
+    },
+    {
+      "t": 1798667083,
+      "url": "https://www.chess.com/game/live/191342449772",
+      "tc": "blitz",
+      "me": "b",
+      "r": 120,
+      "opp": "bobbyfisher123988",
+      "or": 100,
+      "res": "win",
+      "how": "resigned",
+      "op": "Queen's Pawn Opening",
+      "acc": null,
+      "rep": "",
+      "clk": "5 min"
+    },
+    {
+      "t": 1798667024,
+      "url": "https://www.chess.com/game/live/191342289226",
+      "tc": "rapid",
+      "me": "w",
+      "r": 208,
+      "opp": "BD_tamilan",
+      "or": 185,
+      "res": "win",
+      "how": "checkmated",
+      "op": "Nimzowitsch Defense Scandinavian Variation",
+      "acc": 76.41,
+      "rep": "",
+      "clk": "10 min"
+    },
+    {
+      "t": 1798666948,
+      "url": "https://www.chess.com/game/live/191342002626",
+      "tc": "rapid",
+      "me": "b",
+      "r": 196,
+      "opp": "darock2161",
+      "or": 185,
+      "res": "win",
+      "how": "abandoned",
+      "op": "Mieses Opening",
+      "acc": null,
+      "rep": "",
+      "clk": "10 min"
+    },
+    {
+      "t": 1798666647,
+      "url": "https://www.chess.com/game/live/191341087778",
+      "tc": "rapid",
+      "me": "b",
+      "r": 184,
+      "opp": "pixarPioner",
+      "or": 162,
+      "res": "draw",
+      "how": "stalemate",
+      "op": "Caro-Kann Defense",
+      "acc": 66.79,
+      "rep": "caro",
+      "clk": "10 min"
+    },
+    {
+      "t": 1798666050,
+      "url": "https://www.chess.com/game/live/191340600564",
+      "tc": "rapid",
+      "me": "w",
+      "r": 185,
+      "opp": "warotsud",
+      "or": 149,
+      "res": "win",
+      "how": "resigned",
+      "op": "Caro-Kann Defense Main Line",
+      "acc": 67.35,
+      "rep": "",
+      "clk": "10 min"
+    },
+    {
+      "t": 1798665743,
+      "url": "https://www.chess.com/game/live/191339951128",
+      "tc": "rapid",
+      "me": "w",
+      "r": 172,
+      "opp": "Matv2014",
+      "or": 200,
+      "res": "loss",
+      "how": "checkmated",
+      "op": "Nimzowitsch Defense Scandinavian Variation",
+      "acc": null,
+      "rep": "",
+      "clk": "10 min"
+    },
     {
       "t": 1798593569,
       "url": "https://www.chess.com/game/live/191246428554",
@@ -879,111 +1012,6 @@
       "op": "Slav Defense Modern Three Knights Variation",
       "acc": 79.36,
       "rep": "",
-      "clk": "10 min"
-    },
-    {
-      "t": 1798403397,
-      "url": "https://www.chess.com/game/live/191008919042",
-      "tc": "rapid",
-      "me": "w",
-      "r": 195,
-      "opp": "koarx",
-      "or": 180,
-      "res": "win",
-      "how": "resigned",
-      "op": "Englund Gambit",
-      "acc": 66.04,
-      "rep": "",
-      "clk": "10 min"
-    },
-    {
-      "t": 1798403193,
-      "url": "https://www.chess.com/game/live/191008524898",
-      "tc": "rapid",
-      "me": "b",
-      "r": 167,
-      "opp": "DjuroIsHere",
-      "or": 223,
-      "res": "loss",
-      "how": "checkmated",
-      "op": "Caro-Kann Defense Modern Variation",
-      "acc": 53.01,
-      "rep": "caro",
-      "clk": "10 min"
-    },
-    {
-      "t": 1798402892,
-      "url": "https://www.chess.com/game/live/191007947424",
-      "tc": "rapid",
-      "me": "w",
-      "r": 194,
-      "opp": "DottedGenre",
-      "or": 243,
-      "res": "loss",
-      "how": "resigned",
-      "op": "Queen's Pawn Opening Blackmar Blackmar Diemer Gambit",
-      "acc": 69.83,
-      "rep": "",
-      "clk": "10 min"
-    },
-    {
-      "t": 1798326085,
-      "url": "https://www.chess.com/game/live/190915220802",
-      "tc": "rapid",
-      "me": "b",
-      "r": 224,
-      "opp": "FergBOSS",
-      "or": 279,
-      "res": "loss",
-      "how": "resigned",
-      "op": "Queen's Pawn Opening",
-      "acc": 61.95,
-      "rep": "",
-      "clk": "10 min"
-    },
-    {
-      "t": 1798325689,
-      "url": "https://www.chess.com/game/live/190914597192",
-      "tc": "rapid",
-      "me": "w",
-      "r": 257,
-      "opp": "Flingoon",
-      "or": 321,
-      "res": "loss",
-      "how": "checkmated",
-      "op": "Queen's Pawn Opening Blackmar Gambit",
-      "acc": 70.58,
-      "rep": "",
-      "clk": "10 min"
-    },
-    {
-      "t": 1798244609,
-      "url": "https://www.chess.com/game/live/190816609588",
-      "tc": "rapid",
-      "me": "b",
-      "r": 292,
-      "opp": "gaganboi",
-      "or": 251,
-      "res": "win",
-      "how": "checkmated",
-      "op": "Queen's Pawn Opening Pseudo Catalan Variation",
-      "acc": 86.95,
-      "rep": "",
-      "clk": "10 min"
-    },
-    {
-      "t": 1798243768,
-      "url": "https://www.chess.com/game/live/190815784058",
-      "tc": "rapid",
-      "me": "b",
-      "r": 249,
-      "opp": "5Aled_3",
-      "or": 190,
-      "res": "win",
-      "how": "resigned",
-      "op": "Caro-Kann Defense",
-      "acc": 90.71,
-      "rep": "caro",
       "clk": "10 min"
     }
   ]

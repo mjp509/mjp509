@@ -4,7 +4,7 @@
       "live_streams": 6,
       "linked": 6,
       "since": "2026-11-26T01:32:40Z",
-      "folded_until": "2026-12-30T18:08:34Z"
+      "folded_until": "2026-12-30T21:25:46Z"
     },
     "metrics": [
       {
@@ -4588,7 +4588,7 @@
         {
           "tag": "Timing",
           "weight": 68,
-          "basis": "169 hourly samples of PokeMMO",
+          "basis": "172 hourly samples of PokeMMO",
           "title": "Least crowded PokeMMO hours: [[slot:117]], [[slot:18]], [[slot:139]]",
           "detail": "Those hours average 15.6 viewers per live channel vs 7.5 typically.",
           "tip": "More viewers per channel means less competition for attention. Try a stream in one of those windows.",
@@ -4778,8 +4778,8 @@
       {
         "gid": "457975278",
         "game": "PokeMMO",
-        "slots_sampled": 111,
-        "samples": 169,
+        "slots_sampled": 114,
+        "samples": 172,
         "cells": [
           [
             1,
@@ -5251,25 +5251,25 @@
             4.8
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            20.0,
+            236,
+            11.8,
+            2.0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            22.0,
+            280,
+            12.73,
+            2.5
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            22.0,
+            322,
+            14.64,
+            4.0
           ],
           [
             1,
@@ -5962,8 +5962,8 @@
       {
         "gid": "460316",
         "game": "Brawlhalla",
-        "slots_sampled": 78,
-        "samples": 82,
+        "slots_sampled": 81,
+        "samples": 85,
         "cells": [
           [
             1,
@@ -6435,25 +6435,25 @@
             3.0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            67.0,
+            618,
+            9.22,
+            2.0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            53.0,
+            589,
+            11.11,
+            2.0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            71.0,
+            730,
+            10.28,
+            2.0
           ],
           [
             0,
@@ -7370,22 +7370,22 @@
     },
     "weekly": {
       "this": {
-        "streams": 5,
-        "hours": 13.3,
+        "streams": 4,
+        "hours": 10.0,
         "avg_viewers": 10.8,
         "peak_viewers": 28,
-        "chatters": 42,
-        "new_chatters": 22,
-        "messages": 1623
+        "chatters": 38,
+        "new_chatters": 12,
+        "messages": 1141
       },
       "last": {
-        "streams": 2,
-        "hours": 3.5,
-        "avg_viewers": 12.3,
+        "streams": 3,
+        "hours": 6.8,
+        "avg_viewers": 11.7,
         "peak_viewers": 22,
-        "chatters": 20,
-        "new_chatters": 9,
-        "messages": 211
+        "chatters": 32,
+        "new_chatters": 19,
+        "messages": 693
       },
       "followers": 0,
       "subs": 0,
