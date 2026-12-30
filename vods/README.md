@@ -85,7 +85,7 @@ Go to **Actions → Sync VODs → Run workflow**. When it finishes, the site dep
 ## After each stream
 Upload the VOD to YouTube as **Public**, with the **same title** it had on Twitch. That's all you do.
 
-Every 2 hours, **Sync VODs** saves the chat of new Twitch VODs and publishes each one as soon as its YouTube upload shows up.
+Every 4 hours, **Sync VODs** saves the chat of new Twitch VODs and publishes each one as soon as its YouTube upload shows up.
 Twitch deletes VODs after a while (7 to 60 days, depending on your account), and the chat has to be saved before that, so leave the sync running.
 
 ## Optional extras

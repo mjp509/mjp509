@@ -27,6 +27,15 @@ jobs:
         with:
           sparse-checkout: vods
 
+      - name: Start the sync if it's due
+        if: steps.check.outputs.ok
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          last=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/sync-vods.yml/runs?per_page=1" --jq '.workflow_runs[0].created_at // "1970-01-01T00:00:00Z"')
+          age=$(( ($(date +%s) - $(date -d "$last" +%s)) / 60 ))
+          if [ "$age" -ge 225 ]; then gh workflow run sync-vods.yml --ref main -R "$GITHUB_REPOSITORY" && echo "last sync $age min ago, started one"; fi
+
       - uses: actions/cache/restore@v4
         if: steps.check.outputs.ok
         with:

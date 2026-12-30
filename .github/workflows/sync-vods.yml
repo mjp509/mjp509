@@ -2,7 +2,7 @@ name: Sync VODs
 
 on:
   schedule:
-    - cron: "17 */2 * * *"
+    - cron: "17 */4 * * *"  # GitHub often skips these; the live monitor starts a sync when one is due
   workflow_dispatch:
 
 permissions:
