@@ -2,9 +2,9 @@
   {
     "month": "2026-12",
     "emote": {
-      "id": "01FS5ZCFG0000500DPPCXJWCP8",
-      "name": "o7",
-      "uses": 17
+      "id": "01F5PCRCE0000BAN36SW3MYWMV",
+      "name": "lol",
+      "uses": 21
     },
     "top": [
       {
@@ -40,11 +40,21 @@
       {
         "name": "zdammers03",
         "color": "#5F9EA0",
-        "messages": 91,
+        "messages": 113,
         "emote": {
           "src": "7",
-          "id": "01FZ975PV8000B4AWRZNMVNEXN",
-          "name": "LOL"
+          "id": "01JM0AM4PT4VCWBF7YPAKP7VKQ",
+          "name": "agahi"
+        }
+      },
+      {
+        "name": "colm",
+        "color": "#AECCE4",
+        "messages": 96,
+        "emote": {
+          "src": "7",
+          "id": "01J8ZH399G0008SGMD5K4B90B2",
+          "name": "mitch"
         }
       },
       {
@@ -58,13 +68,13 @@
         }
       },
       {
-        "name": "colm",
-        "color": "#AECCE4",
-        "messages": 82,
+        "name": "EwYouStink",
+        "color": "#0000FF",
+        "messages": 64,
         "emote": {
           "src": "7",
-          "id": "01J8ZH399G0008SGMD5K4B90B2",
-          "name": "mitch"
+          "id": "01GD0BSJMG000FR6FMGA73Z2C6",
+          "name": "WIDEALERT"
         }
       },
       {
@@ -78,33 +88,23 @@
         }
       },
       {
-        "name": "EwYouStink",
-        "color": "#0000FF",
+        "name": "smokemmo",
+        "color": "#2E8B57",
+        "messages": 61,
+        "emote": {
+          "src": "7",
+          "id": "01JNCMMSMK7WZ48ACN0YYFGSCR",
+          "name": "dansi"
+        }
+      },
+      {
+        "name": "ladyyykillaa",
+        "color": "#DAA520",
         "messages": 58,
         "emote": {
           "src": "7",
-          "id": "01GD0BSJMG000FR6FMGA73Z2C6",
-          "name": "WIDEALERT"
-        }
-      },
-      {
-        "name": "DrexsteinA",
-        "color": "#00FF7F",
-        "messages": 53,
-        "emote": {
-          "src": "7",
-          "id": "01FF3R5C30000FF5VVCKV49G6J",
-          "name": "xdd"
-        }
-      },
-      {
-        "name": "niallruss",
-        "color": "",
-        "messages": 47,
-        "emote": {
-          "src": "7",
-          "id": "01HQ5S4MW80008FKJ26EWGDFW9",
-          "name": "oh"
+          "id": "01F5PCRCE0000BAN36SW3MYWMV",
+          "name": "lol"
         }
       }
     ]

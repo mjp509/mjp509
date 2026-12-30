@@ -1,10 +1,10 @@
 {
   "insights": {
     "monitor": {
-      "live_streams": 5,
-      "linked": 5,
+      "live_streams": 6,
+      "linked": 6,
       "since": "2026-11-26T01:32:40Z",
-      "folded_until": "2026-12-30T01:55:20Z"
+      "folded_until": "2026-12-30T10:43:10Z"
     },
     "metrics": [
       {
@@ -69,116 +69,116 @@
       }
     ],
     "report": {
-      "id": "2970821316",
-      "title": "🍔 short streamer streams shortly 🍔 heart in my chest 🍔 head in the stars 🍔  !showemote 🍔 spin da wheel 🍔",
-      "date": "2026-12-28T01:55:37Z",
+      "id": "2972756085",
+      "title": "🍔 good will shunting 🍔 what winds your clock?🍔  !showemote 🍔 spin da wheel 🍔",
+      "date": "2026-12-30T02:25:25Z",
       "metrics": [
         {
           "key": "avg_viewers",
           "label": "Avg viewers",
           "higher": true,
-          "value": 5.8,
-          "baseline": 11.78,
-          "baseline_n": 5,
-          "delta_pct": -50.8,
-          "place": 7,
-          "of": 7,
+          "value": 11.7,
+          "baseline": 10.78,
+          "baseline_n": 6,
+          "delta_pct": 8.5,
+          "place": 3,
+          "of": 8,
           "best": false
         },
         {
           "key": "peak_viewers",
           "label": "Peak viewers",
           "higher": true,
-          "value": 11,
-          "baseline": 19.2,
-          "baseline_n": 5,
-          "delta_pct": -42.7,
-          "place": 6,
-          "of": 7,
+          "value": 17,
+          "baseline": 17.83,
+          "baseline_n": 6,
+          "delta_pct": -4.7,
+          "place": 4,
+          "of": 8,
           "best": false
         },
         {
           "key": "cat_top_pct",
           "label": "Category rank (top %)",
           "higher": false,
-          "value": 40.0,
-          "baseline": 19.1,
-          "baseline_n": 4,
-          "delta_pct": 109.4,
-          "place": 5,
-          "of": 5,
+          "value": 21.1,
+          "baseline": 23.28,
+          "baseline_n": 5,
+          "delta_pct": -9.4,
+          "place": 3,
+          "of": 6,
           "best": false
         },
         {
           "key": "mpm",
           "label": "Messages / min",
           "higher": true,
-          "value": 1.99,
-          "baseline": 1.66,
+          "value": 1.77,
+          "baseline": 1.68,
           "baseline_n": 10,
-          "delta_pct": 20.2,
-          "place": 5,
-          "of": 12,
+          "delta_pct": 5.5,
+          "place": 7,
+          "of": 13,
           "best": false
         },
         {
           "key": "chatters",
           "label": "Unique chatters",
           "higher": true,
-          "value": 12,
-          "baseline": 13.9,
+          "value": 13,
+          "baseline": 14.1,
           "baseline_n": 10,
-          "delta_pct": -13.7,
-          "place": 9,
-          "of": 12,
+          "delta_pct": -7.8,
+          "place": 8,
+          "of": 13,
           "best": false
         },
         {
           "key": "new",
           "label": "New chatters",
           "higher": true,
-          "value": 2,
-          "baseline": 5.6,
+          "value": 3,
+          "baseline": 5,
           "baseline_n": 10,
-          "delta_pct": -64.3,
-          "place": 10,
-          "of": 12,
+          "delta_pct": -40.0,
+          "place": 9,
+          "of": 13,
           "best": false
         },
         {
           "key": "return_rate",
           "label": "Returning chatters %",
           "higher": true,
-          "value": 83.3,
-          "baseline": 62.08,
+          "value": 76.9,
+          "baseline": 68.41,
           "baseline_n": 10,
-          "delta_pct": 34.2,
-          "place": 2,
-          "of": 11,
+          "delta_pct": 12.4,
+          "place": 6,
+          "of": 12,
           "best": false
         },
         {
           "key": "engagement",
           "label": "Chatters per viewer",
           "higher": true,
-          "value": 2.07,
-          "baseline": 1.61,
-          "baseline_n": 5,
-          "delta_pct": 28.3,
-          "place": 2,
-          "of": 7,
+          "value": 1.11,
+          "baseline": 1.69,
+          "baseline_n": 6,
+          "delta_pct": -34.3,
+          "place": 7,
+          "of": 8,
           "best": false
         },
         {
           "key": "hours",
           "label": "Stream length (h)",
           "higher": null,
-          "value": 1.96,
+          "value": 2.12,
           "baseline": 2.5,
           "baseline_n": 10,
-          "delta_pct": -21.8,
-          "place": 10,
-          "of": 12,
+          "delta_pct": -15.1,
+          "place": 9,
+          "of": 13,
           "best": false
         }
       ]
@@ -387,6 +387,23 @@
         "engagement": 2.07,
         "follow_rate": null,
         "hours": 1.96
+      },
+      {
+        "id": "2972756085",
+        "date": "2026-12-30T02:25:25Z",
+        "title": "🍔 good will shunting 🍔 what winds your clock?🍔  !showemote 🍔 spin da wheel 🍔",
+        "avg_viewers": 11.7,
+        "peak_viewers": 17,
+        "followers_gained": null,
+        "subs_change": null,
+        "cat_top_pct": 21.1,
+        "mpm": 1.77,
+        "chatters": 13,
+        "new": 3,
+        "return_rate": 76.9,
+        "engagement": 1.11,
+        "follow_rate": null,
+        "hours": 2.12
       }
     ],
     "curves": {
@@ -3799,6 +3816,683 @@
             "PokeMMO"
           ]
         ]
+      },
+      "2972756085": {
+        "followers": [],
+        "viewers": [
+          [
+            0.3,
+            0
+          ],
+          [
+            2.3,
+            1
+          ],
+          [
+            4.3,
+            3
+          ],
+          [
+            6.3,
+            3
+          ],
+          [
+            8.3,
+            3
+          ],
+          [
+            10.3,
+            8
+          ],
+          [
+            12.3,
+            8
+          ],
+          [
+            14.3,
+            14
+          ],
+          [
+            16.4,
+            14
+          ],
+          [
+            18.4,
+            12
+          ],
+          [
+            20.4,
+            12
+          ],
+          [
+            22.4,
+            13
+          ],
+          [
+            24.4,
+            13
+          ],
+          [
+            26.4,
+            13
+          ],
+          [
+            26.6,
+            13
+          ],
+          [
+            28.6,
+            12
+          ],
+          [
+            30.6,
+            11
+          ],
+          [
+            32.6,
+            11
+          ],
+          [
+            34.6,
+            11
+          ],
+          [
+            36.6,
+            10
+          ],
+          [
+            38.6,
+            10
+          ],
+          [
+            40.6,
+            10
+          ],
+          [
+            42.7,
+            10
+          ],
+          [
+            44.7,
+            11
+          ],
+          [
+            46.7,
+            11
+          ],
+          [
+            48.7,
+            14
+          ],
+          [
+            50.7,
+            14
+          ],
+          [
+            52.7,
+            13
+          ],
+          [
+            54.7,
+            13
+          ],
+          [
+            56.7,
+            11
+          ],
+          [
+            58.7,
+            10
+          ],
+          [
+            60.7,
+            10
+          ],
+          [
+            62.7,
+            10
+          ],
+          [
+            64.7,
+            11
+          ],
+          [
+            66.7,
+            11
+          ],
+          [
+            68.7,
+            14
+          ],
+          [
+            70.7,
+            14
+          ],
+          [
+            72.7,
+            13
+          ],
+          [
+            74.7,
+            13
+          ],
+          [
+            75.0,
+            12
+          ],
+          [
+            77.0,
+            12
+          ],
+          [
+            79.0,
+            15
+          ],
+          [
+            81.0,
+            15
+          ],
+          [
+            83.0,
+            13
+          ],
+          [
+            85.0,
+            13
+          ],
+          [
+            87.0,
+            13
+          ],
+          [
+            89.0,
+            12
+          ],
+          [
+            91.0,
+            12
+          ],
+          [
+            93.0,
+            16
+          ],
+          [
+            95.0,
+            16
+          ],
+          [
+            97.0,
+            13
+          ],
+          [
+            99.0,
+            13
+          ],
+          [
+            101.0,
+            15
+          ],
+          [
+            103.0,
+            15
+          ],
+          [
+            105.0,
+            15
+          ],
+          [
+            107.1,
+            10
+          ],
+          [
+            109.1,
+            10
+          ],
+          [
+            111.1,
+            10
+          ],
+          [
+            113.1,
+            14
+          ],
+          [
+            115.1,
+            14
+          ],
+          [
+            117.1,
+            13
+          ],
+          [
+            119.1,
+            13
+          ],
+          [
+            121.1,
+            13
+          ],
+          [
+            123.1,
+            17
+          ],
+          [
+            123.3,
+            17
+          ],
+          [
+            125.4,
+            17
+          ],
+          [
+            127.4,
+            6
+          ]
+        ],
+        "rank": [
+          [
+            0.3,
+            26,
+            26,
+            "PokeMMO"
+          ],
+          [
+            2.3,
+            20,
+            25,
+            "PokeMMO"
+          ],
+          [
+            4.3,
+            13,
+            25,
+            "PokeMMO"
+          ],
+          [
+            6.3,
+            12,
+            25,
+            "PokeMMO"
+          ],
+          [
+            8.3,
+            15,
+            26,
+            "PokeMMO"
+          ],
+          [
+            10.3,
+            8,
+            25,
+            "PokeMMO"
+          ],
+          [
+            12.3,
+            8,
+            25,
+            "PokeMMO"
+          ],
+          [
+            14.3,
+            5,
+            23,
+            "PokeMMO"
+          ],
+          [
+            16.4,
+            4,
+            23,
+            "PokeMMO"
+          ],
+          [
+            18.4,
+            6,
+            23,
+            "PokeMMO"
+          ],
+          [
+            20.4,
+            6,
+            23,
+            "PokeMMO"
+          ],
+          [
+            22.4,
+            3,
+            22,
+            "PokeMMO"
+          ],
+          [
+            24.4,
+            4,
+            22,
+            "PokeMMO"
+          ],
+          [
+            26.4,
+            5,
+            22,
+            "PokeMMO"
+          ],
+          [
+            26.6,
+            5,
+            22,
+            "PokeMMO"
+          ],
+          [
+            28.6,
+            6,
+            21,
+            "PokeMMO"
+          ],
+          [
+            30.6,
+            6,
+            21,
+            "PokeMMO"
+          ],
+          [
+            32.6,
+            6,
+            21,
+            "PokeMMO"
+          ],
+          [
+            34.6,
+            6,
+            21,
+            "PokeMMO"
+          ],
+          [
+            36.6,
+            6,
+            21,
+            "PokeMMO"
+          ],
+          [
+            38.6,
+            6,
+            21,
+            "PokeMMO"
+          ],
+          [
+            40.6,
+            6,
+            21,
+            "PokeMMO"
+          ],
+          [
+            42.7,
+            6,
+            21,
+            "PokeMMO"
+          ],
+          [
+            44.7,
+            5,
+            21,
+            "PokeMMO"
+          ],
+          [
+            46.7,
+            5,
+            22,
+            "PokeMMO"
+          ],
+          [
+            48.7,
+            3,
+            21,
+            "PokeMMO"
+          ],
+          [
+            50.7,
+            4,
+            21,
+            "PokeMMO"
+          ],
+          [
+            52.7,
+            3,
+            21,
+            "PokeMMO"
+          ],
+          [
+            54.7,
+            3,
+            21,
+            "PokeMMO"
+          ],
+          [
+            56.7,
+            5,
+            21,
+            "PokeMMO"
+          ],
+          [
+            58.7,
+            5,
+            21,
+            "PokeMMO"
+          ],
+          [
+            60.7,
+            5,
+            21,
+            "PokeMMO"
+          ],
+          [
+            62.7,
+            5,
+            19,
+            "PokeMMO"
+          ],
+          [
+            64.7,
+            6,
+            19,
+            "PokeMMO"
+          ],
+          [
+            66.7,
+            6,
+            18,
+            "PokeMMO"
+          ],
+          [
+            68.7,
+            3,
+            19,
+            "PokeMMO"
+          ],
+          [
+            70.7,
+            4,
+            19,
+            "PokeMMO"
+          ],
+          [
+            72.7,
+            4,
+            20,
+            "PokeMMO"
+          ],
+          [
+            74.7,
+            4,
+            20,
+            "PokeMMO"
+          ],
+          [
+            75.0,
+            5,
+            20,
+            "PokeMMO"
+          ],
+          [
+            77.0,
+            4,
+            19,
+            "PokeMMO"
+          ],
+          [
+            79.0,
+            3,
+            19,
+            "PokeMMO"
+          ],
+          [
+            81.0,
+            3,
+            19,
+            "PokeMMO"
+          ],
+          [
+            83.0,
+            3,
+            19,
+            "PokeMMO"
+          ],
+          [
+            85.0,
+            3,
+            19,
+            "PokeMMO"
+          ],
+          [
+            87.0,
+            3,
+            20,
+            "PokeMMO"
+          ],
+          [
+            89.0,
+            4,
+            19,
+            "PokeMMO"
+          ],
+          [
+            91.0,
+            4,
+            21,
+            "PokeMMO"
+          ],
+          [
+            93.0,
+            3,
+            21,
+            "PokeMMO"
+          ],
+          [
+            95.0,
+            3,
+            20,
+            "PokeMMO"
+          ],
+          [
+            97.0,
+            4,
+            19,
+            "PokeMMO"
+          ],
+          [
+            99.0,
+            4,
+            18,
+            "PokeMMO"
+          ],
+          [
+            101.0,
+            3,
+            18,
+            "PokeMMO"
+          ],
+          [
+            103.0,
+            3,
+            20,
+            "PokeMMO"
+          ],
+          [
+            105.0,
+            3,
+            19,
+            "PokeMMO"
+          ],
+          [
+            107.1,
+            4,
+            19,
+            "PokeMMO"
+          ],
+          [
+            109.1,
+            5,
+            18,
+            "PokeMMO"
+          ],
+          [
+            111.1,
+            7,
+            19,
+            "PokeMMO"
+          ],
+          [
+            113.1,
+            3,
+            19,
+            "PokeMMO"
+          ],
+          [
+            115.1,
+            3,
+            18,
+            "PokeMMO"
+          ],
+          [
+            117.1,
+            4,
+            19,
+            "PokeMMO"
+          ],
+          [
+            119.1,
+            4,
+            19,
+            "PokeMMO"
+          ],
+          [
+            121.1,
+            4,
+            20,
+            "PokeMMO"
+          ],
+          [
+            123.1,
+            3,
+            20,
+            "PokeMMO"
+          ],
+          [
+            123.3,
+            3,
+            20,
+            "PokeMMO"
+          ],
+          [
+            125.4,
+            3,
+            20,
+            "PokeMMO"
+          ],
+          [
+            127.4,
+            11,
+            20,
+            "PokeMMO"
+          ]
+        ]
       }
     },
     "retention": [
@@ -3848,8 +4542,8 @@
         "id": "2963619985",
         "date": "2026-12-20T01:48:29Z",
         "new": 9,
-        "came_back": 0,
-        "rate": 0.0
+        "came_back": 1,
+        "rate": 11.1
       },
       {
         "id": "2967057263",
@@ -3871,6 +4565,13 @@
         "new": 3,
         "came_back": 0,
         "rate": 0.0
+      },
+      {
+        "id": "2970821316",
+        "date": "2026-12-28T01:55:37Z",
+        "new": 2,
+        "came_back": 0,
+        "rate": 0.0
       }
     ],
     "advice": {
@@ -3878,45 +4579,36 @@
         {
           "tag": "Length",
           "weight": 75,
-          "basis": "viewer curves from 4 streams",
-          "title": "Your audience peaks about 1h15 in",
-          "detail": "Viewers are highest around 1h15 and down 38% from that peak by 3h15. 0 of 7 streams ran well past that.",
-          "tip": "Put your best segment around 1h15. Past 3h15, either wrap up or switch it up to re-hook people.",
+          "basis": "viewer curves from 5 streams",
+          "title": "Your audience peaks about 2h15 in",
+          "detail": "Viewers are highest around 2h15 and down 37% from that peak by 3h15. 0 of 8 streams ran well past that.",
+          "tip": "Put your best segment around 2h15. Past 3h15, either wrap up or switch it up to re-hook people.",
           "tab": "streams"
         },
         {
           "tag": "Timing",
           "weight": 68,
-          "basis": "164 hourly samples of PokeMMO",
+          "basis": "167 hourly samples of PokeMMO",
           "title": "Least crowded PokeMMO hours: [[slot:117]], [[slot:18]], [[slot:139]]",
           "detail": "Those hours average 15.6 viewers per live channel vs 7.5 typically.",
           "tip": "More viewers per channel means less competition for attention. Try a stream in one of those windows.",
           "tab": "category"
         },
         {
-          "tag": "Clips",
-          "weight": 66,
-          "basis": "chat spikes in your last stream",
-          "title": "Your last stream has 1 clip-worthy moment",
-          "detail": "Biggest one at 31:00: chat hit 8.0× its normal pace.",
-          "tip": "Cut these into Shorts/TikToks. Clips are how most small streamers get discovered. All of them are in the Clips tab.",
-          "tab": "clips"
-        },
-        {
           "tag": "Community",
           "weight": 62,
           "basis": "chatters with 3+ streams who missed your last 3",
-          "title": "2 regulars stopped showing up",
-          "detail": "deeb_777 and levyticus215 chatted in several streams but none of your last 3.",
+          "title": "5 regulars stopped showing up",
+          "detail": "huntressclairice, cokeknife and deeb_777 chatted in several streams but none of your last 3.",
           "tip": "A quick shoutout or message can bring regulars back. They're also worth asking what changed.",
           "tab": "community"
         },
         {
           "tag": "Timing",
           "weight": 60,
-          "basis": "viewer curves from 4 streams",
+          "basis": "viewer curves from 5 streams",
           "title": "Viewers take a while to show up",
-          "detail": "Your first 30 minutes average 57% fewer viewers than your peak.",
+          "detail": "Your first 30 minutes average 52% fewer viewers than your peak.",
           "tip": "Post a go-live message (Discord, socials) 10–15 minutes before, and save the main content for after the warm-up.",
           "tab": "category"
         },
@@ -3924,26 +4616,26 @@
           "tag": "Network",
           "weight": 58,
           "basis": "channels near your viewer count while you were live",
-          "title": "Channels your size you keep running into: pokemmocallouts, sooychetoo and rumel45",
-          "detail": "They're often live in PokeMMO at the same time as you, with a similar audience (~12 viewers).",
+          "title": "Channels your size you keep running into: pokemmocallouts, sooychetoo and chunchasku",
+          "detail": "They're often live in PokeMMO at the same time as you, with a similar audience (~11 viewers).",
           "tip": "Natural raid and collab partners: similar size, same audience, same hours. Raid one at the end of your next stream.",
           "tab": "category"
         },
         {
           "tag": "Engagement",
-          "weight": 50,
-          "basis": "7 streams",
-          "title": "Chat was unusually active on your last stream",
-          "detail": "2.1 different chatters per average viewer, vs 1.7 normally (+25%).",
-          "tip": "Note what got people talking and bring it back.",
+          "weight": 57,
+          "basis": "8 streams",
+          "title": "Chat was quieter than usual on your last stream",
+          "detail": "1.1 different chatters per average viewer, vs 1.7 normally (-35%). More people watched without talking.",
+          "tip": "Pull lurkers in with polls, predictions and direct questions to chat.",
           "tab": "trends"
         },
         {
           "tag": "Growth",
           "weight": 40,
           "basis": "your last 3 streams vs the 3 before",
-          "title": "Average viewers are steady at about 10.5",
-          "detail": "10.5 recently vs 11.1 before (-6%).",
+          "title": "Average viewers are steady at about 11.4",
+          "detail": "11.4 recently vs 10.7 before (+6%).",
           "tip": "Steady is a good base. Change one thing at a time (game, start time or length) and watch this number to see what moves it.",
           "tab": "trends"
         }
@@ -3965,18 +4657,18 @@
         }
       ]
     },
-    "regulars_30d": 14,
+    "regulars_30d": 15,
     "category": [
       {
         "game": "PokeMMO",
-        "samples": 285,
+        "samples": 352,
         "avg_viewers": 11.5,
-        "top_pct": 24.0,
-        "rank": 5,
-        "channels": 20,
-        "category_viewers": 173,
+        "top_pct": 22.7,
+        "rank": 5.0,
+        "channels": 20.0,
+        "category_viewers": 167.0,
         "typical_channel": 4.0,
-        "viewers_per_channel": 8.7
+        "viewers_per_channel": 8.3
       },
       {
         "game": "Brawlhalla",
@@ -3993,15 +4685,39 @@
     "peers": [
       {
         "login": "pokemmocallouts",
-        "streams": 4,
-        "samples": 53,
-        "avg_viewers": 8.8
+        "streams": 5,
+        "samples": 108,
+        "avg_viewers": 10.5
       },
       {
         "login": "sooychetoo",
+        "streams": 4,
+        "samples": 48,
+        "avg_viewers": 17.0
+      },
+      {
+        "login": "chunchasku",
         "streams": 3,
-        "samples": 47,
-        "avg_viewers": 17.2
+        "samples": 67,
+        "avg_viewers": 5.4
+      },
+      {
+        "login": "skipjaymz",
+        "streams": 3,
+        "samples": 48,
+        "avg_viewers": 6.2
+      },
+      {
+        "login": "jamelizzzzz",
+        "streams": 3,
+        "samples": 20,
+        "avg_viewers": 7.8
+      },
+      {
+        "login": "smokemmo",
+        "streams": 2,
+        "samples": 113,
+        "avg_viewers": 18.9
       },
       {
         "login": "rumel45",
@@ -4010,16 +4726,10 @@
         "avg_viewers": 10.1
       },
       {
-        "login": "chunchasku",
+        "login": "thepolitoeddojo",
         "streams": 2,
-        "samples": 66,
-        "avg_viewers": 5.4
-      },
-      {
-        "login": "skipjaymz",
-        "streams": 2,
-        "samples": 47,
-        "avg_viewers": 6.3
+        "samples": 48,
+        "avg_viewers": 4.6
       },
       {
         "login": "madarasixsix",
@@ -4040,54 +4750,36 @@
         "avg_viewers": 4.5
       },
       {
+        "login": "tobyyj",
+        "streams": 2,
+        "samples": 26,
+        "avg_viewers": 11.7
+      },
+      {
         "login": "itzmeprincipessa",
         "streams": 2,
         "samples": 24,
         "avg_viewers": 2.9
       },
       {
-        "login": "jamelizzzzz",
+        "login": "squuigglez",
         "streams": 2,
-        "samples": 18,
-        "avg_viewers": 8.4
+        "samples": 21,
+        "avg_viewers": 6.6
       },
       {
-        "login": "menceparth982",
+        "login": "grea_draagonair",
         "streams": 2,
-        "samples": 2,
-        "avg_viewers": 2.0
-      },
-      {
-        "login": "ladyyykillaa",
-        "streams": 1,
-        "samples": 71,
-        "avg_viewers": 17.6
-      },
-      {
-        "login": "angryplayer321",
-        "streams": 1,
-        "samples": 65,
-        "avg_viewers": 23.0
-      },
-      {
-        "login": "smokemmo",
-        "streams": 1,
-        "samples": 60,
-        "avg_viewers": 24.6
-      },
-      {
-        "login": "charcharplaysgamez",
-        "streams": 1,
-        "samples": 54,
-        "avg_viewers": 7.5
+        "samples": 19,
+        "avg_viewers": 5.2
       }
     ],
     "landscape": [
       {
         "gid": "457975278",
         "game": "PokeMMO",
-        "slots_sampled": 107,
-        "samples": 164,
+        "slots_sampled": 110,
+        "samples": 167,
         "cells": [
           [
             1,
@@ -4454,18 +5146,18 @@
             3.0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            19.0,
+            150,
+            7.89,
+            6.0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            18.0,
+            134,
+            7.44,
+            6.0
           ],
           [
             1,
@@ -4496,11 +5188,11 @@
             6.2
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            7.0,
+            57,
+            8.14,
+            9.0
           ],
           [
             0,
@@ -5270,8 +5962,8 @@
       {
         "gid": "460316",
         "game": "Brawlhalla",
-        "slots_sampled": 73,
-        "samples": 77,
+        "slots_sampled": 76,
+        "samples": 80,
         "cells": [
           [
             1,
@@ -5638,11 +6330,18 @@
             0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            84.0,
+            1020,
+            12.14,
+            2.0
+          ],
+          [
+            1,
+            75.0,
+            619,
+            8.25,
+            2.0
           ],
           [
             0,
@@ -5673,18 +6372,11 @@
             0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            29.0,
+            393,
+            13.55,
+            2.0
           ],
           [
             0,
@@ -6678,13 +7370,13 @@
     },
     "weekly": {
       "this": {
-        "streams": 4,
-        "hours": 11.2,
-        "avg_viewers": 10.6,
+        "streams": 5,
+        "hours": 13.3,
+        "avg_viewers": 10.8,
         "peak_viewers": 28,
-        "chatters": 37,
-        "new_chatters": 19,
-        "messages": 1398
+        "chatters": 42,
+        "new_chatters": 22,
+        "messages": 1623
       },
       "last": {
         "streams": 2,
@@ -6713,11 +7405,11 @@
     }
   },
   "overview": {
-    "streams": 12,
-    "hours": 30.2,
-    "messages": 3389,
-    "chatters": 76,
-    "mpm": 1.87
+    "streams": 13,
+    "hours": 32.3,
+    "messages": 3614,
+    "chatters": 79,
+    "mpm": 1.86
   },
   "streams": [
     {
@@ -6926,15 +7618,35 @@
       "cat_rank": 8,
       "cat_channels": 18,
       "engagement": 2.07
+    },
+    {
+      "id": "2972756085",
+      "title": "🍔 good will shunting 🍔 what winds your clock?🍔  !showemote 🍔 spin da wheel 🍔",
+      "date": "2026-12-30T02:25:25Z",
+      "duration": 7630,
+      "messages": 225,
+      "mpm": 1.77,
+      "chatters": 13,
+      "new": 3,
+      "returning": 10,
+      "hours": 2.12,
+      "return_rate": 76.9,
+      "avg_viewers": 11.7,
+      "peak_viewers": 17,
+      "viewer_hours": 24.8,
+      "cat_top_pct": 21.1,
+      "cat_rank": 4,
+      "cat_channels": 21,
+      "engagement": 1.11
     }
   ],
   "games": [
     {
       "game": "PokeMMO",
-      "hours": 28.3,
-      "messages": 3327,
-      "streams": 12,
-      "mpm": 1.96
+      "hours": 30.4,
+      "messages": 3552,
+      "streams": 13,
+      "mpm": 1.95
     },
     {
       "game": "VALORANT",
@@ -6954,13 +7666,13 @@
   "by_hour": [
     {
       "hour": 0,
-      "mpm": 1.71,
-      "streams": 12
+      "mpm": 1.74,
+      "streams": 13
     },
     {
       "hour": 1,
-      "mpm": 1.71,
-      "streams": 11
+      "mpm": 1.68,
+      "streams": 12
     },
     {
       "hour": 2,
@@ -6980,13 +7692,18 @@
       "streams": 7
     },
     {
-      "name": "ewyoustink",
-      "messages": 232,
-      "streams": 11
+      "name": "piinguh",
+      "messages": 244,
+      "streams": 8
     },
     {
-      "name": "piinguh",
-      "messages": 231,
+      "name": "ewyoustink",
+      "messages": 238,
+      "streams": 12
+    },
+    {
+      "name": "zdammers03",
+      "messages": 151,
       "streams": 7
     },
     {
@@ -7000,12 +7717,12 @@
       "streams": 7
     },
     {
-      "name": "zdammers03",
-      "messages": 125,
-      "streams": 6
+      "name": "rdaniii",
+      "messages": 115,
+      "streams": 4
     },
     {
-      "name": "rdaniii",
+      "name": "colm",
       "messages": 115,
       "streams": 4
     },
@@ -7015,9 +7732,9 @@
       "streams": 6
     },
     {
-      "name": "colm",
-      "messages": 98,
-      "streams": 3
+      "name": "smokemmo",
+      "messages": 93,
+      "streams": 6
     },
     {
       "name": "realcanuck",
@@ -7032,6 +7749,11 @@
     {
       "name": "shimuzio",
       "messages": 65,
+      "streams": 1
+    },
+    {
+      "name": "ladyyykillaa",
+      "messages": 60,
       "streams": 1
     },
     {
@@ -7050,11 +7772,6 @@
       "streams": 1
     },
     {
-      "name": "smokemmo",
-      "messages": 50,
-      "streams": 5
-    },
-    {
       "name": "rolling4jesus",
       "messages": 41,
       "streams": 1
@@ -7063,14 +7780,19 @@
       "name": "toraikazuchi",
       "messages": 38,
       "streams": 6
-    },
-    {
-      "name": "ohypers",
-      "messages": 38,
-      "streams": 2
     }
   ],
   "lapsed": [
+    {
+      "name": "huntressclairice",
+      "streams": 4,
+      "last": "2026-12-25T01:26:42Z"
+    },
+    {
+      "name": "cokeknife",
+      "streams": 3,
+      "last": "2026-12-25T01:26:42Z"
+    },
     {
       "name": "deeb_777",
       "streams": 3,
@@ -7080,14 +7802,25 @@
       "name": "levyticus215",
       "streams": 3,
       "last": "2026-11-27T01:26:29Z"
+    },
+    {
+      "name": "timmy2tapperlive",
+      "streams": 3,
+      "last": "2026-12-25T01:26:42Z"
     }
   ],
   "emotes": [
     {
       "src": "7",
+      "id": "01F5PCRCE0000BAN36SW3MYWMV",
+      "name": "lol",
+      "count": 35
+    },
+    {
+      "src": "7",
       "id": "01HMBMJPV0000D32KQCYBK4S1D",
       "name": "aga",
-      "count": 32
+      "count": 34
     },
     {
       "src": "7",
@@ -7103,9 +7836,9 @@
     },
     {
       "src": "7",
-      "id": "01F5PCRCE0000BAN36SW3MYWMV",
-      "name": "lol",
-      "count": 28
+      "id": "01H4R91D18000DJFJ3EESSP8NT",
+      "name": "motch",
+      "count": 25
     },
     {
       "src": "7",
@@ -7127,15 +7860,15 @@
     },
     {
       "src": "7",
-      "id": "01FWR6BNTR0007SGPMW6AKG0Q9",
-      "name": "Listening",
+      "id": "01FS5ZCFG0000500DPPCXJWCP8",
+      "name": "o7",
       "count": 24
     },
     {
       "src": "7",
-      "id": "01FS5ZCFG0000500DPPCXJWCP8",
-      "name": "o7",
-      "count": 23
+      "id": "01FWR6BNTR0007SGPMW6AKG0Q9",
+      "name": "Listening",
+      "count": 24
     },
     {
       "src": "7",
@@ -7147,12 +7880,6 @@
       "src": "7",
       "id": "01HQ5S4MW80008FKJ26EWGDFW9",
       "name": "oh",
-      "count": 20
-    },
-    {
-      "src": "7",
-      "id": "01H4R91D18000DJFJ3EESSP8NT",
-      "name": "motch",
       "count": 20
     },
     {
@@ -7171,18 +7898,24 @@
       "src": "7",
       "id": "01KZZ0P5200816262RQ6FTKMAA",
       "name": "hihihi",
-      "count": 16
+      "count": 17
     },
     {
       "src": "7",
       "id": "01KJ1K7SM3J0R0DM8HDRH5FKPQ",
       "name": "agaFat",
-      "count": 16
+      "count": 17
     },
     {
       "src": "t",
       "id": "425618",
       "name": "LUL",
+      "count": 15
+    },
+    {
+      "src": "7",
+      "id": "01F61B1440000991F7SWQNMVX7",
+      "name": "KEKW",
       "count": 15
     },
     {
@@ -7213,18 +7946,12 @@
       "src": "7",
       "id": "01G1N8W84800087QC0373CF714",
       "name": "wtf",
-      "count": 12
+      "count": 14
     },
     {
       "src": "7",
-      "id": "01F61B1440000991F7SWQNMVX7",
-      "name": "KEKW",
-      "count": 12
-    },
-    {
-      "src": "7",
-      "id": "01GCHXKX3G000D8ZK13J8KV465",
-      "name": "stink",
+      "id": "01G1M77D4R0004YN3NKDRR9YKJ",
+      "name": "ok",
       "count": 12
     }
   ],
@@ -7248,10 +7975,6 @@
     {
       "name": "5Head",
       "id": "01F6NPFQXG000AAS5FM9Q6GVCC"
-    },
-    {
-      "name": ":0",
-      "id": "01G9W2GJXR0006KF718VVZ1AD3"
     },
     {
       "name": ":3",
@@ -7356,10 +8079,6 @@
     {
       "name": "CINEMA",
       "id": "01JP971M5491QPKPZK9Z70ZVJ0"
-    },
-    {
-      "name": "COOKED",
-      "id": "01HR292BAR000264035KP5PR4Y"
     },
     {
       "name": "COPIUM",
@@ -7468,6 +8187,14 @@
     {
       "name": "FeelsRainMan",
       "id": "01EZPGBXMR0001DCZS00AD662R"
+    },
+    {
+      "name": "Fiddy",
+      "id": "01FWF3QW2R000272ZDN060KZJK"
+    },
+    {
+      "name": "FirstTimeAga",
+      "id": "01KBKE3Q18DVS2S5YV6GTW1K4H"
     }
   ],
   "moments": {
@@ -7554,24 +8281,46 @@
           "@nightwind02"
         ]
       }
-    ]
+    ],
+    "2972756085": []
   },
   "greet": {
-    "title": "🍔 short streamer streams shortly 🍔 heart in my chest 🍔 head in the stars 🍔  !showemote 🍔 spin da wheel 🍔",
-    "date": "2026-12-28T01:55:37Z",
+    "title": "🍔 good will shunting 🍔 what winds your clock?🍔  !showemote 🍔 spin da wheel 🍔",
+    "date": "2026-12-30T02:25:25Z",
     "first_stream": false,
     "first_time": [
       {
-        "name": "Rolling4Jesus",
-        "color": "#8A2BE2",
-        "messages": 41
+        "name": "ladyyykillaa",
+        "color": "#DAA520",
+        "messages": 60
       },
       {
-        "name": "HexedRS",
-        "color": "#C0DFFF",
-        "messages": 1
+        "name": "uwansumodiss",
+        "color": "#C4F831",
+        "messages": 4
+      },
+      {
+        "name": "emmetx_x",
+        "color": "",
+        "messages": 3
       }
     ],
-    "back": []
+    "back": [
+      {
+        "name": "treelon720",
+        "color": "",
+        "messages": 14
+      },
+      {
+        "name": "rogerrips",
+        "color": "#4FC3F7",
+        "messages": 4
+      },
+      {
+        "name": "Austin_Cliff306",
+        "color": "#0000FF",
+        "messages": 1
+      }
+    ]
   }
 }
