@@ -4,7 +4,7 @@
       "live_streams": 5,
       "linked": 5,
       "since": "2026-11-26T01:32:40Z",
-      "folded_until": "2026-12-29T17:29:45Z"
+      "folded_until": "2026-12-30T01:55:20Z"
     },
     "metrics": [
       {
@@ -3887,9 +3887,9 @@
         {
           "tag": "Timing",
           "weight": 68,
-          "basis": "158 hourly samples of PokeMMO",
+          "basis": "164 hourly samples of PokeMMO",
           "title": "Least crowded PokeMMO hours: [[slot:117]], [[slot:18]], [[slot:139]]",
-          "detail": "Those hours average 15.6 viewers per live channel vs 7.6 typically.",
+          "detail": "Those hours average 15.6 viewers per live channel vs 7.5 typically.",
           "tip": "More viewers per channel means less competition for attention. Try a stream in one of those windows.",
           "tab": "category"
         },
@@ -4086,8 +4086,8 @@
       {
         "gid": "457975278",
         "game": "PokeMMO",
-        "slots_sampled": 103,
-        "samples": 158,
+        "slots_sampled": 107,
+        "samples": 164,
         "cells": [
           [
             1,
@@ -4405,38 +4405,38 @@
             3.5
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            31.0,
+            277,
+            8.94,
+            2.0
           ],
           [
             1,
-            17.0,
-            83,
-            4.88,
+            25.0,
+            284,
+            11.36,
+            2.0
+          ],
+          [
+            1,
+            22.0,
+            180,
+            8.18,
+            2.5
+          ],
+          [
+            2,
+            24.5,
+            184,
+            7.53,
+            3.0
+          ],
+          [
+            2,
+            21.5,
+            130,
+            6.07,
             3.0
           ],
           [
@@ -5270,8 +5270,8 @@
       {
         "gid": "460316",
         "game": "Brawlhalla",
-        "slots_sampled": 68,
-        "samples": 71,
+        "slots_sampled": 73,
+        "samples": 77,
         "cells": [
           [
             1,
@@ -5589,39 +5589,39 @@
             0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            85.0,
+            779,
+            9.16,
+            2.0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            85.0,
+            803,
+            9.45,
+            3.0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            76.0,
+            730,
+            9.61,
+            3.0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            2,
+            88.5,
+            801,
+            9.05,
+            2.0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            83.0,
+            696,
+            8.39,
+            2.0
           ],
           [
             0,
@@ -6687,13 +6687,13 @@
         "messages": 1398
       },
       "last": {
-        "streams": 3,
-        "hours": 6.0,
+        "streams": 2,
+        "hours": 3.5,
         "avg_viewers": 12.3,
         "peak_viewers": 22,
-        "chatters": 24,
-        "new_chatters": 11,
-        "messages": 428
+        "chatters": 20,
+        "new_chatters": 9,
+        "messages": 211
       },
       "followers": 0,
       "subs": 0,
@@ -6708,8 +6708,8 @@
         "id": "2968907512",
         "title": "🍔 man i love christmas 🍔 heart in my chest 🍔 head in the stars 🍔  !showemote 🍔 spin da wheel 🍔"
       },
-      "from": "2026-12-22",
-      "to": "2026-12-29"
+      "from": "2026-12-23",
+      "to": "2026-12-30"
     }
   },
   "overview": {
