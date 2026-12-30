@@ -29,8 +29,8 @@ TIPS = {"chess.html": "Chess opening trainer", "aga.html": "Wall of Aga"}  # too
 ALSO = {"./": ("index.html", "vod.html", "game.html"), "chess.html": ("chess.html", "chess-stats.html")}  # nav item -> pages that highlight it
 MUSIC = "♪ Music is removed from VODs for copyright reasons&nbsp;♪"
 FOOT_NOTE = {"index.html": MUSIC, "game.html": MUSIC,
-             "chess-stats.html": 'Stats from <a href="https://www.chess.com" target="_blank" rel="noopener">chess.com</a>, updated every 2 hours. Pieces: staunty by sadsnake1 (CC BY-NC-SA 4.0)',
-             "osrs.html": 'Stats from <a href="https://templeosrs.com" target="_blank" rel="noopener">TempleOSRS</a>, updated every 2 hours. Images from the OSRS Wiki and RuneLite. Old School RuneScape belongs to Jagex, not affiliated',
+             "chess-stats.html": 'Stats from <a href="https://www.chess.com" target="_blank" rel="noopener">chess.com</a>, updated every 4 hours. Pieces: staunty by sadsnake1 (CC BY-NC-SA 4.0)',
+             "osrs.html": 'Stats from <a href="https://templeosrs.com" target="_blank" rel="noopener">TempleOSRS</a>, updated every 4 hours. Images from the OSRS Wiki and RuneLite. Old School RuneScape belongs to Jagex, not affiliated',
              "shinies.html": 'Pokémon and its sprites belong to Nintendo, Creatures and GAME FREAK. Not affiliated with them or PokeMMO'}
 FOOT = ('<a class="oss" href="https://github.com/mjp509/mjp509/tree/main/vods" target="_blank" rel="noopener" title="The source code for this site on GitHub">'
         '<span class="oss-f" aria-hidden="true">💐</span><span class="oss-t">take it, use it, just make it your own</span>'
