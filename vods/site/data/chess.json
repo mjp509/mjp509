@@ -4,7 +4,7 @@
   "joined": 1583007169,
   "followers": 3,
   "league": "Bronze",
-  "updated": 1798718444,
+  "updated": 1798734262,
   "ratings": {
     "rapid": {
       "now": 208,
@@ -16,11 +16,11 @@
       "loss": 24
     },
     "blitz": {
-      "now": 130,
+      "now": 140,
       "best": 592,
       "best_t": 1583007902,
       "best_url": "https://www.chess.com/game/live/71196949097",
-      "win": 21,
+      "win": 22,
       "draw": 3,
       "loss": 37
     },
@@ -494,16 +494,20 @@
       [
         1798693367,
         130
+      ],
+      [
+        1798731209,
+        140
       ]
     ]
   },
   "total": {
-    "g": 115,
-    "win": 42,
+    "g": 116,
+    "win": 43,
     "draw": 12,
     "loss": 61,
     "w": {
-      "win": 22,
+      "win": 23,
       "draw": 5,
       "loss": 28
     },
@@ -618,14 +622,14 @@
         "loss": 2
       },
       {
-        "name": "Old Benoni Defense",
-        "g": 2,
-        "win": 1,
+        "name": "Indian Game",
+        "g": 3,
+        "win": 2,
         "draw": 0,
         "loss": 1
       },
       {
-        "name": "Indian Game",
+        "name": "Old Benoni Defense",
         "g": 2,
         "win": 1,
         "draw": 0,
@@ -693,7 +697,7 @@
   },
   "ends": {
     "win": {
-      "resigned": 18,
+      "resigned": 19,
       "timeout": 12,
       "abandoned": 6,
       "checkmated": 6
@@ -711,7 +715,7 @@
   },
   "streak": {
     "best": 4,
-    "now": 1
+    "now": 2
   },
   "best_win": {
     "t": 1677458567,
@@ -722,6 +726,21 @@
     "r": 437
   },
   "recent": [
+    {
+      "t": 1798731209,
+      "url": "https://www.chess.com/game/live/191419083292",
+      "tc": "blitz",
+      "me": "w",
+      "r": 140,
+      "opp": "BranZ47",
+      "or": 100,
+      "res": "win",
+      "how": "resigned",
+      "op": "Indian Game",
+      "acc": null,
+      "rep": "",
+      "clk": "5 min"
+    },
     {
       "t": 1798693367,
       "url": "https://www.chess.com/game/live/191369464242",
@@ -1004,21 +1023,6 @@
       "how": "abandoned",
       "op": "Old Benoni Defense",
       "acc": 37.77,
-      "rep": "",
-      "clk": "10 min"
-    },
-    {
-      "t": 1798467000,
-      "url": "https://www.chess.com/game/live/191078236046",
-      "tc": "rapid",
-      "me": "b",
-      "r": 195,
-      "opp": "Magii12345",
-      "or": 175,
-      "res": "draw",
-      "how": "stalemate",
-      "op": "Reti Opening Slav Invitation",
-      "acc": 69.97,
       "rep": "",
       "clk": "10 min"
     }

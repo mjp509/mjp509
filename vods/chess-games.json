@@ -1847,6 +1847,22 @@
         "eco": "https://www.chess.com/openings/Caro-Kann-Defense-Breyer-Variation-2...d5",
         "acc": 86.28,
         "mv": "e4 c6 d3 d5 c3 Nf6 Nf3 Be6 Qb3 dxe4 Be2 Bxb3 O-O exf3 gxf3 e5"
+      },
+      {
+        "t": 1798731209,
+        "url": "https://www.chess.com/game/live/191419083292",
+        "tc": "blitz",
+        "clk": "300",
+        "rated": true,
+        "me": "w",
+        "r": 140,
+        "opp": "BranZ47",
+        "or": 100,
+        "res": "win",
+        "how": "resigned",
+        "eco": "https://www.chess.com/openings/Indian-Game",
+        "acc": null,
+        "mv": "d4 Nf6 e4 Nxe4 f3 Nf2 Kxf2 e6 Nc3 Qh4+ g3 Qxd4+ Qxd4 b6 Nge2 c5"
       }
     ]
   }
