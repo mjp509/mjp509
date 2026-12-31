@@ -4,7 +4,7 @@
   "joined": 1583007169,
   "followers": 3,
   "league": "Bronze",
-  "updated": 1798685330,
+  "updated": 1798697827,
   "ratings": {
     "rapid": {
       "now": 208,
@@ -16,13 +16,13 @@
       "loss": 24
     },
     "blitz": {
-      "now": 131,
+      "now": 130,
       "best": 592,
       "best_t": 1583007902,
       "best_url": "https://www.chess.com/game/live/71196949097",
-      "win": 20,
+      "win": 21,
       "draw": 3,
-      "loss": 36
+      "loss": 37
     },
     "puzzles": {
       "best": 1297
@@ -486,23 +486,31 @@
       [
         1798667590,
         131
+      ],
+      [
+        1798692829,
+        119
+      ],
+      [
+        1798693367,
+        130
       ]
     ]
   },
   "total": {
-    "g": 113,
-    "win": 41,
+    "g": 115,
+    "win": 42,
     "draw": 12,
-    "loss": 60,
+    "loss": 61,
     "w": {
       "win": 22,
       "draw": 5,
       "loss": 28
     },
     "b": {
-      "win": 19,
+      "win": 20,
       "draw": 7,
-      "loss": 32
+      "loss": 33
     }
   },
   "reps": [
@@ -510,11 +518,11 @@
       "id": "caro",
       "name": "Caro-Kann",
       "side": "b",
-      "g": 18,
-      "win": 5,
+      "g": 20,
+      "win": 6,
       "draw": 2,
-      "loss": 11,
-      "last": 1798666647,
+      "loss": 12,
+      "last": 1798693367,
       "miss": 23,
       "tip": "They opened 1.e4, so 1...c6 is the Caro-Kann.",
       "miss_wdl": {
@@ -627,10 +635,10 @@
     "b": [
       {
         "name": "Caro-Kann Defense",
-        "g": 18,
-        "win": 5,
+        "g": 20,
+        "win": 6,
         "draw": 2,
-        "loss": 11
+        "loss": 12
       },
       {
         "name": "King's Pawn Opening",
@@ -686,12 +694,12 @@
   "ends": {
     "win": {
       "resigned": 18,
-      "timeout": 11,
+      "timeout": 12,
       "abandoned": 6,
       "checkmated": 6
     },
     "loss": {
-      "checkmated": 23,
+      "checkmated": 24,
       "timeout": 15,
       "resigned": 22
     },
@@ -703,7 +711,7 @@
   },
   "streak": {
     "best": 4,
-    "now": 4
+    "now": 1
   },
   "best_win": {
     "t": 1677458567,
@@ -714,6 +722,36 @@
     "r": 437
   },
   "recent": [
+    {
+      "t": 1798693367,
+      "url": "https://www.chess.com/game/live/191369464242",
+      "tc": "blitz",
+      "me": "b",
+      "r": 130,
+      "opp": "Sheldon2602",
+      "or": 100,
+      "res": "win",
+      "how": "timeout",
+      "op": "Caro-Kann Defense Breyer Variation",
+      "acc": 86.28,
+      "rep": "caro",
+      "clk": "5 min"
+    },
+    {
+      "t": 1798692829,
+      "url": "https://www.chess.com/game/live/191369197938",
+      "tc": "blitz",
+      "me": "b",
+      "r": 119,
+      "opp": "sadcoregoblin",
+      "or": 117,
+      "res": "loss",
+      "how": "checkmated",
+      "op": "Caro-Kann Defense",
+      "acc": null,
+      "rep": "caro",
+      "clk": "5 min"
+    },
     {
       "t": 1798667590,
       "url": "https://www.chess.com/game/live/191342472300",
@@ -981,36 +1019,6 @@
       "how": "stalemate",
       "op": "Reti Opening Slav Invitation",
       "acc": 69.97,
-      "rep": "",
-      "clk": "10 min"
-    },
-    {
-      "t": 1798466354,
-      "url": "https://www.chess.com/game/live/191077543826",
-      "tc": "rapid",
-      "me": "w",
-      "r": 196,
-      "opp": "taxxzyy",
-      "or": 232,
-      "res": "loss",
-      "how": "resigned",
-      "op": "Petrov's Defense Steinitz Attack Symmetrical Center Variation Murey Variation",
-      "acc": 56.36,
-      "rep": "",
-      "clk": "10 min"
-    },
-    {
-      "t": 1798404044,
-      "url": "https://www.chess.com/game/live/191009186870",
-      "tc": "rapid",
-      "me": "b",
-      "r": 219,
-      "opp": "David_Bat",
-      "or": 177,
-      "res": "win",
-      "how": "checkmated",
-      "op": "Slav Defense Modern Three Knights Variation",
-      "acc": 79.36,
       "rep": "",
       "clk": "10 min"
     }
