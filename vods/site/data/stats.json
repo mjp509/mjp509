@@ -4,7 +4,7 @@
       "live_streams": 6,
       "linked": 6,
       "since": "2026-11-26T01:32:40Z",
-      "folded_until": "2026-12-31T05:53:41Z"
+      "folded_until": "2026-12-31T12:00:19Z"
     },
     "metrics": [
       {
@@ -4588,7 +4588,7 @@
         {
           "tag": "Timing",
           "weight": 68,
-          "basis": "181 hourly samples of PokeMMO",
+          "basis": "182 hourly samples of PokeMMO",
           "title": "Least crowded PokeMMO hours: [[slot:117]], [[slot:18]], [[slot:139]]",
           "detail": "Those hours average 15.6 viewers per live channel vs 7.6 typically.",
           "tip": "More viewers per channel means less competition for attention. Try a stream in one of those windows.",
@@ -4779,7 +4779,7 @@
         "gid": "457975278",
         "game": "PokeMMO",
         "slots_sampled": 118,
-        "samples": 181,
+        "samples": 182,
         "cells": [
           [
             1,
@@ -5370,11 +5370,11 @@
             2.5
           ],
           [
-            2,
-            9.5,
-            40,
-            4.26,
-            2.5
+            3,
+            9.7,
+            47,
+            4.83,
+            3.3
           ],
           [
             0,
@@ -5963,7 +5963,7 @@
         "gid": "460316",
         "game": "Brawlhalla",
         "slots_sampled": 87,
-        "samples": 94,
+        "samples": 95,
         "cells": [
           [
             1,
@@ -6554,11 +6554,11 @@
             0
           ],
           [
-            1,
-            32.0,
-            361,
-            11.28,
-            2.0
+            2,
+            30.0,
+            338,
+            11.25,
+            2.5
           ],
           [
             0,
