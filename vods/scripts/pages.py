@@ -35,7 +35,7 @@ FOOT_NOTE = {"index.html": MUSIC, "game.html": MUSIC,
 FOOT = ('<a class="oss" href="https://github.com/mjp509/mjp509/tree/main/vods" target="_blank" rel="noopener" title="The source code for this site on GitHub">'
         '<span class="oss-f" aria-hidden="true">💐</span><span class="oss-t">take it, use it, just make it your own</span>'
         '<span class="oss-f oss-f2" aria-hidden="true">💐</span></a><br>{note}'
-        '<a href="https://twitch.tv/itsmotch" target="_blank" rel="noopener">Follow on Twitch</a> · <a href="privacy.html">Privacy</a><br>'
+        '<a href="https://twitch.tv/itsmotch" target="_blank" rel="noopener">Follow on Twitch</a> · {home}<a href="privacy.html">Privacy</a><br>'
         '<span class="homage">heavily inspired by <a href="https://poke.gg/" target="_blank" rel="noopener">poke.gg</a> 💚 long live Bogg Dann</span>')
 
 
@@ -50,6 +50,8 @@ def rewrite(names, fn):
 def chrome():
     """Fill in the shared header nav and footer (pages without a footer slot, like the watch page and the aga wall, get none)."""
     spotify = vodlib.cfg("spotify_url")
+    home = vodlib.cfg("home_url")
+    home = f'<a href="{html.escape(home, quote=True)}">{html.escape(home.split("//")[-1].strip("/"))}</a> · ' if home else ""
 
     def fill(name, s):
         nav = ""
@@ -63,7 +65,7 @@ def chrome():
             nav += (f'<a href="{html.escape(spotify, quote=True)}" class="nav-spotify" target="_blank" rel="noopener" title="itsmotch on Spotify" '
                     'aria-label="Spotify"><span class="ni" aria-hidden="true">🎵</span><span class="nt">spotify</span></a>')
         note = FOOT_NOTE.get(name)
-        foot = FOOT.format(note=note + "<br>" if note else "")
+        foot = FOOT.format(note=note + "<br>" if note else "", home=home)
         s = re.sub(r'<nav class="site-nav">.*?</nav>', lambda m: f'<nav class="site-nav">{nav}</nav>', s, count=1, flags=re.S)
         return re.sub(r'<footer class="site-foot">.*?</footer>', lambda m: f'<footer class="site-foot">{foot}</footer>', s, count=1, flags=re.S)
     rewrite(PAGES, fill)
