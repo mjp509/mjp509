@@ -15,13 +15,20 @@ FIX = {"Kings": "King's", "Queens": "Queen's", "Birds": "Bird's", "Bird": "Bird'
 FAMILY_END = {"Defense", "Opening", "Game", "Gambit", "Attack", "System", "Countergambit"}
 NAMED = ("London System", "Staunton Gambit", "Caro-Kann Defense", "King's Indian Defense", "King's Indian Attack", "Bird's Opening")
 # The trainer's repertoires, spotted from the moves (what the trainer drills), not chess.com's opening name: id, name, side, family
-REP = [("caro", "Caro-Kann", "b", "Caro-Kann Defense"), ("staunton", "Staunton Gambit", "w", "Staunton Gambit")]
+REP = [("caro", "Caro-Kann", "b", "Caro-Kann Defense"), ("staunton", "Staunton Gambit", "w", "Staunton Gambit"),
+       ("london", "London System", "w", "London System")]
 
 # Games where the opponent allowed a repertoire and it wasn't played: id -> (test(me, moves), tip, plies to show)
 MISSED = {"staunton": (lambda me, m: me == "w" and m[:2] == ["d4", "f5"] and len(m) > 2 and m[2] != "e4",
                        "They played the Dutch (1...f5), so 2.e4 is the Staunton Gambit.", 3),
           "caro": (lambda me, m: me == "b" and m[:1] == ["e4"] and len(m) > 1 and m[1] != "c6",
-                   "They opened 1.e4, so 1...c6 is the Caro-Kann.", 2)}
+                   "They opened 1.e4, so 1...c6 is the Caro-Kann.", 2),
+          "london": (lambda me, m: me == "w" and m[:1] == ["d4"] and len(m) > 2 and m[1] != "f5" and not london(m),
+                     "You opened 1.d4, so 2.Bf4 is the London.", 3)}
+
+
+def london(m):
+    return m[:1] == ["d4"] and m[1:2] != ["f5"] and "Bf4" in m[2:6:2]
 
 
 def numbered(m):
@@ -55,7 +62,7 @@ def sans(pgn, n=16):
 
 def rep_of(me, m):
     if me == "w":
-        return "staunton" if m[:3] == ["d4", "f5", "e4"] else ""
+        return "staunton" if m[:3] == ["d4", "f5", "e4"] else "london" if london(m) else ""
     return "caro" if m[:2] == ["e4", "c6"] or ("e4" in m[0::2][:2] and m[1::2][:2] == ["c6", "d5"]) else ""
 
 

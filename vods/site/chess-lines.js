@@ -336,4 +336,116 @@ window.CHESS_REP = [
           4.Qh5# {Checkmate!}` },
     ],
   },
+  {
+    id: "london", name: "London System", side: "w", blurb: "1.d4 and 2.Bf4: the same easy setup against almost anything. (1...f5? That's the Staunton.)",
+    rules: [["📐", "Same setup every game: d4, Bf4, e3, Nf3, c3, Bd3, Nbd2, castle."], ["🏃", "Bishop OUT to f4 before e3, or it's stuck inside."],
+      ["🛡️", "...Bd6 hits your bishop? Step back to g3. If they take, hxg3 opens your rook."], ["👀", "...Qb6 hits b2! Guard it with Qb3 or b3. Early on, Nc3 can punish it."]],
+    lines: [
+      { id: "l-main", ch: "Main line (1...d5)", name: "3...e6 4.Nf3 Bd6 5.Bg3",
+        pgn: `1.d4 d5 {Black grabs the center too.}
+          2.Bf4 {The London! Bishop out first, before e3 locks it in.}
+          Nf6 3.e3 {Now e3 is fine: the bishop is already out.}
+          e6 4.Nf3 Bd6 {Black offers to trade off your good bishop.}
+          5.Bg3 {Step back and keep it.}
+          O-O 6.Bd3 {Bishop aims at h7, right at the king.}
+          c5 7.c3 {Keep d4 strong.}
+          Nc6 8.Nbd2 {Setup done. Next: castle, then Ne5.}` },
+      { id: "l-bxg3", ch: "Main line (1...d5)", name: "5...Bxg3 6.hxg3",
+        pgn: `1.d4 d5 2.Bf4 Nf6 3.e3 e6 4.Nf3 Bd6 5.Bg3
+          Bxg3 {Black trades anyway.}
+          6.hxg3 {Take toward the middle. Your rook on h1 now sees the h-file.}
+          O-O 7.Bd3 {Bishop and rook both aim at h7.}` },
+      { id: "l-c5", ch: "Main line (1...d5)", name: "3...c5 4.c3 Nc6",
+        pgn: `1.d4 d5 2.Bf4 Nf6 3.e3 c5 {Black hits d4.}
+          4.c3 {Guard it with a pawn.}
+          Nc6 5.Nd2 e6 6.Ngf3 Bd6
+          7.Bg3 {Same trick: step back.}
+          O-O 8.Bd3 {Same setup as always.}` },
+      { id: "l-e6", ch: "Main line (1...d5)", name: "2...e6 3.e3 Bd6",
+        pgn: `1.d4 d5 2.Bf4 e6 3.e3 Bd6 {Bishop trade offer, early.}
+          4.Bg3 {Step back.}
+          Nf6 5.Nf3 {Back in the usual setup.}` },
+      { id: "l-qb6", ch: "Main line (1...d5)", name: "4...Qb6 5.Qb3 Qxb3",
+        pgn: `1.d4 d5 2.Bf4 Nf6 3.e3 c5 4.c3
+          Qb6 {The queen hits b2.}
+          5.Qb3 {Guard it and offer a trade.}
+          Qxb3 6.axb3 {Your rook gets the open a-file.}
+          Nc6 7.Nf3 {No queens, and your rook has the a-file. You're a bit better.}` },
+      { id: "l-qb6c4", ch: "Main line (1...d5)", name: "4...Qb6 5.Qb3 c4",
+        pgn: `1.d4 d5 2.Bf4 Nf6 3.e3 c5 4.c3 Qb6 5.Qb3
+          c4 {Black kicks the queen.}
+          6.Qc2 {Step back. Black's queen got nothing. Next: Nd2, Ngf3.}` },
+      { id: "l-nc6", ch: "Main line (1...d5)", name: "2...Nc6 3.e3 Nb4",
+        pgn: `1.d4 d5 2.Bf4 Nc6 3.e3
+          Nb4 {The knight eyes c2.}
+          4.a3 {Kick it. Your queen already guards c2.}
+          Nc6 5.c4 {Hit the center. Black lost two moves.}` },
+      { id: "l-bf5", ch: "Copycat bishops", name: "2...Bf5 3.e3 e6 4.Bd3",
+        pgn: `1.d4 d5 2.Bf4 Bf5 {Black copies you.}
+          3.e3 e6 4.Bd3 {Offer the bishop trade.}
+          Bxd3 5.cxd3 {Take with the pawn. It guards e4 and opens the c-file.}
+          Nf6 6.Nf3 {Easy game.}` },
+      { id: "l-nf6bf5", ch: "Copycat bishops", name: "3...Bf5 4.Bd3",
+        pgn: `1.d4 d5 2.Bf4 Nf6 3.e3 Bf5
+          4.Bd3 {Same answer: offer the trade.}
+          Bxd3 5.cxd3 {Pawn takes.}
+          e6 6.Nf3` },
+      { id: "l-bg4", ch: "Copycat bishops", name: "3...Bg4 4.f3 chase it",
+        pgn: `1.d4 d5 2.Bf4 Nf6 3.e3 Bg4 {Bishop out early.}
+          4.f3 {Kick it.}
+          Bf5 5.g4 {Kick it again!}
+          Bg6 6.h4 {Threat: h5, trapping the bishop.}
+          h6 7.h5 Bh7 {It escaped, but you own the kingside. Next: c4 and Nc3.}` },
+      { id: "l-t-bg4", ch: "Copycat bishops", trap: true, name: "3...Bg4 ... 6...e6? 7.h5",
+        pgn: `1.d4 d5 2.Bf4 Nf6 3.e3 Bg4 4.f3 Bh5 5.g4 Bg6 6.h4
+          e6 {Black forgets about the bishop...}
+          7.h5 {Trapped! The bishop has no squares. Free piece.}` },
+      { id: "l-c5qb6", ch: "Early queen (...Qb6)", name: "2...c5 3.e3 Qb6 4.Nc3",
+        pgn: `1.d4 d5 2.Bf4 c5 3.e3 Qb6 {The queen hits b2 early.}
+          4.Nc3 {Let it take. The d5 pawn is loose.}
+          Nf6 5.Nb5 {Threat: Nc7+, forking king and rook.}
+          Na6 6.c3 {Black had to guard c7. You're a bit better.}` },
+      { id: "l-t-qxb2", ch: "Early queen (...Qb6)", trap: true, name: "4...Qxb2? 5.Nxd5",
+        pgn: `1.d4 d5 2.Bf4 c5 3.e3 Qb6 4.Nc3
+          Qxb2 {Black grabs the pawn...}
+          5.Nxd5 {Take the loose pawn! Threats: Nc7+ and Rb1.}
+          Na6 {Black guards c7.}
+          6.Bxa6 {Take the guard.}
+          bxa6 7.Rb1 {Hit the queen. Next: Nc7+ forks the king and rook.}` },
+      { id: "l-kid", ch: "1...Nf6", name: "2...g6 (King's Indian)",
+        pgn: `1.d4 Nf6 2.Bf4 g6 3.e3 Bg7 4.Nf3 O-O
+          5.Be2 {Simple: bishop out, castle next.}
+          d6 6.h3 {A home for your bishop on h2 if ...Nh5 comes.}
+          Nbd7 7.O-O {Castle. Next: c3 and Nbd2.}` },
+      { id: "l-nf6e6", ch: "1...Nf6", name: "2...e6 3.e3 c5",
+        pgn: `1.d4 Nf6 2.Bf4 e6 3.e3 c5 4.c3 {Guard d4.}
+          Nc6 5.Nd2 d5 6.Ngf3 Bd6 7.Bg3 O-O 8.Bd3 {The same London setup again.}` },
+      { id: "l-t-e5", ch: "1...Nf6", trap: true, name: "2...d6 3.e3 e5? Free pawn",
+        pgn: `1.d4 Nf6 2.Bf4 d6 3.e3
+          e5 {Black pushes into your bishop...}
+          4.dxe5 dxe5 5.Qxd8+ {Trade queens with check.}
+          Kxd8 6.Bxe5 {Free pawn, and Black's king can't castle.}` },
+      { id: "l-t-d6", ch: "Other first moves", trap: true, name: "1...d6 2.Bf4 e5? Free pawn",
+        pgn: `1.d4 d6 2.Bf4 e5 {Same mistake, one move earlier.}
+          3.dxe5 dxe5 4.Qxd8+ Kxd8 5.Bxe5 {Free pawn, no castling for Black.}` },
+      { id: "l-c6", ch: "Other first moves", name: "1...c6 2.Bf4 Qb6 3.b3",
+        pgn: `1.d4 c6 2.Bf4 Qb6 {The queen hits b2 already.}
+          3.b3 {Guard it with a pawn. Done.}
+          d5 4.e3 Bf5 5.Nf3 {A normal London.}` },
+      { id: "l-englund", ch: "Other first moves", name: "1...e5 (Englund Gambit)",
+        pgn: `1.d4 e5 {A gambit: Black gives a pawn.}
+          2.dxe5 Nc6 3.Nf3 Qe7 {The queen wants to hit e5, or b2 with check.}
+          4.Nc3 {Develop. Now ...Qb4 isn't check.}
+          Nxe5 5.Bf4 {Hit the knight.}
+          Nxf3+ 6.gxf3 {Not exf3: Black's queen pins that pawn. You're better.}` },
+      { id: "l-t-englund", ch: "Other first moves", trap: true, name: "1...e5 ... 5...Qxb2? 7.Nb5",
+        pgn: `1.d4 e5 2.dxe5 Nc6 3.Nf3 Qe7 4.Nc3
+          Qb4 5.Bd2 {Guard the knight.}
+          Qxb2 {Black grabs b2...}
+          6.Rb1 {Hit the queen.}
+          Qa3 7.Nb5 {Hit it again, and threaten Nxc7+!}
+          Qxa2 8.Nxc7+ {Fork!}
+          Kd8 9.Nxa8 {Free rook.}` },
+    ],
+  },
 ];
