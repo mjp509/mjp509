@@ -29,7 +29,8 @@ for (const l of r.lines) {
 } }
 
 // ---------- state
-let rep = REP.find(r => r.id === location.hash.slice(1)) || REP.find(r => r.id === S.rep) || REP[0];
+const PAGE_REP = document.body.dataset.rep;  // set on chess/<id>/ pages
+let rep = REP.find(r => r.id === (PAGE_REP || location.hash.slice(1))) || REP.find(r => r.id === S.rep) || REP[0];
 let mode = ["practice", "speed"].includes(S.mode) ? S.mode : "learn", sound = S.sound !== false;
 // Witty Alien's strength: how far it looks ahead, how messy its choices are, and how often it just plays anything
 const LEVELS = { 500: { depth: 0, q: 1, noise: 300, blunder: .3, blurb: "who drops pieces now and then" },
@@ -567,6 +568,7 @@ function setMode(m) {
   document.body.classList.toggle("cx-speed", m === "speed");
 }
 function setRep(r) {
+  if (PAGE_REP) { if (r.id !== PAGE_REP) location.assign(`chess/${r.id}/`); return; }
   rep = r; S.rep = r.id; save();
   try { history.replaceState(null, "", "#" + r.id); } catch (e) {}
   reps(); next();

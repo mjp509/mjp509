@@ -321,7 +321,7 @@ def add_tracking():
     if not head:
         return
     pages = ([SITE / n for n in PAGES]
-             + list((SITE / "v").glob("*/index.html")) + list((SITE / "game").glob("*/index.html")))
+             + [f for d in ("v", "game", "chess") for f in (SITE / d).glob("*/index.html")])
     for f in pages:
         if f.exists():
             s = f.read_text(encoding="utf-8")
@@ -408,6 +408,59 @@ def page_meta(site, image):
     rewrite(META, tags)
 
 
+def chess_pages(site):
+    """site/chess/<id>/index.html for each trainer opening, with its lines in the HTML, so each one can be found on its own."""
+    import subprocess
+    try:
+        out = subprocess.run(["node", "-e", 'global.window={};require("./chess-lines.js");console.log(JSON.stringify(window.CHESS_REP))'],
+                             cwd=SITE, capture_output=True, text=True, check=True).stdout
+        reps = json.loads(out)
+    except (OSError, subprocess.CalledProcessError, ValueError) as err:
+        print(f"chess pages skipped: {err}")
+        return []
+    e = lambda t: html.escape(str(t), quote=True)
+    side = lambda r: "White" if r["side"] == "w" else "Black"
+    tabs = lambda cur: "".join(
+        f'<a href="chess/{r["id"]}/" role="tab" data-r="{r["id"]}" aria-selected="{str(r is cur).lower()}"{' class="on"' if r is cur else ""}>'
+        f'<i class="cx-av {r["side"]}k"></i><span><b>{e(r["name"])}</b><small>{side(r)} · {len(r["lines"])} lines</small></span></a>' for r in reps)
+    tpl = (SITE / "chess.html").read_text(encoding="utf-8")
+    (SITE / "chess.html").write_text(tpl.replace('<div class="cx-reps" id="reps" role="tablist" aria-label="Opening"></div>',
+                                                 f'<div class="cx-reps" id="reps" role="tablist" aria-label="Opening">{tabs(None)}</div>', 1), encoding="utf-8")
+    for r in reps:
+        n, traps = len(r["lines"]), sum(1 for l in r["lines"] if l.get("trap"))
+        title = f'{r["name"]} trainer · free, move by move · itsmotch'
+        desc = (f'Learn the {r["name"]} as {side(r)}: {n} short lines and {traps} traps, every move checked with Stockfish. '
+                'Play them with a coach, then drill them from memory.')
+        url = f"{site}/chess/{r['id']}/" if site else ""
+        lines, ch = "", None
+        for l in r["lines"]:
+            if l["ch"] != ch:
+                ch = l["ch"]
+                lines += (f'<li class="cx-ch"><button type="button" data-ch="{e(ch)}" aria-pressed="false"><span>{e(ch)}</span>'
+                          f'<small>0/{sum(1 for x in r["lines"] if x["ch"] == ch)}</small></button></li>')
+            lines += (f'<li><button type="button" data-l="{e(l["id"])}">'
+                      + ('<span class="cx-trap" title="Trap: they slip up, you win stuff">🪤</span>' if l.get("trap") else "") + f'{e(l["name"])}</button></li>')
+        head = (f'<title>{e(title)}</title>\n  <meta name="description" content="{e(desc)}">'
+                + (f'\n  <link rel="canonical" href="{e(url)}">\n  <meta property="og:url" content="{e(url)}">' if url else "")
+                + f'\n  <meta property="og:type" content="website">\n  <meta property="og:title" content="{e(title)}">'
+                + f'\n  <meta property="og:description" content="{e(desc)}">\n  <meta name="twitter:card" content="summary">')
+        page = (tpl.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n  <base href="../../">', 1)
+                .replace("<title>Opening Trainer · itsmotch</title>", head, 1)
+                .replace(f'<meta name="description" content="{e(META["chess.html"][1])}">\n', "", 1)
+                .replace('<h1 class="cx-title">Opening Trainer ', f'<h1 class="cx-title">{e(r["name"])} Trainer ', 1)
+                .replace('<div class="cx-reps" id="reps" role="tablist" aria-label="Opening"></div>',
+                         f'<div class="cx-reps" id="reps" role="tablist" aria-label="Opening">{tabs(r)}</div>', 1)
+                .replace('<p class="cx-blurb" id="rep-blurb"></p>', f'<p class="cx-blurb" id="rep-blurb">{e(r["blurb"])}</p>', 1)
+                .replace('<ol class="cx-rules" id="rules" aria-label="Big rules"></ol>', '<ol class="cx-rules" id="rules" aria-label="Big rules">'
+                         + "".join(f'<li><i aria-hidden="true">{i}</i><span>{e(t)}</span></li>' for i, t in r.get("rules", [])) + "</ol>", 1)
+                .replace('<ul id="lines"></ul>', f'<ul id="lines">{lines}</ul>', 1)
+                .replace('<body class="chess-page">', f'<body class="chess-page" data-rep="{e(r["id"])}">', 1))
+        out = SITE / "chess" / r["id"]
+        out.mkdir(parents=True, exist_ok=True)
+        (out / "index.html").write_text(page, encoding="utf-8")
+    return [r["id"] for r in reps]
+
+
 def own_avatar():
     return next((f"img/{n}" for n in ("avatar.gif", "avatar.webp", "avatar.png") if (SITE / "img" / n).exists()), None)
 
@@ -444,12 +497,14 @@ def main():
     if channel.get("avatar"):
         bake_avatar(channel["avatar"], SITE / own if own else None)
     bake_site_avatar()
+    openings = chess_pages(site)  # before page_meta, so each opening gets its own canonical and preview tags
     page_meta(site, channel.get("avatar") or "")
     template = (SITE / "vod.html").read_text(encoding="utf-8")
     vods = vodlib.load(vodlib.VODS, [])
     moments = vodlib.load(vodlib.DATA / "moments.json", None) or vodlib.load(vodlib.DATA / "stats.json", {}).get("moments", {})
     e = lambda t: html.escape(str(t), quote=True)
-    person = {"@type": "Person", "name": "itsmotch", "url": "https://www.twitch.tv/itsmotch"}
+    person = {"@type": "Person", "name": "itsmotch", "url": "https://www.twitch.tv/itsmotch", "sameAs": vodlib.cfg("links") or None}
+    person = {k: x for k, x in person.items() if x}
     for v in vods:
         game, date, dur = v.get("game", ""), fmt_date(v.get("date", "")), fmt_dur(v.get("duration", 0))
         off = v.get("offset", 0) or 0
@@ -533,6 +588,7 @@ def main():
             f"  <url><loc>{site}/</loc>{mod(vods[0].get('date', '')[:10] if vods else '')}</url>\n"
             + "".join(f"  <url><loc>{site}/{p}</loc>{mod(last.get(p))}</url>\n" for p in pages)
             + "".join(f"  <url><loc>{html.escape(site + '/game/' + slug(g) + '/')}</loc>{mod(d)}</url>\n" for g, d in games.items())
+            + "".join(f"  <url><loc>{site}/chess/{o}/</loc></url>\n" for o in openings)
             + "".join(entry(v) for v in vods) + "</urlset>\n", encoding="utf-8")
         (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {site}/sitemap.xml\n", encoding="utf-8")
 
@@ -551,7 +607,7 @@ def main():
                       f'  <meta name="twitter:card" content="summary_large_image">', 1)
         if site:
             ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "itsmotch VODs", "url": f"{site}/",
-                   "about": {"@type": "Person", "name": "itsmotch", "url": "https://www.twitch.tv/itsmotch", "image": channel["avatar"]}},
+                   "about": {**person, "image": channel["avatar"]}},
                   {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": [
                       {"@type": "ListItem", "position": i + 1, "url": f"{site}/v/{v['id']}/", "name": v["title"]}
                       for i, v in enumerate(vods[:30])]}]
