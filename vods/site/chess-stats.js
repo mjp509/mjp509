@@ -30,7 +30,7 @@
 
   // Repertoire check: the trainer's openings, spotted from the moves
   const reps = (d.reps || []).map(r => `
-    <a class="cs-rep" href="chess.html#${esc(r.id)}" title="Drill the ${esc(r.name)} in the trainer">
+    <a class="cs-rep" href="chess/${esc(r.id)}/" title="Drill the ${esc(r.name)} in the trainer">
       <i class="cs-pc" style="background-image:url(img/chess/${r.side}K.svg)"></i>
       <span class="cs-rn"><b>${esc(r.name)}</b><small>${r.side === "w" ? "White" : "Black"} · ${r.g ? `${num(r.g)} game${r.g === 1 ? "" : "s"} · last ${ago(r.last)}` : "not played yet"}</small></span>
       ${r.g ? `${wdl(r)}<span class="cs-pct">${score(r)}<small>won</small></span>` : `<span class="cs-pct dim">–</span>`}<span class="cs-go">Train ›</span></a>
