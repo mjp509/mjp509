@@ -48,6 +48,13 @@ jobs:
           printf '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>https://itsmotch.com/</loc>%s</url>\n</urlset>\n' "${d:+<lastmod>$d</lastmod>}" > vods/site/me/sitemap.xml
           printf 'User-agent: *\nAllow: /\n\nSitemap: https://itsmotch.com/sitemap.xml\n' > vods/site/me/robots.txt
           if [ -n "$GSC_VERIFY" ]; then sed -i "s|</head>|  <meta name=\"google-site-verification\" content=\"$GSC_VERIFY\">\n</head>|" vods/site/me/index.html; fi
+      - name: security.txt (expiry moves forward on every deploy)
+        run: |
+          exp=$(date -u -d '+180 days' +%Y-%m-%dT00:00:00Z)
+          for pair in "vods/site vods.itsmotch.com" "vods/site/me itsmotch.com"; do
+            set -- $pair; mkdir -p "$1/.well-known"
+            printf 'Contact: https://twitch.tv/itsmotch\nExpires: %s\nPreferred-Languages: en\nCanonical: https://%s/.well-known/security.txt\n' "$exp" "$2" > "$1/.well-known/security.txt"
+          done
       - uses: actions/upload-pages-artifact@v3
         with:
           path: vods/site
