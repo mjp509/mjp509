@@ -1864,6 +1864,40 @@
         "acc": null,
         "mv": "d4 Nf6 e4 Nxe4 f3 Nf2 Kxf2 e6 Nc3 Qh4+ g3 Qxd4+ Qxd4 b6 Nge2 c5"
       }
+    ],
+    "2027/01": [
+      {
+        "t": 1798820126,
+        "url": "https://www.chess.com/game/live/191530244508",
+        "tc": "blitz",
+        "clk": "300",
+        "rated": true,
+        "me": "w",
+        "r": 151,
+        "opp": "tuf10",
+        "or": 137,
+        "res": "win",
+        "how": "timeout",
+        "eco": "https://www.chess.com/openings/Center-Game",
+        "acc": 66.02,
+        "mv": "d4 e5 e4 Bb4+ c3 Ba5 Nf3 f6 dxe5 fxe5 Nxe5 Nf6 Bg5 h6 Be3 Nxe4"
+      },
+      {
+        "t": 1798820525,
+        "url": "https://www.chess.com/game/live/191531267594",
+        "tc": "blitz",
+        "clk": "300",
+        "rated": true,
+        "me": "w",
+        "r": 141,
+        "opp": "krzxoq1117",
+        "or": 181,
+        "res": "loss",
+        "how": "checkmated",
+        "eco": "https://www.chess.com/openings/French-Defense-Normal-Variation-2...d5-3.Nc3",
+        "acc": 40.41,
+        "mv": "d4 d5 Nc3 e6 e4 f5 Bd3 fxe4 Bb5+ c6 Be2 b5 f3 exf3 gxf3 a5"
+      }
     ]
   }
 }

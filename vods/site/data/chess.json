@@ -4,7 +4,7 @@
   "joined": 1583007169,
   "followers": 3,
   "league": "Bronze",
-  "updated": 1798807631,
+  "updated": 1798821465,
   "ratings": {
     "rapid": {
       "now": 208,
@@ -16,13 +16,13 @@
       "loss": 24
     },
     "blitz": {
-      "now": 140,
+      "now": 141,
       "best": 592,
       "best_t": 1583007902,
       "best_url": "https://www.chess.com/game/live/71196949097",
-      "win": 22,
+      "win": 23,
       "draw": 3,
-      "loss": 37
+      "loss": 38
     },
     "puzzles": {
       "best": 1297
@@ -498,18 +498,26 @@
       [
         1798731209,
         140
+      ],
+      [
+        1798820126,
+        151
+      ],
+      [
+        1798820525,
+        141
       ]
     ]
   },
   "total": {
-    "g": 116,
-    "win": 43,
+    "g": 118,
+    "win": 44,
     "draw": 12,
-    "loss": 61,
+    "loss": 62,
     "w": {
-      "win": 23,
+      "win": 24,
       "draw": 5,
-      "loss": 28
+      "loss": 29
     },
     "b": {
       "win": 20,
@@ -698,12 +706,12 @@
   "ends": {
     "win": {
       "resigned": 19,
-      "timeout": 12,
+      "timeout": 13,
       "abandoned": 6,
       "checkmated": 6
     },
     "loss": {
-      "checkmated": 24,
+      "checkmated": 25,
       "timeout": 15,
       "resigned": 22
     },
@@ -715,7 +723,7 @@
   },
   "streak": {
     "best": 4,
-    "now": 2
+    "now": 0
   },
   "best_win": {
     "t": 1677458567,
@@ -726,6 +734,36 @@
     "r": 437
   },
   "recent": [
+    {
+      "t": 1798820525,
+      "url": "https://www.chess.com/game/live/191531267594",
+      "tc": "blitz",
+      "me": "w",
+      "r": 141,
+      "opp": "krzxoq1117",
+      "or": 181,
+      "res": "loss",
+      "how": "checkmated",
+      "op": "French Defense Normal Variation",
+      "acc": 40.41,
+      "rep": "",
+      "clk": "5 min"
+    },
+    {
+      "t": 1798820126,
+      "url": "https://www.chess.com/game/live/191530244508",
+      "tc": "blitz",
+      "me": "w",
+      "r": 151,
+      "opp": "tuf10",
+      "or": 137,
+      "res": "win",
+      "how": "timeout",
+      "op": "Center Game",
+      "acc": 66.02,
+      "rep": "",
+      "clk": "5 min"
+    },
     {
       "t": 1798731209,
       "url": "https://www.chess.com/game/live/191419083292",
@@ -994,36 +1032,6 @@
       "op": "Caro-Kann Defense",
       "acc": 65.02,
       "rep": "caro",
-      "clk": "10 min"
-    },
-    {
-      "t": 1798467828,
-      "url": "https://www.chess.com/game/live/191079838220",
-      "tc": "rapid",
-      "me": "b",
-      "r": 196,
-      "opp": "Yousefbatatis8",
-      "or": 202,
-      "res": "loss",
-      "how": "resigned",
-      "op": "Caro-Kann Defense",
-      "acc": 41.62,
-      "rep": "caro",
-      "clk": "10 min"
-    },
-    {
-      "t": 1798467383,
-      "url": "https://www.chess.com/game/live/191079316144",
-      "tc": "rapid",
-      "me": "w",
-      "r": 216,
-      "opp": "Navz2211",
-      "or": 193,
-      "res": "win",
-      "how": "abandoned",
-      "op": "Old Benoni Defense",
-      "acc": 37.77,
-      "rep": "",
       "clk": "10 min"
     }
   ]
