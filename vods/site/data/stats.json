@@ -4,7 +4,7 @@
       "live_streams": 6,
       "linked": 6,
       "since": "2026-11-26T01:32:40Z",
-      "folded_until": "2027-01-01T00:28:12Z"
+      "folded_until": "2027-01-01T05:09:42Z"
     },
     "metrics": [
       {
@@ -4588,9 +4588,9 @@
         {
           "tag": "Timing",
           "weight": 68,
-          "basis": "189 hourly samples of PokeMMO",
+          "basis": "194 hourly samples of PokeMMO",
           "title": "Least crowded PokeMMO hours: [[slot:94]], [[slot:96]], [[slot:117]]",
-          "detail": "Those hours average 17.4 viewers per live channel vs 7.9 typically.",
+          "detail": "Those hours average 17.4 viewers per live channel vs 8.4 typically.",
           "tip": "More viewers per channel means less competition for attention. Try a stream in one of those windows.",
           "tab": "category"
         },
@@ -4778,8 +4778,8 @@
       {
         "gid": "457975278",
         "game": "PokeMMO",
-        "slots_sampled": 120,
-        "samples": 189,
+        "slots_sampled": 122,
+        "samples": 194,
         "cells": [
           [
             1,
@@ -5461,39 +5461,39 @@
             4.2
           ],
           [
-            1,
-            15.0,
-            82,
-            5.47,
-            3.0
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
-          [
-            3,
-            12.0,
-            89,
-            7.44,
-            3.8
+            2,
+            14.5,
+            153,
+            10.55,
+            5.5
           ],
           [
             1,
-            15.0,
-            158,
-            10.53,
+            19.0,
+            222,
+            11.68,
+            5.0
+          ],
+          [
+            1,
+            19.0,
+            194,
+            10.21,
             3.0
+          ],
+          [
+            4,
+            13.8,
+            116,
+            8.47,
+            3.9
+          ],
+          [
+            2,
+            18.5,
+            161,
+            8.7,
+            3.5
           ],
           [
             1,
@@ -5962,8 +5962,8 @@
       {
         "gid": "460316",
         "game": "Brawlhalla",
-        "slots_sampled": 91,
-        "samples": 102,
+        "slots_sampled": 94,
+        "samples": 107,
         "cells": [
           [
             1,
@@ -6645,38 +6645,38 @@
             2.0
           ],
           [
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
-          [
-            0,
-            0,
-            0,
-            0,
-            0
+            1,
+            77.0,
+            540,
+            7.01,
+            1.0
           ],
           [
             1,
-            64.0,
-            643,
-            10.05,
-            1.5
+            62.0,
+            498,
+            8.03,
+            2.0
           ],
           [
             1,
-            64.0,
-            479,
-            7.48,
+            63.0,
+            501,
+            7.95,
+            2.0
+          ],
+          [
+            2,
+            66.5,
+            550,
+            8.27,
+            1.2
+          ],
+          [
+            2,
+            63.0,
+            470,
+            7.46,
             2.0
           ],
           [
@@ -7370,22 +7370,22 @@
     },
     "weekly": {
       "this": {
-        "streams": 4,
-        "hours": 10.0,
-        "avg_viewers": 10.8,
+        "streams": 3,
+        "hours": 7.0,
+        "avg_viewers": 11.4,
         "peak_viewers": 28,
-        "chatters": 38,
-        "new_chatters": 12,
-        "messages": 1141
+        "chatters": 30,
+        "new_chatters": 8,
+        "messages": 820
       },
       "last": {
-        "streams": 3,
-        "hours": 6.8,
-        "avg_viewers": 11.7,
+        "streams": 4,
+        "hours": 9.8,
+        "avg_viewers": 10.7,
         "peak_viewers": 22,
-        "chatters": 32,
-        "new_chatters": 19,
-        "messages": 693
+        "chatters": 42,
+        "new_chatters": 23,
+        "messages": 1014
       },
       "followers": 0,
       "subs": 0,
