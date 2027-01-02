@@ -4,7 +4,7 @@
   "joined": 1583007169,
   "followers": 3,
   "league": "Bronze",
-  "updated": 1798872933,
+  "updated": 1798903159,
   "ratings": {
     "rapid": {
       "now": 208,
@@ -16,13 +16,13 @@
       "loss": 24
     },
     "blitz": {
-      "now": 141,
+      "now": 131,
       "best": 592,
       "best_t": 1583007902,
       "best_url": "https://www.chess.com/game/live/71196949097",
       "win": 23,
       "draw": 3,
-      "loss": 38
+      "loss": 39
     },
     "puzzles": {
       "best": 1297
@@ -506,14 +506,18 @@
       [
         1798820525,
         141
+      ],
+      [
+        1798874335,
+        131
       ]
     ]
   },
   "total": {
-    "g": 118,
+    "g": 119,
     "win": 44,
     "draw": 12,
-    "loss": 62,
+    "loss": 63,
     "w": {
       "win": 24,
       "draw": 5,
@@ -522,7 +526,7 @@
     "b": {
       "win": 20,
       "draw": 7,
-      "loss": 33
+      "loss": 34
     }
   },
   "reps": [
@@ -530,11 +534,11 @@
       "id": "caro",
       "name": "Caro-Kann",
       "side": "b",
-      "g": 20,
+      "g": 21,
       "win": 6,
       "draw": 2,
-      "loss": 12,
-      "last": 1798693367,
+      "loss": 13,
+      "last": 1798874335,
       "miss": 23,
       "tip": "They opened 1.e4, so 1...c6 is the Caro-Kann.",
       "miss_wdl": {
@@ -681,10 +685,10 @@
     "b": [
       {
         "name": "Caro-Kann Defense",
-        "g": 20,
+        "g": 21,
         "win": 6,
         "draw": 2,
-        "loss": 12
+        "loss": 13
       },
       {
         "name": "King's Pawn Opening",
@@ -747,7 +751,7 @@
     "loss": {
       "checkmated": 25,
       "timeout": 15,
-      "resigned": 22
+      "resigned": 23
     },
     "draw": {
       "stalemate": 8,
@@ -768,6 +772,21 @@
     "r": 437
   },
   "recent": [
+    {
+      "t": 1798874335,
+      "url": "https://www.chess.com/game/live/191596546646",
+      "tc": "blitz",
+      "me": "b",
+      "r": 131,
+      "opp": "idk273736",
+      "or": 166,
+      "res": "loss",
+      "how": "resigned",
+      "op": "Caro-Kann Defense",
+      "acc": 35.84,
+      "rep": "caro",
+      "clk": "5 min"
+    },
     {
       "t": 1798820525,
       "url": "https://www.chess.com/game/live/191531267594",
@@ -1051,21 +1070,6 @@
       "op": "Queen's Pawn Opening Blackmar Blackmar Diemer Gambit",
       "acc": 100,
       "rep": "",
-      "clk": "10 min"
-    },
-    {
-      "t": 1798518192,
-      "url": "https://www.chess.com/game/live/191146840524",
-      "tc": "rapid",
-      "me": "b",
-      "r": 213,
-      "opp": "MiwaMyWifee",
-      "or": 169,
-      "res": "win",
-      "how": "resigned",
-      "op": "Caro-Kann Defense",
-      "acc": 65.02,
-      "rep": "caro",
       "clk": "10 min"
     }
   ]

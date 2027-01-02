@@ -1897,6 +1897,22 @@
         "eco": "https://www.chess.com/openings/French-Defense-Normal-Variation-2...d5-3.Nc3",
         "acc": 40.41,
         "mv": "d4 d5 Nc3 e6 e4 f5 Bd3 fxe4 Bb5+ c6 Be2 b5 f3 exf3 gxf3 a5"
+      },
+      {
+        "t": 1798874335,
+        "url": "https://www.chess.com/game/live/191596546646",
+        "tc": "blitz",
+        "clk": "300",
+        "rated": true,
+        "me": "b",
+        "r": 131,
+        "opp": "idk273736",
+        "or": 166,
+        "res": "loss",
+        "how": "resigned",
+        "eco": "https://www.chess.com/openings/Caro-Kann-Defense",
+        "acc": 35.84,
+        "mv": "e4 c6 Qh5 g6 Qe5 f6 Qf4 d5 exd5 cxd5 Bb5+ Nc6 d3 a6 Ba4 b5"
       }
     ]
   }
