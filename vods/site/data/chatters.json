@@ -1,19 +1,19 @@
 {
-  "streams": 13,
+  "streams": 14,
   "badges": [
     {
       "id": "og",
       "emoji": "🌱",
       "name": "Day one",
       "how": "Chatted in the very first saved stream",
-      "pct": 23
+      "pct": 22
     },
     {
       "id": "regular",
       "emoji": "🍔",
       "name": "Regular",
       "how": "Chatted in 3 streams",
-      "pct": 32
+      "pct": 30
     },
     {
       "id": "loyal",
@@ -34,21 +34,21 @@
       "emoji": "🔥",
       "name": "On a roll",
       "how": "Chatted in 3 streams in a row",
-      "pct": 14
+      "pct": 15
     },
     {
       "id": "streak5",
       "emoji": "☄️",
       "name": "Unstoppable",
       "how": "Chatted in 5 streams in a row",
-      "pct": 3
+      "pct": 4
     },
     {
       "id": "chatterbox",
       "emoji": "🗣️",
       "name": "Chatterbox",
       "how": "Sent 100 messages",
-      "pct": 11
+      "pct": 13
     },
     {
       "id": "novelist",
@@ -69,14 +69,14 @@
       "emoji": "🏆",
       "name": "Podium",
       "how": "Finished top 3 in a monthly highscore",
-      "pct": 6
+      "pct": 7
     },
     {
       "id": "bluemoon",
       "emoji": "🌙",
       "name": "Blue moon",
       "how": "Caught an off-schedule stream",
-      "pct": 65
+      "pct": 62
     },
     {
       "id": "nightowl",
@@ -143,15 +143,15 @@
     "ewyoustink": {
       "n": "EwYouStink",
       "c": "#0000FF",
-      "m": 238,
-      "s": 12,
-      "streak": 5,
+      "m": 307,
+      "s": 13,
+      "streak": 6,
       "best": 7,
-      "e": 156,
+      "e": 209,
       "fav": {
         "src": "7",
-        "id": "01HMBMJPV0000D32KQCYBK4S1D",
-        "name": "aga"
+        "id": "01GD0BSJMG000FR6FMGA73Z2C6",
+        "name": "WIDEALERT"
       },
       "first": {
         "vod": "2927241555",
@@ -159,8 +159,12 @@
         "t": 796,
         "text": "EwYouStink subscribed at Tier 1. They've subscribed for 19 months, currently on a 19 month streak! aga"
       },
-      "last": "2972756085",
+      "last": "2975433694",
       "recent": [
+        [
+          "2975433694",
+          69
+        ],
         [
           "2972756085",
           6
@@ -187,10 +191,6 @@
         ],
         [
           "2960000588",
-          27
-        ],
-        [
-          "2941856838",
           27
         ]
       ],
@@ -243,7 +243,7 @@
       "c": "#2E8B57",
       "m": 93,
       "s": 6,
-      "streak": 2,
+      "streak": 0,
       "best": 2,
       "e": 75,
       "fav": {
@@ -294,11 +294,11 @@
     "buhomb": {
       "n": "buhomb",
       "c": "#89AEFF",
-      "m": 6,
-      "s": 1,
-      "streak": 0,
+      "m": 9,
+      "s": 2,
+      "streak": 1,
       "best": 1,
-      "e": 1,
+      "e": 3,
       "fav": {
         "src": "7",
         "id": "01JM0AM4PT4VCWBF7YPAKP7VKQ",
@@ -310,8 +310,12 @@
         "t": 1964,
         "text": "advanced search at the bottom"
       },
-      "last": "2927241555",
+      "last": "2975433694",
       "recent": [
+        [
+          "2975433694",
+          3
+        ],
         [
           "2927241555",
           6
@@ -363,11 +367,11 @@
     "zdammers03": {
       "n": "zdammers03",
       "c": "#5F9EA0",
-      "m": 151,
-      "s": 7,
-      "streak": 1,
+      "m": 183,
+      "s": 8,
+      "streak": 2,
       "best": 2,
-      "e": 39,
+      "e": 49,
       "fav": {
         "src": "7",
         "id": "01JM0AM4PT4VCWBF7YPAKP7VKQ",
@@ -379,8 +383,12 @@
         "t": 4297,
         "text": "ur the reason faia doesnt have her pc anymore"
       },
-      "last": "2972756085",
+      "last": "2975433694",
       "recent": [
+        [
+          "2975433694",
+          32
+        ],
         [
           "2972756085",
           26
@@ -450,11 +458,11 @@
     "nightwind02": {
       "n": "NightWind02",
       "c": "#00FF7F",
-      "m": 471,
-      "s": 8,
-      "streak": 0,
+      "m": 484,
+      "s": 9,
+      "streak": 1,
       "best": 4,
-      "e": 75,
+      "e": 78,
       "fav": {
         "src": "7",
         "id": "01F61B1440000991F7SWQNMVX7",
@@ -466,8 +474,12 @@
         "t": 5485,
         "text": "i dont see no posters up"
       },
-      "last": "2970821316",
+      "last": "2975433694",
       "recent": [
+        [
+          "2975433694",
+          13
+        ],
         [
           "2970821316",
           87
@@ -495,10 +507,6 @@
         [
           "2934630921",
           43
-        ],
-        [
-          "2927241555",
-          207
         ]
       ],
       "b": [
@@ -515,11 +523,11 @@
     "huntressclairice": {
       "n": "HuntressClairice",
       "c": "#FF69B4",
-      "m": 14,
-      "s": 4,
-      "streak": 0,
+      "m": 16,
+      "s": 5,
+      "streak": 1,
       "best": 2,
-      "e": 3,
+      "e": 4,
       "fav": {
         "src": "t",
         "id": "555555584",
@@ -531,8 +539,12 @@
         "t": 6432,
         "text": "<3"
       },
-      "last": "2968116829",
+      "last": "2975433694",
       "recent": [
+        [
+          "2975433694",
+          2
+        ],
         [
           "2968116829",
           6
@@ -735,11 +747,11 @@
     "rdaniii": {
       "n": "rDaniii",
       "c": "#DAA520",
-      "m": 115,
-      "s": 4,
-      "streak": 0,
+      "m": 116,
+      "s": 5,
+      "streak": 1,
       "best": 2,
-      "e": 27,
+      "e": 28,
       "fav": {
         "src": "7",
         "id": "01GX6M9TRR000DJJ63WGMEA4Z8",
@@ -751,8 +763,12 @@
         "t": 10394,
         "text": "hihihi"
       },
-      "last": "2968907512",
+      "last": "2975433694",
       "recent": [
+        [
+          "2975433694",
+          1
+        ],
         [
           "2968907512",
           42
@@ -806,11 +822,11 @@
     "treelon720": {
       "n": "treelon720",
       "c": "",
-      "m": 31,
-      "s": 3,
-      "streak": 1,
-      "best": 1,
-      "e": 10,
+      "m": 46,
+      "s": 4,
+      "streak": 2,
+      "best": 2,
+      "e": 13,
       "fav": {
         "src": "7",
         "id": "01H0AJTA28000DCQNTXCHQKJPM",
@@ -822,8 +838,12 @@
         "t": 597,
         "text": "mitchell mitchell mitchell"
       },
-      "last": "2972756085",
+      "last": "2975433694",
       "recent": [
+        [
+          "2975433694",
+          15
+        ],
         [
           "2972756085",
           14
@@ -957,11 +977,11 @@
     "piinguh": {
       "n": "piinguh",
       "c": "#8A2BE2",
-      "m": 244,
-      "s": 8,
-      "streak": 1,
+      "m": 257,
+      "s": 9,
+      "streak": 2,
       "best": 4,
-      "e": 66,
+      "e": 73,
       "fav": {
         "src": "7",
         "id": "01FZ975PV8000B4AWRZNMVNEXN",
@@ -973,8 +993,12 @@
         "t": 1571,
         "text": "well well well"
       },
-      "last": "2972756085",
+      "last": "2975433694",
       "recent": [
+        [
+          "2975433694",
+          13
+        ],
         [
           "2972756085",
           13
@@ -1002,10 +1026,6 @@
         [
           "2938044275",
           63
-        ],
-        [
-          "2934630921",
-          54
         ]
       ],
       "b": [
@@ -1021,10 +1041,10 @@
     "austin_cliff306": {
       "n": "Austin_Cliff306",
       "c": "#0000FF",
-      "m": 18,
-      "s": 3,
-      "streak": 1,
-      "best": 1,
+      "m": 19,
+      "s": 4,
+      "streak": 2,
+      "best": 2,
       "e": 2,
       "fav": {
         "src": "7",
@@ -1037,8 +1057,12 @@
         "t": 1799,
         "text": "Trader lol jk. Hope your doing good"
       },
-      "last": "2972756085",
+      "last": "2975433694",
       "recent": [
+        [
+          "2975433694",
+          1
+        ],
         [
           "2972756085",
           1
@@ -1094,11 +1118,11 @@
     "deeb_777": {
       "n": "deeb_777",
       "c": "#FF0000",
-      "m": 22,
-      "s": 3,
-      "streak": 0,
+      "m": 24,
+      "s": 4,
+      "streak": 1,
       "best": 1,
-      "e": 5,
+      "e": 6,
       "fav": {
         "src": "7",
         "id": "01J13GJNX80003YPW34K535WHS",
@@ -1110,8 +1134,12 @@
         "t": 4802,
         "text": "agaCheck"
       },
-      "last": "2963619985",
+      "last": "2975433694",
       "recent": [
+        [
+          "2975433694",
+          2
+        ],
         [
           "2963619985",
           1
@@ -1500,11 +1528,11 @@
     "mystoline": {
       "n": "mystoline",
       "c": "#8A2BE2",
-      "m": 135,
-      "s": 7,
-      "streak": 0,
+      "m": 151,
+      "s": 8,
+      "streak": 1,
       "best": 6,
-      "e": 126,
+      "e": 137,
       "fav": {
         "src": "7",
         "id": "01K4HDFA1XV90R6GKYWTGC67XK",
@@ -1516,8 +1544,12 @@
         "t": 487,
         "text": "aga"
       },
-      "last": "2970821316",
+      "last": "2975433694",
       "recent": [
+        [
+          "2975433694",
+          16
+        ],
         [
           "2970821316",
           1
@@ -1589,15 +1621,15 @@
     "timmy2tapperlive": {
       "n": "Timmy2TapperLive",
       "c": "#0000FF",
-      "m": 35,
-      "s": 3,
-      "streak": 0,
+      "m": 39,
+      "s": 4,
+      "streak": 1,
       "best": 2,
-      "e": 9,
+      "e": 10,
       "fav": {
         "src": "7",
-        "id": "01J0H52EFR000DX4MZBQSYFRZX",
-        "name": "agaedm"
+        "id": "01HZXNYX200000HRSXF2T6XJY8",
+        "name": "kiwishakinass"
       },
       "first": {
         "vod": "2940922425",
@@ -1605,8 +1637,12 @@
         "t": 5966,
         "text": "if 1 man can hold u down..."
       },
-      "last": "2968116829",
+      "last": "2975433694",
       "recent": [
+        [
+          "2975433694",
+          4
+        ],
         [
           "2968116829",
           12
@@ -1714,11 +1750,11 @@
     "rafetaga": {
       "n": "Rafetaga",
       "c": "#B22222",
-      "m": 59,
-      "s": 3,
-      "streak": 0,
+      "m": 100,
+      "s": 4,
+      "streak": 1,
       "best": 2,
-      "e": 20,
+      "e": 29,
       "fav": {
         "src": "t",
         "id": "25",
@@ -1730,8 +1766,12 @@
         "t": 4935,
         "text": "PogChamp"
       },
-      "last": "2968907512",
+      "last": "2975433694",
       "recent": [
+        [
+          "2975433694",
+          41
+        ],
         [
           "2968907512",
           16
@@ -1746,7 +1786,8 @@
         ]
       ],
       "b": [
-        "regular"
+        "regular",
+        "chatterbox"
       ]
     },
     "q8altaria": {
@@ -1828,15 +1869,15 @@
     "oohsoo_": {
       "n": "oohsoo_",
       "c": "#FF0000",
-      "m": 24,
-      "s": 1,
-      "streak": 0,
+      "m": 52,
+      "s": 2,
+      "streak": 1,
       "best": 1,
-      "e": 8,
+      "e": 13,
       "fav": {
         "src": "7",
-        "id": "01HQ5S4MW80008FKJ26EWGDFW9",
-        "name": "oh"
+        "id": "01FS5ZCFG0000500DPPCXJWCP8",
+        "name": "o7"
       },
       "first": {
         "vod": "2960000588",
@@ -1844,8 +1885,12 @@
         "t": 436,
         "text": "hello number 1 spidget griefer"
       },
-      "last": "2960000588",
+      "last": "2975433694",
       "recent": [
+        [
+          "2975433694",
+          28
+        ],
         [
           "2960000588",
           24
@@ -1914,7 +1959,7 @@
       "c": "#4FC3F7",
       "m": 25,
       "s": 2,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 13,
       "fav": {
@@ -2084,11 +2129,11 @@
     "torrentgam1ng": {
       "n": "TorrentGam1ng",
       "c": "#8A2BE2",
-      "m": 7,
-      "s": 1,
-      "streak": 0,
+      "m": 38,
+      "s": 2,
+      "streak": 1,
       "best": 1,
-      "e": 3,
+      "e": 10,
       "fav": {
         "src": "7",
         "id": "01GKATT77R0002XZ8QVNF6S24T",
@@ -2100,8 +2145,12 @@
         "t": 7575,
         "text": "yoooo my friend used to love brawlhalla"
       },
-      "last": "2963619985",
+      "last": "2975433694",
       "recent": [
+        [
+          "2975433694",
+          31
+        ],
         [
           "2963619985",
           7
@@ -2178,11 +2227,11 @@
     "tobyyj": {
       "n": "TobyyJ",
       "c": "#008000",
-      "m": 151,
-      "s": 3,
-      "streak": 0,
+      "m": 189,
+      "s": 4,
+      "streak": 1,
       "best": 3,
-      "e": 35,
+      "e": 45,
       "fav": {
         "src": "7",
         "id": "01FZ975PV8000B4AWRZNMVNEXN",
@@ -2194,8 +2243,12 @@
         "t": 6608,
         "text": "my goat here"
       },
-      "last": "2968907512",
+      "last": "2975433694",
       "recent": [
+        [
+          "2975433694",
+          38
+        ],
         [
           "2968907512",
           45
@@ -2368,7 +2421,7 @@
       "c": "#AECCE4",
       "m": 115,
       "s": 4,
-      "streak": 3,
+      "streak": 0,
       "best": 3,
       "e": 32,
       "fav": {
@@ -2451,10 +2504,10 @@
     "itss_bre": {
       "n": "itss_bre",
       "c": "#00FFCE",
-      "m": 3,
-      "s": 3,
-      "streak": 2,
-      "best": 2,
+      "m": 4,
+      "s": 4,
+      "streak": 3,
+      "best": 3,
       "e": 2,
       "fav": {
         "src": "7",
@@ -2467,8 +2520,12 @@
         "t": 11789,
         "text": "o7"
       },
-      "last": "2972756085",
+      "last": "2975433694",
       "recent": [
+        [
+          "2975433694",
+          1
+        ],
         [
           "2972756085",
           1
@@ -2484,16 +2541,17 @@
       ],
       "b": [
         "regular",
+        "streak3",
         "bluemoon"
       ]
     },
     "zehn_x": {
       "n": "Zehn_x",
       "c": "#00FF7F",
-      "m": 21,
-      "s": 4,
-      "streak": 4,
-      "best": 4,
+      "m": 29,
+      "s": 5,
+      "streak": 5,
+      "best": 5,
       "e": 8,
       "fav": {
         "src": "7",
@@ -2506,8 +2564,12 @@
         "t": 2682,
         "text": "agahi new twitch account I needed to follow again"
       },
-      "last": "2972756085",
+      "last": "2975433694",
       "recent": [
+        [
+          "2975433694",
+          8
+        ],
         [
           "2972756085",
           3
@@ -2528,6 +2590,7 @@
       "b": [
         "regular",
         "streak3",
+        "streak5",
         "bluemoon"
       ]
     },
@@ -2558,15 +2621,15 @@
     "sheepienei": {
       "n": "Sheepienei",
       "c": "#8A2BE2",
-      "m": 5,
-      "s": 1,
-      "streak": 0,
+      "m": 10,
+      "s": 2,
+      "streak": 1,
       "best": 1,
-      "e": 4,
+      "e": 8,
       "fav": {
         "src": "7",
-        "id": "01HQ5S4MW80008FKJ26EWGDFW9",
-        "name": "oh"
+        "id": "01FP8VKKG8000EJT2EVEY3JR0Q",
+        "name": "burger"
       },
       "first": {
         "vod": "2968116829",
@@ -2574,8 +2637,12 @@
         "t": 4831,
         "text": "oh snap my favorite burger streamer is live finally"
       },
-      "last": "2968116829",
+      "last": "2975433694",
       "recent": [
+        [
+          "2975433694",
+          5
+        ],
         [
           "2968116829",
           5
@@ -2642,11 +2709,11 @@
     "shimuzio": {
       "n": "shimuzio",
       "c": "#EF00FF",
-      "m": 65,
-      "s": 1,
-      "streak": 0,
+      "m": 107,
+      "s": 2,
+      "streak": 1,
       "best": 1,
-      "e": 15,
+      "e": 29,
       "fav": {
         "src": "7",
         "id": "01F5PCRCE0000BAN36SW3MYWMV",
@@ -2658,14 +2725,21 @@
         "t": 4682,
         "text": "hell yea bro"
       },
-      "last": "2968907512",
+      "last": "2975433694",
       "recent": [
+        [
+          "2975433694",
+          42
+        ],
         [
           "2968907512",
           65
         ]
       ],
-      "b": []
+      "b": [
+        "chatterbox",
+        "podium"
+      ]
     },
     "xkatic": {
       "n": "xKatic",
@@ -2728,11 +2802,11 @@
     "rolling4jesus": {
       "n": "Rolling4Jesus",
       "c": "#8A2BE2",
-      "m": 41,
-      "s": 1,
-      "streak": 0,
+      "m": 61,
+      "s": 2,
+      "streak": 1,
       "best": 1,
-      "e": 3,
+      "e": 5,
       "fav": {
         "src": "7",
         "id": "01F5PCRCE0000BAN36SW3MYWMV",
@@ -2744,8 +2818,12 @@
         "t": 3601,
         "text": "Holy shit haven’t seen this guy in 9 years since school"
       },
-      "last": "2970821316",
+      "last": "2975433694",
       "recent": [
+        [
+          "2975433694",
+          20
+        ],
         [
           "2970821316",
           41
@@ -2760,7 +2838,7 @@
       "c": "#DAA520",
       "m": 60,
       "s": 1,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 25,
       "fav": {
@@ -2788,7 +2866,7 @@
       "c": "",
       "m": 3,
       "s": 1,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 1,
       "fav": {
@@ -2816,7 +2894,7 @@
       "c": "#C4F831",
       "m": 4,
       "s": 1,
-      "streak": 1,
+      "streak": 0,
       "best": 1,
       "e": 1,
       "fav": {
@@ -2835,6 +2913,90 @@
         [
           "2972756085",
           4
+        ]
+      ],
+      "b": []
+    },
+    "zdaarkrai_": {
+      "n": "zDaarkrai_",
+      "c": "#00FFEC",
+      "m": 8,
+      "s": 1,
+      "streak": 1,
+      "best": 1,
+      "e": 7,
+      "fav": {
+        "src": "t",
+        "id": "emotesv2_5c43424ccbdd401aad0444c7708c0519",
+        "name": "spidgeDance"
+      },
+      "first": {
+        "vod": "2975433694",
+        "date": "2027-01-02T01:03:54Z",
+        "t": 3991,
+        "text": "spidgeDance spidgeDance spidgeDance spidgeDance"
+      },
+      "last": "2975433694",
+      "recent": [
+        [
+          "2975433694",
+          8
+        ]
+      ],
+      "b": []
+    },
+    "primpokemmo": {
+      "n": "primpokemmo",
+      "c": "#8A2BE2",
+      "m": 41,
+      "s": 1,
+      "streak": 1,
+      "best": 1,
+      "e": 17,
+      "fav": {
+        "src": "7",
+        "id": "01GPZJ0978000FS1KEQF40NFMK",
+        "name": "WW"
+      },
+      "first": {
+        "vod": "2975433694",
+        "date": "2027-01-02T01:03:54Z",
+        "t": 5556,
+        "text": "hi"
+      },
+      "last": "2975433694",
+      "recent": [
+        [
+          "2975433694",
+          41
+        ]
+      ],
+      "b": []
+    },
+    "liilamb": {
+      "n": "LiILamb",
+      "c": "#00FF7F",
+      "m": 9,
+      "s": 1,
+      "streak": 1,
+      "best": 1,
+      "e": 6,
+      "fav": {
+        "src": "7",
+        "id": "01GZE915N00003Y4J4V5GZZ3SG",
+        "name": "cat"
+      },
+      "first": {
+        "vod": "2975433694",
+        "date": "2027-01-02T01:03:54Z",
+        "t": 8534,
+        "text": "yo Motch. happy new year homie"
+      },
+      "last": "2975433694",
+      "recent": [
+        [
+          "2975433694",
+          9
         ]
       ],
       "b": []

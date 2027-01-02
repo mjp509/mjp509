@@ -1,5 +1,115 @@
 [
   {
+    "month": "2027-01",
+    "emote": {
+      "id": "01F5PCRCE0000BAN36SW3MYWMV",
+      "name": "lol",
+      "uses": 10
+    },
+    "top": [
+      {
+        "name": "EwYouStink",
+        "color": "#0000FF",
+        "messages": 64,
+        "emote": {
+          "src": "7",
+          "id": "01K1H21551TDJR6T24J6X1CWD6",
+          "name": "burger0"
+        }
+      },
+      {
+        "name": "shimuzio",
+        "color": "#EF00FF",
+        "messages": 39,
+        "emote": {
+          "src": "7",
+          "id": "01F5PCRCE0000BAN36SW3MYWMV",
+          "name": "lol"
+        }
+      },
+      {
+        "name": "TobyyJ",
+        "color": "#008000",
+        "messages": 37,
+        "emote": {
+          "src": "7",
+          "id": "01HMBMJPV0000D32KQCYBK4S1D",
+          "name": "aga"
+        }
+      },
+      {
+        "name": "primpokemmo",
+        "color": "#8A2BE2",
+        "messages": 33,
+        "emote": {
+          "src": "7",
+          "id": "01GPZJ0978000FS1KEQF40NFMK",
+          "name": "WW"
+        }
+      },
+      {
+        "name": "TorrentGam1ng",
+        "color": "#8A2BE2",
+        "messages": 30,
+        "emote": {
+          "src": "t",
+          "id": "1",
+          "name": ":)"
+        }
+      },
+      {
+        "name": "Rafetaga",
+        "color": "#B22222",
+        "messages": 30,
+        "emote": {
+          "src": "7",
+          "id": "01FP8VKKG8000EJT2EVEY3JR0Q",
+          "name": "burger"
+        }
+      },
+      {
+        "name": "zdammers03",
+        "color": "#5F9EA0",
+        "messages": 28,
+        "emote": {
+          "src": "7",
+          "id": "01HMBMJPV0000D32KQCYBK4S1D",
+          "name": "aga"
+        }
+      },
+      {
+        "name": "oohsoo_",
+        "color": "#FF0000",
+        "messages": 25,
+        "emote": {
+          "src": "7",
+          "id": "01FYWNCE7G000BHTYM8E1XMV40",
+          "name": "dumbass"
+        }
+      },
+      {
+        "name": "Rolling4Jesus",
+        "color": "#8A2BE2",
+        "messages": 19,
+        "emote": {
+          "src": "7",
+          "id": "01F5PCRCE0000BAN36SW3MYWMV",
+          "name": "lol"
+        }
+      },
+      {
+        "name": "treelon720",
+        "color": "",
+        "messages": 13,
+        "emote": {
+          "src": "7",
+          "id": "01GKATT77R0002XZ8QVNF6S24T",
+          "name": "lmao"
+        }
+      }
+    ]
+  },
+  {
     "month": "2026-12",
     "emote": {
       "id": "01F5PCRCE0000BAN36SW3MYWMV",
