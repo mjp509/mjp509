@@ -1,10 +1,10 @@
 {
   "insights": {
     "monitor": {
-      "live_streams": 6,
+      "live_streams": 7,
       "linked": 6,
       "since": "2026-11-26T01:32:40Z",
-      "folded_until": "2027-01-01T16:37:33Z"
+      "folded_until": "2027-01-02T02:16:36Z"
     },
     "metrics": [
       {
@@ -4588,9 +4588,9 @@
         {
           "tag": "Timing",
           "weight": 68,
-          "basis": "197 hourly samples of PokeMMO",
+          "basis": "200 hourly samples of PokeMMO",
           "title": "Least crowded PokeMMO hours: [[slot:94]], [[slot:96]], [[slot:117]]",
-          "detail": "Those hours average 17.4 viewers per live channel vs 8.5 typically.",
+          "detail": "Those hours average 17.4 viewers per live channel vs 8.4 typically.",
           "tip": "More viewers per channel means less competition for attention. Try a stream in one of those windows.",
           "tab": "category"
         },
@@ -4616,8 +4616,8 @@
           "tag": "Network",
           "weight": 58,
           "basis": "channels near your viewer count while you were live",
-          "title": "Channels your size you keep running into: pokemmocallouts, sooychetoo and chunchasku",
-          "detail": "They're often live in PokeMMO at the same time as you, with a similar audience (~11 viewers).",
+          "title": "Channels your size you keep running into: pokemmocallouts, sooychetoo and smokemmo",
+          "detail": "They're often live in PokeMMO at the same time as you, with a similar audience (~16 viewers).",
           "tip": "Natural raid and collab partners: similar size, same audience, same hours. Raid one at the end of your next stream.",
           "tab": "category"
         },
@@ -4661,14 +4661,14 @@
     "category": [
       {
         "game": "PokeMMO",
-        "samples": 352,
-        "avg_viewers": 11.5,
-        "top_pct": 22.7,
+        "samples": 390,
+        "avg_viewers": 11.4,
+        "top_pct": 23.8,
         "rank": 5.0,
-        "channels": 20.0,
-        "category_viewers": 167.0,
-        "typical_channel": 4.0,
-        "viewers_per_channel": 8.3
+        "channels": 21.0,
+        "category_viewers": 171.0,
+        "typical_channel": 3.5,
+        "viewers_per_channel": 8.1
       },
       {
         "game": "Brawlhalla",
@@ -4685,15 +4685,21 @@
     "peers": [
       {
         "login": "pokemmocallouts",
-        "streams": 5,
-        "samples": 108,
-        "avg_viewers": 10.5
+        "streams": 6,
+        "samples": 116,
+        "avg_viewers": 11.6
       },
       {
         "login": "sooychetoo",
         "streams": 4,
         "samples": 48,
         "avg_viewers": 17.0
+      },
+      {
+        "login": "smokemmo",
+        "streams": 3,
+        "samples": 134,
+        "avg_viewers": 18.1
       },
       {
         "login": "chunchasku",
@@ -4712,12 +4718,6 @@
         "streams": 3,
         "samples": 20,
         "avg_viewers": 7.8
-      },
-      {
-        "login": "smokemmo",
-        "streams": 2,
-        "samples": 113,
-        "avg_viewers": 18.9
       },
       {
         "login": "rumel45",
@@ -4756,6 +4756,12 @@
         "avg_viewers": 11.7
       },
       {
+        "login": "primpokemmo",
+        "streams": 2,
+        "samples": 25,
+        "avg_viewers": 10.6
+      },
+      {
         "login": "itzmeprincipessa",
         "streams": 2,
         "samples": 24,
@@ -4766,12 +4772,6 @@
         "streams": 2,
         "samples": 21,
         "avg_viewers": 6.6
-      },
-      {
-        "login": "grea_draagonair",
-        "streams": 2,
-        "samples": 19,
-        "avg_viewers": 5.2
       }
     ],
     "landscape": [
@@ -4779,7 +4779,7 @@
         "gid": "457975278",
         "game": "PokeMMO",
         "slots_sampled": 123,
-        "samples": 197,
+        "samples": 200,
         "cells": [
           [
             1,
@@ -5608,25 +5608,25 @@
             4.0
           ],
           [
+            4,
+            21.8,
+            233,
+            10.72,
+            3.2
+          ],
+          [
             3,
-            19.3,
-            194,
-            10.05,
-            2.7
+            23.7,
+            196,
+            8.3,
+            2.8
           ],
           [
             2,
-            20.0,
-            134,
-            6.72,
-            2.2
-          ],
-          [
-            1,
-            31.0,
-            211,
-            6.81,
-            4.0
+            32.5,
+            234,
+            7.2,
+            3.8
           ],
           [
             3,
@@ -5963,7 +5963,7 @@
         "gid": "460316",
         "game": "Brawlhalla",
         "slots_sampled": 97,
-        "samples": 110,
+        "samples": 113,
         "cells": [
           [
             1,
@@ -6792,24 +6792,24 @@
             2.0
           ],
           [
-            1,
-            58.0,
-            544,
-            9.38,
+            2,
+            65.5,
+            490,
+            7.47,
             2.0
           ],
           [
-            1,
-            58.0,
-            1700,
-            29.31,
+            2,
+            62.0,
+            1128,
+            18.2,
             2.0
           ],
           [
-            1,
-            64.0,
-            2106,
-            32.91,
+            2,
+            68.0,
+            1380,
+            20.29,
             2.0
           ],
           [
@@ -7370,38 +7370,38 @@
     },
     "weekly": {
       "this": {
-        "streams": 3,
-        "hours": 7.0,
-        "avg_viewers": 11.4,
-        "peak_viewers": 28,
-        "chatters": 30,
-        "new_chatters": 8,
-        "messages": 820
+        "streams": 2,
+        "hours": 4.1,
+        "avg_viewers": 8.8,
+        "peak_viewers": 17,
+        "chatters": 20,
+        "new_chatters": 5,
+        "messages": 459
       },
       "last": {
-        "streams": 4,
-        "hours": 9.8,
-        "avg_viewers": 10.7,
-        "peak_viewers": 22,
-        "chatters": 42,
-        "new_chatters": 23,
-        "messages": 1014
+        "streams": 5,
+        "hours": 12.7,
+        "avg_viewers": 12.2,
+        "peak_viewers": 28,
+        "chatters": 47,
+        "new_chatters": 26,
+        "messages": 1375
       },
       "followers": 0,
       "subs": 0,
       "best": {
-        "t": 10460,
-        "x": 9.0,
-        "count": 9,
+        "t": 1860,
+        "x": 8.0,
+        "count": 8,
         "tag": "spike",
         "words": [
-          "o7"
+          "@nightwind02"
         ],
-        "id": "2968907512",
-        "title": "🍔 man i love christmas 🍔 heart in my chest 🍔 head in the stars 🍔  !showemote 🍔 spin da wheel 🍔"
+        "id": "2970821316",
+        "title": "🍔 short streamer streams shortly 🍔 heart in my chest 🍔 head in the stars 🍔  !showemote 🍔 spin da wheel 🍔"
       },
-      "from": "2026-12-25",
-      "to": "2027-01-01"
+      "from": "2026-12-26",
+      "to": "2027-01-02"
     }
   },
   "overview": {
